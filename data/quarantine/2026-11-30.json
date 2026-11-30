@@ -1,130 +1,78 @@
 [
   {
     "offer": {
-      "id": "vast:h100-nvl-94gb:global:spot",
+      "id": "vast:h200-141gb:global:spot",
       "provider": "vast",
-      "sku": "h100-nvl-94gb",
-      "price": 2.2667,
+      "sku": "h200-141gb",
+      "price": 1.3158,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "H100 NVL",
-        "vram_gb": 94,
+        "gpu_model": "H200",
+        "vram_gb": 141,
         "sample_size": 5,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-11-30T08:15:00Z"
+        "observed_at": "2026-11-30T21:26:51Z"
       },
       "fixture": false
     },
-    "previous_price": 0.9,
-    "delta_pct": 151.9,
-    "reason": "price moved 151.9% (> 40% limit)"
+    "previous_price": 2.6316,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "openrouter:minimax-minimax-m3.1-flash-input:global:list",
+      "id": "openrouter:tencent-hy4-flash-input:global:list",
       "provider": "openrouter",
-      "sku": "minimax-minimax-m3.1-flash-input",
-      "price": 0.15,
+      "sku": "tencent-hy4-flash-input",
+      "price": 0.07,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
       "attrs": {
-        "model_id": "minimax/minimax-m3.1-flash",
-        "model_name": "MiniMax: MiniMax M3.1 Flash",
+        "model_id": "tencent/hy4-flash",
+        "model_name": "Tencent: Hy4 flash",
         "context_length": 1048576,
         "direction": "input",
         "metric": "openrouter_list"
       },
       "provenance": {
-        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-11-30T08:15:00Z"
+        "url": "https://openrouter.ai/tencent/hy4-flash",
+        "observed_at": "2026-11-30T21:26:51Z"
       },
       "fixture": false
     },
-    "previous_price": 0.075,
+    "previous_price": 0.035,
     "delta_pct": 100.0,
     "reason": "price moved 100.0% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "openrouter:minimax-minimax-m3.1-flash-output:global:list",
+      "id": "openrouter:tencent-hy4-flash-output:global:list",
       "provider": "openrouter",
-      "sku": "minimax-minimax-m3.1-flash-output",
-      "price": 0.6,
+      "sku": "tencent-hy4-flash-output",
+      "price": 0.281,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
       "attrs": {
-        "model_id": "minimax/minimax-m3.1-flash",
-        "model_name": "MiniMax: MiniMax M3.1 Flash",
+        "model_id": "tencent/hy4-flash",
+        "model_name": "Tencent: Hy4 flash",
         "context_length": 1048576,
         "direction": "output",
         "metric": "openrouter_list"
       },
       "provenance": {
-        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-11-30T08:15:00Z"
+        "url": "https://openrouter.ai/tencent/hy4-flash",
+        "observed_at": "2026-11-30T21:26:51Z"
       },
       "fixture": false
     },
-    "previous_price": 0.3,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:deepseek-deepseek-v4.1-flash-1017-input:global:list",
-      "provider": "openrouter",
-      "sku": "deepseek-deepseek-v4.1-flash-1017-input",
-      "price": 0.3,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "deepseek/deepseek-v4.1-flash-1017",
-        "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-        "context_length": 1048576,
-        "direction": "input",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        "observed_at": "2026-11-30T08:15:00Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.15,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:deepseek-deepseek-v4.1-flash-1017-output:global:list",
-      "provider": "openrouter",
-      "sku": "deepseek-deepseek-v4.1-flash-1017-output",
-      "price": 1.2,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "deepseek/deepseek-v4.1-flash-1017",
-        "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-        "context_length": 1048576,
-        "direction": "output",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        "observed_at": "2026-11-30T08:15:00Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.6,
+    "previous_price": 0.1405,
     "delta_pct": 100.0,
     "reason": "price moved 100.0% (> 40% limit)"
   },
@@ -146,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
-        "observed_at": "2026-11-30T08:15:00Z"
+        "observed_at": "2026-11-30T21:26:51Z"
       },
       "fixture": false
     },
@@ -172,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
-        "observed_at": "2026-11-30T08:15:00Z"
+        "observed_at": "2026-11-30T21:26:51Z"
       },
       "fixture": false
     },
@@ -198,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-        "observed_at": "2026-11-30T08:15:00Z"
+        "observed_at": "2026-11-30T21:26:51Z"
       },
       "fixture": false
     },
@@ -208,80 +156,218 @@
   },
   {
     "offer": {
-      "id": "openrouter:deepseek-deepseek-v4-flash-latest-output:global:list",
-      "provider": "openrouter",
-      "sku": "deepseek-deepseek-v4-flash-latest-output",
-      "price": 0.27,
+      "id": "requesty:gemini-4-argon-input:global:list",
+      "provider": "requesty",
+      "sku": "gemini-4-argon-input",
+      "price": 4.0,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
       "attrs": {
-        "model_id": "~deepseek/deepseek-v4-flash-latest",
-        "model_name": "DeepSeek: DeepSeek V4 Flash Latest",
-        "context_length": 1048576,
-        "direction": "output",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/~deepseek/deepseek-v4-flash-latest",
-        "observed_at": "2026-11-30T08:15:00Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.136,
-    "delta_pct": 98.5,
-    "reason": "price moved 98.5% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:tencent-hy3-input:global:list",
-      "provider": "openrouter",
-      "sku": "tencent-hy3-input",
-      "price": 0.132,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "tencent/hy3",
-        "model_name": "Tencent: Hy3",
-        "context_length": 262144,
+        "model_id": "vertex/gemini-4-argon",
+        "canonical": "gemini-4-argon",
         "direction": "input",
-        "metric": "openrouter_list"
+        "context_length": 1048576,
+        "routes_collapsed": 2,
+        "metric": "router_list"
       },
       "provenance": {
-        "url": "https://openrouter.ai/tencent/hy3",
-        "observed_at": "2026-11-30T08:15:00Z"
+        "url": "https://requesty.ai/models",
+        "observed_at": "2026-11-30T21:26:51Z"
       },
       "fixture": false
     },
-    "previous_price": 0.0825,
-    "delta_pct": 60.0,
-    "reason": "price moved 60.0% (> 40% limit)"
+    "previous_price": 2.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "openrouter:tencent-hy3-output:global:list",
-      "provider": "openrouter",
-      "sku": "tencent-hy3-output",
-      "price": 0.528,
+      "id": "requesty:gemini-4-argon-output:global:list",
+      "provider": "requesty",
+      "sku": "gemini-4-argon-output",
+      "price": 20.0,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
       "attrs": {
-        "model_id": "tencent/hy3",
-        "model_name": "Tencent: Hy3",
-        "context_length": 262144,
+        "model_id": "vertex/gemini-4-argon",
+        "canonical": "gemini-4-argon",
         "direction": "output",
-        "metric": "openrouter_list"
+        "context_length": 1048576,
+        "routes_collapsed": 2,
+        "metric": "router_list"
       },
       "provenance": {
-        "url": "https://openrouter.ai/tencent/hy3",
-        "observed_at": "2026-11-30T08:15:00Z"
+        "url": "https://requesty.ai/models",
+        "observed_at": "2026-11-30T21:26:51Z"
       },
       "fixture": false
     },
-    "previous_price": 0.33,
-    "delta_pct": 60.0,
-    "reason": "price moved 60.0% (> 40% limit)"
+    "previous_price": 10.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "requesty:gemini-4-carbon-input:global:list",
+      "provider": "requesty",
+      "sku": "gemini-4-carbon-input",
+      "price": 4.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "vertex/gemini-4-carbon",
+        "canonical": "gemini-4-carbon",
+        "direction": "input",
+        "context_length": 1048576,
+        "routes_collapsed": 3,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://requesty.ai/models",
+        "observed_at": "2026-11-30T21:26:51Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 2.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "requesty:gemini-4-carbon-output:global:list",
+      "provider": "requesty",
+      "sku": "gemini-4-carbon-output",
+      "price": 20.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "vertex/gemini-4-carbon",
+        "canonical": "gemini-4-carbon",
+        "direction": "output",
+        "context_length": 1048576,
+        "routes_collapsed": 3,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://requesty.ai/models",
+        "observed_at": "2026-11-30T21:26:51Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 10.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "requesty:gpt-oss-120b-input:global:list",
+      "provider": "requesty",
+      "sku": "gpt-oss-120b-input",
+      "price": 0.15,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "groq/openai/gpt-oss-120b",
+        "canonical": "gpt-oss-120b",
+        "direction": "input",
+        "context_length": 131072,
+        "routes_collapsed": 3,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://requesty.ai/models",
+        "observed_at": "2026-11-30T21:26:51Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.032,
+    "delta_pct": 368.7,
+    "reason": "price moved 368.7% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "requesty:gpt-oss-120b-output:global:list",
+      "provider": "requesty",
+      "sku": "gpt-oss-120b-output",
+      "price": 0.6,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "nebius/openai/gpt-oss-120b",
+        "canonical": "gpt-oss-120b",
+        "direction": "output",
+        "context_length": 131000,
+        "routes_collapsed": 2,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://requesty.ai/models",
+        "observed_at": "2026-11-30T21:26:51Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.14,
+    "delta_pct": 328.6,
+    "reason": "price moved 328.6% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "novita:hy4-flash-input:global:list",
+      "provider": "novita",
+      "sku": "hy4-flash-input",
+      "price": 0.07,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "tencent/hy4-flash",
+        "canonical": "hy4-flash",
+        "direction": "input",
+        "context_length": 1000000,
+        "routes_collapsed": 1,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://novita.ai/models",
+        "observed_at": "2026-11-30T21:26:51Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.035,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "novita:hy4-flash-output:global:list",
+      "provider": "novita",
+      "sku": "hy4-flash-output",
+      "price": 0.281,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "tencent/hy4-flash",
+        "canonical": "hy4-flash",
+        "direction": "output",
+        "context_length": 1000000,
+        "routes_collapsed": 1,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://novita.ai/models",
+        "observed_at": "2026-11-30T21:26:51Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.1405,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
   }
 ]
