@@ -1,0 +1,673 @@
+[
+  {
+    "offer": {
+      "id": "vast:h100-sxm-80gb:global:spot",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 1.2,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 7,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.6533,
+    "delta_pct": 83.7,
+    "reason": "price moved 83.7% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:h200-nvl-141gb:global:spot",
+      "provider": "vast",
+      "sku": "h200-nvl-141gb",
+      "price": 2.0,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H200 NVL",
+        "vram_gb": 141,
+        "sample_size": 32,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.3333,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:a100-pcie-80gb:global:on-demand",
+      "provider": "vast",
+      "sku": "a100-pcie-80gb",
+      "price": 1.3207,
+      "unit": "usd_per_hour",
+      "pricing_type": "on_demand",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "A100 PCIE",
+        "vram_gb": 80,
+        "sample_size": 9,
+        "metric": "p25_per_gpu_dph_verified"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.8733,
+    "delta_pct": 51.2,
+    "reason": "price moved 51.2% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:a100-pcie-80gb:global:spot",
+      "provider": "vast",
+      "sku": "a100-pcie-80gb",
+      "price": 1.288,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "A100 PCIE",
+        "vram_gb": 80,
+        "sample_size": 9,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.747,
+    "delta_pct": 72.4,
+    "reason": "price moved 72.4% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:rtx-a6000-48gb:global:spot",
+      "provider": "vast",
+      "sku": "rtx-a6000-48gb",
+      "price": 0.3333,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "RTX A6000",
+        "vram_gb": 48,
+        "sample_size": 10,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.2,
+    "delta_pct": 66.6,
+    "reason": "price moved 66.6% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-carbon-latest-input:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-carbon-latest-input",
+      "price": 4.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~google/gemini-carbon-latest",
+        "model_name": "Google: Gemini Carbon Latest",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~google/gemini-carbon-latest",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 2.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-carbon-latest-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-carbon-latest-output",
+      "price": 20.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~google/gemini-carbon-latest",
+        "model_name": "Google: Gemini Carbon Latest",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~google/gemini-carbon-latest",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 10.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-4-carbon-input:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-4-carbon-input",
+      "price": 4.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-4-carbon",
+        "model_name": "Google: Gemini 4 Carbon",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-4-carbon",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 2.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-4-carbon-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-4-carbon-output",
+      "price": 20.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-4-carbon",
+        "model_name": "Google: Gemini 4 Carbon",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-4-carbon",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 10.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-4-carbon-batch-input:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-4-carbon-batch-input",
+      "price": 2.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-4-carbon:batch",
+        "model_name": "Google: Gemini 4 Carbon (batch)",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-4-carbon:batch",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-4-carbon-batch-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-4-carbon-batch-output",
+      "price": 10.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-4-carbon:batch",
+        "model_name": "Google: Gemini 4 Carbon (batch)",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-4-carbon:batch",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 5.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-4-argon-input:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-4-argon-input",
+      "price": 4.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-4-argon",
+        "model_name": "Google: Gemini 4 Argon",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-4-argon",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 2.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-4-argon-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-4-argon-output",
+      "price": 20.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-4-argon",
+        "model_name": "Google: Gemini 4 Argon",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-4-argon",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 10.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-4-argon-batch-input:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-4-argon-batch-input",
+      "price": 2.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-4-argon:batch",
+        "model_name": "Google: Gemini 4 Argon (batch)",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-4-argon:batch",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-4-argon-batch-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-4-argon-batch-output",
+      "price": 10.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-4-argon:batch",
+        "model_name": "Google: Gemini 4 Argon (batch)",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-4-argon:batch",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 5.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:z-ai-glm-5.3-flash-input:global:list",
+      "provider": "openrouter",
+      "sku": "z-ai-glm-5.3-flash-input",
+      "price": 0.15,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "z-ai/glm-5.3-flash",
+        "model_name": "Z.ai: GLM 5.3 Flash",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.0356,
+    "delta_pct": 321.3,
+    "reason": "price moved 321.3% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:z-ai-glm-5.3-flash-output:global:list",
+      "provider": "openrouter",
+      "sku": "z-ai-glm-5.3-flash-output",
+      "price": 0.5,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "z-ai/glm-5.3-flash",
+        "model_name": "Z.ai: GLM 5.3 Flash",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.0815,
+    "delta_pct": 513.5,
+    "reason": "price moved 513.5% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:z-ai-glm-latest-input:global:list",
+      "provider": "openrouter",
+      "sku": "z-ai-glm-latest-input",
+      "price": 0.4,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~z-ai/glm-latest",
+        "model_name": "Z.ai: GLM Latest",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~z-ai/glm-latest",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.0698,
+    "delta_pct": 473.1,
+    "reason": "price moved 473.1% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:z-ai-glm-latest-output:global:list",
+      "provider": "openrouter",
+      "sku": "z-ai-glm-latest-output",
+      "price": 2.464,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~z-ai/glm-latest",
+        "model_name": "Z.ai: GLM Latest",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~z-ai/glm-latest",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.32,
+    "delta_pct": 86.7,
+    "reason": "price moved 86.7% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:openai-gpt-5.6-sol-pro-output:global:list",
+      "provider": "openrouter",
+      "sku": "openai-gpt-5.6-sol-pro-output",
+      "price": 30.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "openai/gpt-5.6-sol-pro",
+        "model_name": "OpenAI: GPT-5.6 Sol Pro",
+        "context_length": 1050000,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/openai/gpt-5.6-sol-pro",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 20.0,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:openai-gpt-5.6-sol-pro-batch-output:global:list",
+      "provider": "openrouter",
+      "sku": "openai-gpt-5.6-sol-pro-batch-output",
+      "price": 15.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "openai/gpt-5.6-sol-pro:batch",
+        "model_name": "OpenAI: GPT-5.6 Sol Pro (batch)",
+        "context_length": 1050000,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/openai/gpt-5.6-sol-pro:batch",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 10.0,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:openai-gpt-5.6-sol-output:global:list",
+      "provider": "openrouter",
+      "sku": "openai-gpt-5.6-sol-output",
+      "price": 30.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "openai/gpt-5.6-sol",
+        "model_name": "OpenAI: GPT-5.6 Sol",
+        "context_length": 1050000,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/openai/gpt-5.6-sol",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 20.0,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:openai-gpt-5.6-sol-batch-output:global:list",
+      "provider": "openrouter",
+      "sku": "openai-gpt-5.6-sol-batch-output",
+      "price": 15.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "openai/gpt-5.6-sol:batch",
+        "model_name": "OpenAI: GPT-5.6 Sol (batch)",
+        "context_length": 1050000,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/openai/gpt-5.6-sol:batch",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 10.0,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-pro-latest-input:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-pro-latest-input",
+      "price": 4.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~google/gemini-pro-latest",
+        "model_name": "Google: Gemini Pro Latest",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~google/gemini-pro-latest",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 2.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-pro-latest-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-pro-latest-output",
+      "price": 20.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~google/gemini-pro-latest",
+        "model_name": "Google: Gemini Pro Latest",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~google/gemini-pro-latest",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 10.0,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:openai-gpt-oss-120b-input:global:list",
+      "provider": "openrouter",
+      "sku": "openai-gpt-oss-120b-input",
+      "price": 0.03,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "openai/gpt-oss-120b",
+        "model_name": "OpenAI: gpt-oss-120b",
+        "context_length": 131072,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/openai/gpt-oss-120b",
+        "observed_at": "2026-12-02T08:59:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.05,
+    "delta_pct": 40.0,
+    "reason": "price moved 40.0% (> 40% limit)"
+  }
+]
