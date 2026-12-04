@@ -1,35 +1,35 @@
 [
   {
     "offer": {
-      "id": "vast:h100-sxm-80gb:global:spot",
+      "id": "vast:h200-141gb:global:spot",
       "provider": "vast",
-      "sku": "h100-sxm-80gb",
-      "price": 1.0,
+      "sku": "h200-141gb",
+      "price": 0.625,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "H100 SXM",
-        "vram_gb": 80,
-        "sample_size": 6,
+        "gpu_model": "H200",
+        "vram_gb": 141,
+        "sample_size": 10,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-04T07:53:29Z"
+        "observed_at": "2026-12-04T16:58:28Z"
       },
       "fixture": false
     },
-    "previous_price": 1.7333,
-    "delta_pct": 42.3,
-    "reason": "price moved 42.3% (> 40% limit)"
+    "previous_price": 1.3158,
+    "delta_pct": 52.5,
+    "reason": "price moved 52.5% (> 40% limit)"
   },
   {
     "offer": {
       "id": "vast:a100-pcie-80gb:global:spot",
       "provider": "vast",
       "sku": "a100-pcie-80gb",
-      "price": 0.2,
+      "price": 0.143,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
@@ -41,13 +41,38 @@
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-04T07:53:29Z"
+        "observed_at": "2026-12-04T16:58:28Z"
       },
       "fixture": false
     },
     "previous_price": 0.6667,
-    "delta_pct": 70.0,
-    "reason": "price moved 70.0% (> 40% limit)"
+    "delta_pct": 78.6,
+    "reason": "price moved 78.6% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:l40s-48gb:global:spot",
+      "provider": "vast",
+      "sku": "l40s-48gb",
+      "price": 0.4,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "L40S",
+        "vram_gb": 48,
+        "sample_size": 18,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-04T16:58:28Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.7333,
+    "delta_pct": 45.5,
+    "reason": "price moved 45.5% (> 40% limit)"
   },
   {
     "offer": {
@@ -67,7 +92,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/ricursiveai/ripple-65b-preview",
-        "observed_at": "2026-12-04T07:53:29Z"
+        "observed_at": "2026-12-04T16:58:28Z"
       },
       "fixture": false
     },
@@ -93,13 +118,65 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/ricursiveai/ripple-65b-preview",
-        "observed_at": "2026-12-04T07:53:29Z"
+        "observed_at": "2026-12-04T16:58:28Z"
       },
       "fixture": false
     },
     "previous_price": 0.3,
     "delta_pct": 100.0,
     "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:minimax-minimax-m3.1-flash-input:global:list",
+      "provider": "openrouter",
+      "sku": "minimax-minimax-m3.1-flash-input",
+      "price": 0.075,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "minimax/minimax-m3.1-flash",
+        "model_name": "MiniMax: MiniMax M3.1 Flash",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+        "observed_at": "2026-12-04T16:58:28Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.15,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:minimax-minimax-m3.1-flash-output:global:list",
+      "provider": "openrouter",
+      "sku": "minimax-minimax-m3.1-flash-output",
+      "price": 0.3,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "minimax/minimax-m3.1-flash",
+        "model_name": "MiniMax: MiniMax M3.1 Flash",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+        "observed_at": "2026-12-04T16:58:28Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.6,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -119,7 +196,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
-        "observed_at": "2026-12-04T07:53:29Z"
+        "observed_at": "2026-12-04T16:58:28Z"
       },
       "fixture": false
     },
@@ -145,13 +222,39 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
-        "observed_at": "2026-12-04T07:53:29Z"
+        "observed_at": "2026-12-04T16:58:28Z"
       },
       "fixture": false
     },
     "previous_price": 0.225,
     "delta_pct": 300.0,
     "reason": "price moved 300.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:deepseek-deepseek-pro-latest-output:global:list",
+      "provider": "openrouter",
+      "sku": "deepseek-deepseek-pro-latest-output",
+      "price": 0.4356,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~deepseek/deepseek-pro-latest",
+        "model_name": "DeepSeek: DeepSeek Pro Latest",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
+        "observed_at": "2026-12-04T16:58:28Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 4.4,
+    "delta_pct": 90.1,
+    "reason": "price moved 90.1% (> 40% limit)"
   },
   {
     "offer": {
@@ -171,7 +274,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~z-ai/glm-latest",
-        "observed_at": "2026-12-04T07:53:29Z"
+        "observed_at": "2026-12-04T16:58:28Z"
       },
       "fixture": false
     },
@@ -197,7 +300,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~z-ai/glm-latest",
-        "observed_at": "2026-12-04T07:53:29Z"
+        "observed_at": "2026-12-04T16:58:28Z"
       },
       "fixture": false
     },
@@ -223,7 +326,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/sakana/sakana-namazu",
-        "observed_at": "2026-12-04T07:53:29Z"
+        "observed_at": "2026-12-04T16:58:28Z"
       },
       "fixture": false
     },
@@ -249,12 +352,38 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/sakana/sakana-namazu",
-        "observed_at": "2026-12-04T07:53:29Z"
+        "observed_at": "2026-12-04T16:58:28Z"
       },
       "fixture": false
     },
     "previous_price": 4.0,
     "delta_pct": 50.0,
     "reason": "price moved 50.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:deepseek-deepseek-v3.2-output:global:list",
+      "provider": "openrouter",
+      "sku": "deepseek-deepseek-v3.2-output",
+      "price": 0.8,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "deepseek/deepseek-v3.2",
+        "model_name": "DeepSeek: DeepSeek V3.2",
+        "context_length": 163840,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/deepseek/deepseek-v3.2",
+        "observed_at": "2026-12-04T16:58:28Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.38,
+    "delta_pct": 110.5,
+    "reason": "price moved 110.5% (> 40% limit)"
   }
 ]
