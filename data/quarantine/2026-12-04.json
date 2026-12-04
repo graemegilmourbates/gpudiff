@@ -1,0 +1,260 @@
+[
+  {
+    "offer": {
+      "id": "vast:h100-sxm-80gb:global:spot",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 1.0,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 6,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-04T07:53:29Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.7333,
+    "delta_pct": 42.3,
+    "reason": "price moved 42.3% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:a100-pcie-80gb:global:spot",
+      "provider": "vast",
+      "sku": "a100-pcie-80gb",
+      "price": 0.2,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "A100 PCIE",
+        "vram_gb": 80,
+        "sample_size": 10,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-04T07:53:29Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.6667,
+    "delta_pct": 70.0,
+    "reason": "price moved 70.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:ricursiveai-ripple-65b-preview-input:global:list",
+      "provider": "openrouter",
+      "sku": "ricursiveai-ripple-65b-preview-input",
+      "price": 0.2,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "ricursiveai/ripple-65b-preview",
+        "model_name": "Ricursive: Ripple 65B Preview",
+        "context_length": 131072,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/ricursiveai/ripple-65b-preview",
+        "observed_at": "2026-12-04T07:53:29Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.1,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:ricursiveai-ripple-65b-preview-output:global:list",
+      "provider": "openrouter",
+      "sku": "ricursiveai-ripple-65b-preview-output",
+      "price": 0.6,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "ricursiveai/ripple-65b-preview",
+        "model_name": "Ricursive: Ripple 65B Preview",
+        "context_length": 131072,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/ricursiveai/ripple-65b-preview",
+        "observed_at": "2026-12-04T07:53:29Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.3,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:inclusionai-ling-3.1-flash-input:global:list",
+      "provider": "openrouter",
+      "sku": "inclusionai-ling-3.1-flash-input",
+      "price": 0.3,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "inclusionai/ling-3.1-flash",
+        "model_name": "inclusionAI: Ling 3.1 Flash",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
+        "observed_at": "2026-12-04T07:53:29Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.075,
+    "delta_pct": 300.0,
+    "reason": "price moved 300.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:inclusionai-ling-3.1-flash-output:global:list",
+      "provider": "openrouter",
+      "sku": "inclusionai-ling-3.1-flash-output",
+      "price": 0.9,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "inclusionai/ling-3.1-flash",
+        "model_name": "inclusionAI: Ling 3.1 Flash",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
+        "observed_at": "2026-12-04T07:53:29Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.225,
+    "delta_pct": 300.0,
+    "reason": "price moved 300.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:z-ai-glm-latest-input:global:list",
+      "provider": "openrouter",
+      "sku": "z-ai-glm-latest-input",
+      "price": 1.2,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~z-ai/glm-latest",
+        "model_name": "Z.ai: GLM Latest",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~z-ai/glm-latest",
+        "observed_at": "2026-12-04T07:53:29Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.7,
+    "delta_pct": 71.4,
+    "reason": "price moved 71.4% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:z-ai-glm-latest-output:global:list",
+      "provider": "openrouter",
+      "sku": "z-ai-glm-latest-output",
+      "price": 4.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~z-ai/glm-latest",
+        "model_name": "Z.ai: GLM Latest",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~z-ai/glm-latest",
+        "observed_at": "2026-12-04T07:53:29Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 2.2,
+    "delta_pct": 81.8,
+    "reason": "price moved 81.8% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:sakana-sakana-namazu-input:global:list",
+      "provider": "openrouter",
+      "sku": "sakana-sakana-namazu-input",
+      "price": 1.9,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "sakana/sakana-namazu",
+        "model_name": "Sakana: Sakana Namazu",
+        "context_length": 262144,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/sakana/sakana-namazu",
+        "observed_at": "2026-12-04T07:53:29Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.95,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:sakana-sakana-namazu-output:global:list",
+      "provider": "openrouter",
+      "sku": "sakana-sakana-namazu-output",
+      "price": 6.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "sakana/sakana-namazu",
+        "model_name": "Sakana: Sakana Namazu",
+        "context_length": 262144,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/sakana/sakana-namazu",
+        "observed_at": "2026-12-04T07:53:29Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 4.0,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
+  }
+]
