@@ -1,0 +1,209 @@
+[
+  {
+    "offer": {
+      "id": "vast:l4-24gb:global:spot",
+      "provider": "vast",
+      "sku": "l4-24gb",
+      "price": 0.21,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "L4",
+        "vram_gb": 24,
+        "sample_size": 15,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-05T07:41:32Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.36,
+    "delta_pct": 41.7,
+    "reason": "price moved 41.7% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:tencent-hy4-input:global:list",
+      "provider": "openrouter",
+      "sku": "tencent-hy4-input",
+      "price": 0.834,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "tencent/hy4",
+        "model_name": "Tencent: Hy4",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/tencent/hy4",
+        "observed_at": "2026-12-05T07:41:32Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.417,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:tencent-hy4-output:global:list",
+      "provider": "openrouter",
+      "sku": "tencent-hy4-output",
+      "price": 2.501,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "tencent/hy4",
+        "model_name": "Tencent: Hy4",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/tencent/hy4",
+        "observed_at": "2026-12-05T07:41:32Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.2505,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:tencent-hy3-input:global:list",
+      "provider": "openrouter",
+      "sku": "tencent-hy3-input",
+      "price": 0.132,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "tencent/hy3",
+        "model_name": "Tencent: Hy3",
+        "context_length": 262144,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/tencent/hy3",
+        "observed_at": "2026-12-05T07:41:32Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.0825,
+    "delta_pct": 60.0,
+    "reason": "price moved 60.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:tencent-hy3-output:global:list",
+      "provider": "openrouter",
+      "sku": "tencent-hy3-output",
+      "price": 0.528,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "tencent/hy3",
+        "model_name": "Tencent: Hy3",
+        "context_length": 262144,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/tencent/hy3",
+        "observed_at": "2026-12-05T07:41:32Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.33,
+    "delta_pct": 60.0,
+    "reason": "price moved 60.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:deepseek-deepseek-v3.2-output:global:list",
+      "provider": "openrouter",
+      "sku": "deepseek-deepseek-v3.2-output",
+      "price": 0.8,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "deepseek/deepseek-v3.2",
+        "model_name": "DeepSeek: DeepSeek V3.2",
+        "context_length": 163840,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/deepseek/deepseek-v3.2",
+        "observed_at": "2026-12-05T07:41:32Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.38,
+    "delta_pct": 110.5,
+    "reason": "price moved 110.5% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:gryphe-mythomax-l2-13b-input:global:list",
+      "provider": "openrouter",
+      "sku": "gryphe-mythomax-l2-13b-input",
+      "price": 0.08,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "gryphe/mythomax-l2-13b",
+        "model_name": "MythoMax 13B",
+        "context_length": 4096,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/gryphe/mythomax-l2-13b",
+        "observed_at": "2026-12-05T07:41:32Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.3,
+    "delta_pct": 73.3,
+    "reason": "price moved 73.3% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:gryphe-mythomax-l2-13b-output:global:list",
+      "provider": "openrouter",
+      "sku": "gryphe-mythomax-l2-13b-output",
+      "price": 0.11,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "gryphe/mythomax-l2-13b",
+        "model_name": "MythoMax 13B",
+        "context_length": 4096,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/gryphe/mythomax-l2-13b",
+        "observed_at": "2026-12-05T07:41:32Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.5,
+    "delta_pct": 78.0,
+    "reason": "price moved 78.0% (> 40% limit)"
+  }
+]
