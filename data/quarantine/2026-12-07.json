@@ -1,103 +1,155 @@
 [
   {
     "offer": {
+      "id": "vast:h100-sxm-80gb:global:on-demand",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 3.6047,
+      "unit": "usd_per_hour",
+      "pricing_type": "on_demand",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 6,
+        "metric": "p25_per_gpu_dph_verified"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-07T15:15:05Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 2.336,
+    "delta_pct": 54.3,
+    "reason": "price moved 54.3% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "vast:h100-nvl-94gb:global:spot",
       "provider": "vast",
       "sku": "h100-nvl-94gb",
-      "price": 2.2667,
+      "price": 2.0,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
         "gpu_model": "H100 NVL",
         "vram_gb": 94,
-        "sample_size": 10,
+        "sample_size": 9,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-07T03:28:10Z"
+        "observed_at": "2026-12-07T15:15:05Z"
       },
       "fixture": false
     },
     "previous_price": 0.672,
-    "delta_pct": 237.3,
-    "reason": "price moved 237.3% (> 40% limit)"
+    "delta_pct": 197.6,
+    "reason": "price moved 197.6% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "vast:a100-sxm4-80gb:global:spot",
-      "provider": "vast",
-      "sku": "a100-sxm4-80gb",
-      "price": 0.4,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "A100 SXM4",
-        "vram_gb": 80,
-        "sample_size": 20,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-07T03:28:10Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.6667,
-    "delta_pct": 40.0,
-    "reason": "price moved 40.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:minimax-minimax-m3.1-flash-input:global:list",
+      "id": "openrouter:inclusionai-lingsante-3.1-air-vl-input:global:list",
       "provider": "openrouter",
-      "sku": "minimax-minimax-m3.1-flash-input",
-      "price": 0.15,
+      "sku": "inclusionai-lingsante-3.1-air-vl-input",
+      "price": 0.12,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
       "attrs": {
-        "model_id": "minimax/minimax-m3.1-flash",
-        "model_name": "MiniMax: MiniMax M3.1 Flash",
-        "context_length": 1048576,
+        "model_id": "inclusionai/lingsante-3.1-air-vl",
+        "model_name": "inclusionAI: LingSante 3.1 Air VL",
+        "context_length": 131072,
         "direction": "input",
         "metric": "openrouter_list"
       },
       "provenance": {
-        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-07T03:28:10Z"
+        "url": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl",
+        "observed_at": "2026-12-07T15:15:05Z"
       },
       "fixture": false
     },
-    "previous_price": 0.075,
+    "previous_price": 0.06,
     "delta_pct": 100.0,
     "reason": "price moved 100.0% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "openrouter:minimax-minimax-m3.1-flash-output:global:list",
+      "id": "openrouter:inclusionai-lingsante-3.1-air-vl-output:global:list",
       "provider": "openrouter",
-      "sku": "minimax-minimax-m3.1-flash-output",
-      "price": 0.6,
+      "sku": "inclusionai-lingsante-3.1-air-vl-output",
+      "price": 0.36,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
       "attrs": {
-        "model_id": "minimax/minimax-m3.1-flash",
-        "model_name": "MiniMax: MiniMax M3.1 Flash",
+        "model_id": "inclusionai/lingsante-3.1-air-vl",
+        "model_name": "inclusionAI: LingSante 3.1 Air VL",
+        "context_length": 131072,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/inclusionai/lingsante-3.1-air-vl",
+        "observed_at": "2026-12-07T15:15:05Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.18,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:xiaomi-mimo-v2.6-flash-mopd-input:global:list",
+      "provider": "openrouter",
+      "sku": "xiaomi-mimo-v2.6-flash-mopd-input",
+      "price": 0.5,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "xiaomi/mimo-v2.6-flash-mopd",
+        "model_name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
+        "observed_at": "2026-12-07T15:15:05Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.25,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:xiaomi-mimo-v2.6-flash-mopd-output:global:list",
+      "provider": "openrouter",
+      "sku": "xiaomi-mimo-v2.6-flash-mopd-output",
+      "price": 1.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "xiaomi/mimo-v2.6-flash-mopd",
+        "model_name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
         "context_length": 1048576,
         "direction": "output",
         "metric": "openrouter_list"
       },
       "provenance": {
-        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-07T03:28:10Z"
+        "url": "https://openrouter.ai/xiaomi/mimo-v2.6-flash-mopd",
+        "observed_at": "2026-12-07T15:15:05Z"
       },
       "fixture": false
     },
-    "previous_price": 0.3,
+    "previous_price": 0.5,
     "delta_pct": 100.0,
     "reason": "price moved 100.0% (> 40% limit)"
   },
@@ -106,7 +158,7 @@
       "id": "openrouter:deepseek-deepseek-pro-latest-input:global:list",
       "provider": "openrouter",
       "sku": "deepseek-deepseek-pro-latest-input",
-      "price": 0.3,
+      "price": 0.1948,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
@@ -119,20 +171,20 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-07T03:28:10Z"
+        "observed_at": "2026-12-07T15:15:05Z"
       },
       "fixture": false
     },
     "previous_price": 0.1307,
-    "delta_pct": 129.5,
-    "reason": "price moved 129.5% (> 40% limit)"
+    "delta_pct": 49.0,
+    "reason": "price moved 49.0% (> 40% limit)"
   },
   {
     "offer": {
       "id": "openrouter:deepseek-deepseek-v4-pro-0813-input:global:list",
       "provider": "openrouter",
       "sku": "deepseek-deepseek-v4-pro-0813-input",
-      "price": 0.3,
+      "price": 0.1948,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
@@ -145,13 +197,13 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-07T03:28:10Z"
+        "observed_at": "2026-12-07T15:15:05Z"
       },
       "fixture": false
     },
     "previous_price": 0.1307,
-    "delta_pct": 129.5,
-    "reason": "price moved 129.5% (> 40% limit)"
+    "delta_pct": 49.0,
+    "reason": "price moved 49.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -171,7 +223,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/tencent/hy3",
-        "observed_at": "2026-12-07T03:28:10Z"
+        "observed_at": "2026-12-07T15:15:05Z"
       },
       "fixture": false
     },
@@ -197,7 +249,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/tencent/hy3",
-        "observed_at": "2026-12-07T03:28:10Z"
+        "observed_at": "2026-12-07T15:15:05Z"
       },
       "fixture": false
     },
@@ -223,12 +275,66 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-27b-it",
-        "observed_at": "2026-12-07T03:28:10Z"
+        "observed_at": "2026-12-07T15:15:05Z"
       },
       "fixture": false
     },
     "previous_price": 0.45,
     "delta_pct": 64.4,
     "reason": "price moved 64.4% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "deepinfra:lingsante-3.1-air-vl-input:global:list",
+      "provider": "deepinfra",
+      "sku": "lingsante-3.1-air-vl-input",
+      "price": 0.12,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "inclusionAI/LingSante-3.1-air-VL",
+        "canonical": "lingsante-3.1-air-vl",
+        "direction": "input",
+        "context_length": 131072,
+        "routes_collapsed": 1,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://deepinfra.com/models",
+        "observed_at": "2026-12-07T15:15:05Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.06,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "deepinfra:lingsante-3.1-air-vl-output:global:list",
+      "provider": "deepinfra",
+      "sku": "lingsante-3.1-air-vl-output",
+      "price": 0.36,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "inclusionAI/LingSante-3.1-air-VL",
+        "canonical": "lingsante-3.1-air-vl",
+        "direction": "output",
+        "context_length": 131072,
+        "routes_collapsed": 1,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://deepinfra.com/models",
+        "observed_at": "2026-12-07T15:15:05Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.18,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
   }
 ]
