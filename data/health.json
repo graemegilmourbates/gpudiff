@@ -1,28 +1,26 @@
 {
-  "date": "2026-12-09",
-  "observed_at": "2026-12-09T16:36:50Z",
+  "date": "2026-12-10",
+  "observed_at": "2026-12-10T06:50:55Z",
   "sources": [
     {
       "source": "vast",
       "ok": true,
-      "offers": 38
+      "offers": 40
     },
     {
       "source": "runpod",
       "ok": true,
-      "offers": 13
+      "offers": 28
     },
     {
       "source": "aws",
       "ok": true,
-      "offers": 9,
-      "carried": true
+      "offers": 9
     },
     {
       "source": "azure",
-      "ok": true,
-      "offers": 12,
-      "carried": true
+      "ok": false,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "source": "openrouter",
@@ -42,14 +40,12 @@
     {
       "source": "saaspages",
       "ok": true,
-      "offers": 41,
-      "carried": true
+      "offers": 38
     },
     {
       "source": "bls",
       "ok": true,
-      "offers": 2,
-      "carried": true
+      "offers": 2
     },
     {
       "source": "newegg",
@@ -59,6 +55,6 @@
   ],
   "valid": 2402,
   "rejected": 0,
-  "quarantined": 12,
+  "quarantined": 14,
   "healthy": false
 }
