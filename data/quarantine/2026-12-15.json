@@ -1,0 +1,236 @@
+[
+  {
+    "offer": {
+      "id": "vast:h100-sxm-80gb:global:spot",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 1.7067,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 12,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-15T16:46:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.825,
+    "delta_pct": 106.9,
+    "reason": "price moved 106.9% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:a100-pcie-80gb:global:spot",
+      "provider": "vast",
+      "sku": "a100-pcie-80gb",
+      "price": 0.6667,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "A100 PCIE",
+        "vram_gb": 80,
+        "sample_size": 19,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-15T16:46:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.192,
+    "delta_pct": 247.2,
+    "reason": "price moved 247.2% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:inclusionai-ling-3.1-flash-input:global:list",
+      "provider": "openrouter",
+      "sku": "inclusionai-ling-3.1-flash-input",
+      "price": 0.075,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "inclusionai/ling-3.1-flash",
+        "model_name": "inclusionAI: Ling 3.1 Flash",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
+        "observed_at": "2026-12-15T16:46:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.3,
+    "delta_pct": 75.0,
+    "reason": "price moved 75.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:inclusionai-ling-3.1-flash-output:global:list",
+      "provider": "openrouter",
+      "sku": "inclusionai-ling-3.1-flash-output",
+      "price": 0.225,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "inclusionai/ling-3.1-flash",
+        "model_name": "inclusionAI: Ling 3.1 Flash",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
+        "observed_at": "2026-12-15T16:46:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.9,
+    "delta_pct": 75.0,
+    "reason": "price moved 75.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:z-ai-glm-flash-latest-input:global:list",
+      "provider": "openrouter",
+      "sku": "z-ai-glm-flash-latest-input",
+      "price": 0.074,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~z-ai/glm-flash-latest",
+        "model_name": "Z.ai: GLM Flash Latest",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
+        "observed_at": "2026-12-15T16:46:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.042,
+    "delta_pct": 76.2,
+    "reason": "price moved 76.2% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:nvidia-nemotron-3-ultra-550b-a55b-input:global:list",
+      "provider": "openrouter",
+      "sku": "nvidia-nemotron-3-ultra-550b-a55b-input",
+      "price": 0.5,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+        "model_name": "NVIDIA: Nemotron 3 Ultra",
+        "context_length": 262144,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+        "observed_at": "2026-12-15T16:46:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.3,
+    "delta_pct": 66.7,
+    "reason": "price moved 66.7% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:nvidia-nemotron-3-ultra-550b-a55b-output:global:list",
+      "provider": "openrouter",
+      "sku": "nvidia-nemotron-3-ultra-550b-a55b-output",
+      "price": 2.2,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+        "model_name": "NVIDIA: Nemotron 3 Ultra",
+        "context_length": 262144,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+        "observed_at": "2026-12-15T16:46:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.2,
+    "delta_pct": 83.3,
+    "reason": "price moved 83.3% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "requesty:deepseek-v4.1-flash-1214-input:global:list",
+      "provider": "requesty",
+      "sku": "deepseek-v4.1-flash-1214-input",
+      "price": 0.098,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "deepinfra/deepseek-v4.1-flash-1214",
+        "canonical": "deepseek-v4.1-flash-1214",
+        "direction": "input",
+        "context_length": 1048576,
+        "routes_collapsed": 4,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://requesty.ai/models",
+        "observed_at": "2026-12-15T16:46:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.3,
+    "delta_pct": 67.3,
+    "reason": "price moved 67.3% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "requesty:deepseek-v4.1-flash-1214-output:global:list",
+      "provider": "requesty",
+      "sku": "deepseek-v4.1-flash-1214-output",
+      "price": 0.294,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "deepinfra/deepseek-v4.1-flash-1214",
+        "canonical": "deepseek-v4.1-flash-1214",
+        "direction": "output",
+        "context_length": 1048576,
+        "routes_collapsed": 4,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://requesty.ai/models",
+        "observed_at": "2026-12-15T16:46:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.2,
+    "delta_pct": 75.5,
+    "reason": "price moved 75.5% (> 40% limit)"
+  }
+]
