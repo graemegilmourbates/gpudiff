@@ -1,105 +1,53 @@
 [
   {
     "offer": {
-      "id": "vast:h100-sxm-80gb:global:on-demand",
+      "id": "vast:h200-141gb:global:spot",
       "provider": "vast",
-      "sku": "h100-sxm-80gb",
-      "price": 3.3407,
+      "sku": "h200-141gb",
+      "price": 2.6316,
       "unit": "usd_per_hour",
-      "pricing_type": "on_demand",
+      "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "H100 SXM",
-        "vram_gb": 80,
-        "sample_size": 17,
-        "metric": "p25_per_gpu_dph_verified"
+        "gpu_model": "H200",
+        "vram_gb": 141,
+        "sample_size": 10,
+        "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-16T08:02:54Z"
+        "observed_at": "2026-12-16T18:55:39Z"
       },
       "fixture": false
     },
-    "previous_price": 1.7344,
-    "delta_pct": 92.6,
-    "reason": "price moved 92.6% (> 40% limit)"
+    "previous_price": 1.3158,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
   },
   {
     "offer": {
       "id": "vast:h200-nvl-141gb:global:spot",
       "provider": "vast",
       "sku": "h200-nvl-141gb",
-      "price": 2.0,
+      "price": 2.2667,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
         "gpu_model": "H200 NVL",
         "vram_gb": 141,
-        "sample_size": 43,
+        "sample_size": 31,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-16T08:02:54Z"
+        "observed_at": "2026-12-16T18:55:39Z"
       },
       "fixture": false
     },
     "previous_price": 1.11,
-    "delta_pct": 80.2,
-    "reason": "price moved 80.2% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-input:global:list",
-      "provider": "openrouter",
-      "sku": "deepseek-deepseek-v4.1-flash-1214-input",
-      "price": 0.3,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "deepseek/deepseek-v4.1-flash-1214",
-        "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-        "context_length": 1048576,
-        "direction": "input",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-16T08:02:54Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.15,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-output:global:list",
-      "provider": "openrouter",
-      "sku": "deepseek-deepseek-v4.1-flash-1214-output",
-      "price": 1.2,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "deepseek/deepseek-v4.1-flash-1214",
-        "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-        "context_length": 1048576,
-        "direction": "output",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-16T08:02:54Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.6,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
+    "delta_pct": 104.2,
+    "reason": "price moved 104.2% (> 40% limit)"
   },
   {
     "offer": {
@@ -119,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/upstage/solar-mini-4-5",
-        "observed_at": "2026-12-16T08:02:54Z"
+        "observed_at": "2026-12-16T18:55:39Z"
       },
       "fixture": false
     },
@@ -145,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/upstage/solar-mini-4-5",
-        "observed_at": "2026-12-16T08:02:54Z"
+        "observed_at": "2026-12-16T18:55:39Z"
       },
       "fixture": false
     },
@@ -171,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-small",
-        "observed_at": "2026-12-16T08:02:54Z"
+        "observed_at": "2026-12-16T18:55:39Z"
       },
       "fixture": false
     },
@@ -197,65 +145,13 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-small",
-        "observed_at": "2026-12-16T08:02:54Z"
+        "observed_at": "2026-12-16T18:55:39Z"
       },
       "fixture": false
     },
     "previous_price": 1.0,
     "delta_pct": 50.0,
     "reason": "price moved 50.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:minimax-minimax-m3.1-flash-input:global:list",
-      "provider": "openrouter",
-      "sku": "minimax-minimax-m3.1-flash-input",
-      "price": 0.15,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "minimax/minimax-m3.1-flash",
-        "model_name": "MiniMax: MiniMax M3.1 Flash",
-        "context_length": 1048576,
-        "direction": "input",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-16T08:02:54Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.075,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:minimax-minimax-m3.1-flash-output:global:list",
-      "provider": "openrouter",
-      "sku": "minimax-minimax-m3.1-flash-output",
-      "price": 0.6,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "minimax/minimax-m3.1-flash",
-        "model_name": "MiniMax: MiniMax M3.1 Flash",
-        "context_length": 1048576,
-        "direction": "output",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-16T08:02:54Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.3,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -275,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017",
-        "observed_at": "2026-12-16T08:02:54Z"
+        "observed_at": "2026-12-16T18:55:39Z"
       },
       "fixture": false
     },
@@ -285,158 +181,54 @@
   },
   {
     "offer": {
-      "id": "openrouter:deepseek-deepseek-pro-latest-input:global:list",
+      "id": "openrouter:qwen-qwen3.5-35b-a3b-input:global:list",
       "provider": "openrouter",
-      "sku": "deepseek-deepseek-pro-latest-input",
-      "price": 1.32,
+      "sku": "qwen-qwen3.5-35b-a3b-input",
+      "price": 0.065,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
       "attrs": {
-        "model_id": "~deepseek/deepseek-pro-latest",
-        "model_name": "DeepSeek: DeepSeek Pro Latest",
-        "context_length": 1048576,
+        "model_id": "qwen/qwen3.5-35b-a3b",
+        "model_name": "Qwen: Qwen3.5-35B-A3B",
+        "context_length": 262144,
         "direction": "input",
         "metric": "openrouter_list"
       },
       "provenance": {
-        "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-16T08:02:54Z"
+        "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
+        "observed_at": "2026-12-16T18:55:39Z"
       },
       "fixture": false
     },
-    "previous_price": 0.55,
-    "delta_pct": 140.0,
-    "reason": "price moved 140.0% (> 40% limit)"
+    "previous_price": 0.14,
+    "delta_pct": 53.6,
+    "reason": "price moved 53.6% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "openrouter:deepseek-deepseek-pro-latest-output:global:list",
+      "id": "openrouter:qwen-qwen3-vl-235b-a22b-instruct-output:global:list",
       "provider": "openrouter",
-      "sku": "deepseek-deepseek-pro-latest-output",
-      "price": 3.96,
+      "sku": "qwen-qwen3-vl-235b-a22b-instruct-output",
+      "price": 1.9,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
       "attrs": {
-        "model_id": "~deepseek/deepseek-pro-latest",
-        "model_name": "DeepSeek: DeepSeek Pro Latest",
-        "context_length": 1048576,
+        "model_id": "qwen/qwen3-vl-235b-a22b-instruct",
+        "model_name": "Qwen: Qwen3 VL 235B A22B Instruct",
+        "context_length": 262144,
         "direction": "output",
         "metric": "openrouter_list"
       },
       "provenance": {
-        "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-16T08:02:54Z"
+        "url": "https://openrouter.ai/qwen/qwen3-vl-235b-a22b-instruct",
+        "observed_at": "2026-12-16T18:55:39Z"
       },
       "fixture": false
     },
-    "previous_price": 2.0,
-    "delta_pct": 98.0,
-    "reason": "price moved 98.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:deepseek-deepseek-flash-latest-input:global:list",
-      "provider": "openrouter",
-      "sku": "deepseek-deepseek-flash-latest-input",
-      "price": 0.3,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "~deepseek/deepseek-flash-latest",
-        "model_name": "DeepSeek: DeepSeek Flash Latest",
-        "context_length": 1048576,
-        "direction": "input",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-16T08:02:54Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.15,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:deepseek-deepseek-flash-latest-output:global:list",
-      "provider": "openrouter",
-      "sku": "deepseek-deepseek-flash-latest-output",
-      "price": 1.2,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "~deepseek/deepseek-flash-latest",
-        "model_name": "DeepSeek: DeepSeek Flash Latest",
-        "context_length": 1048576,
-        "direction": "output",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-16T08:02:54Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.6,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:deepseek-deepseek-v4-pro-0813-input:global:list",
-      "provider": "openrouter",
-      "sku": "deepseek-deepseek-v4-pro-0813-input",
-      "price": 1.32,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "deepseek/deepseek-v4-pro-0813",
-        "model_name": "DeepSeek: DeepSeek V4 Pro 0813",
-        "context_length": 1048576,
-        "direction": "input",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-16T08:02:54Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.55,
-    "delta_pct": 140.0,
-    "reason": "price moved 140.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:deepseek-deepseek-v4-pro-0813-output:global:list",
-      "provider": "openrouter",
-      "sku": "deepseek-deepseek-v4-pro-0813-output",
-      "price": 3.96,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "deepseek/deepseek-v4-pro-0813",
-        "model_name": "DeepSeek: DeepSeek V4 Pro 0813",
-        "context_length": 1048576,
-        "direction": "output",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-16T08:02:54Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 2.0,
-    "delta_pct": 98.0,
-    "reason": "price moved 98.0% (> 40% limit)"
+    "previous_price": 0.88,
+    "delta_pct": 115.9,
+    "reason": "price moved 115.9% (> 40% limit)"
   }
 ]
