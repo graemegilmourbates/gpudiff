@@ -1,28 +1,80 @@
 [
   {
     "offer": {
-      "id": "vast:a100-pcie-80gb:global:spot",
+      "id": "vast:h200-nvl-141gb:global:spot",
       "provider": "vast",
-      "sku": "a100-pcie-80gb",
-      "price": 0.7333,
+      "sku": "h200-nvl-141gb",
+      "price": 0.72,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "A100 PCIE",
-        "vram_gb": 80,
-        "sample_size": 21,
+        "gpu_model": "H200 NVL",
+        "vram_gb": 141,
+        "sample_size": 40,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-18T05:17:19Z"
+        "observed_at": "2026-12-18T11:24:58Z"
       },
       "fixture": false
     },
-    "previous_price": 0.2248,
-    "delta_pct": 226.2,
-    "reason": "price moved 226.2% (> 40% limit)"
+    "previous_price": 1.75,
+    "delta_pct": 58.9,
+    "reason": "price moved 58.9% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:qwen-qwen4-35b-a3b-input:global:list",
+      "provider": "openrouter",
+      "sku": "qwen-qwen4-35b-a3b-input",
+      "price": 0.06,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "qwen/qwen4-35b-a3b",
+        "model_name": "Qwen: Qwen4 35B A3B",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+        "observed_at": "2026-12-18T11:24:58Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.02,
+    "delta_pct": 200.0,
+    "reason": "price moved 200.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:qwen-qwen4-35b-a3b-output:global:list",
+      "provider": "openrouter",
+      "sku": "qwen-qwen4-35b-a3b-output",
+      "price": 0.36,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "qwen/qwen4-35b-a3b",
+        "model_name": "Qwen: Qwen4 35B A3B",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+        "observed_at": "2026-12-18T11:24:58Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.15,
+    "delta_pct": 140.0,
+    "reason": "price moved 140.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-        "observed_at": "2026-12-18T05:17:19Z"
+        "observed_at": "2026-12-18T11:24:58Z"
       },
       "fixture": false
     },
@@ -68,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-        "observed_at": "2026-12-18T05:17:19Z"
+        "observed_at": "2026-12-18T11:24:58Z"
       },
       "fixture": false
     },
@@ -94,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
-        "observed_at": "2026-12-18T05:17:19Z"
+        "observed_at": "2026-12-18T11:24:58Z"
       },
       "fixture": false
     },
@@ -120,7 +172,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
-        "observed_at": "2026-12-18T05:17:19Z"
+        "observed_at": "2026-12-18T11:24:58Z"
       },
       "fixture": false
     },
@@ -146,7 +198,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-18T05:17:19Z"
+        "observed_at": "2026-12-18T11:24:58Z"
       },
       "fixture": false
     },
@@ -172,7 +224,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-18T05:17:19Z"
+        "observed_at": "2026-12-18T11:24:58Z"
       },
       "fixture": false
     },
@@ -198,13 +250,39 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest:tee",
-        "observed_at": "2026-12-18T05:17:19Z"
+        "observed_at": "2026-12-18T11:24:58Z"
       },
       "fixture": false
     },
     "previous_price": 0.3,
     "delta_pct": 100.0,
     "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:qwen-qwen3.6-27b-input:global:list",
+      "provider": "openrouter",
+      "sku": "qwen-qwen3.6-27b-input",
+      "price": 0.45,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "qwen/qwen3.6-27b",
+        "model_name": "Qwen: Qwen3.6 27B",
+        "context_length": 262144,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/qwen/qwen3.6-27b",
+        "observed_at": "2026-12-18T11:24:58Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.32,
+    "delta_pct": 40.6,
+    "reason": "price moved 40.6% (> 40% limit)"
   },
   {
     "offer": {
@@ -224,7 +302,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
-        "observed_at": "2026-12-18T05:17:19Z"
+        "observed_at": "2026-12-18T11:24:58Z"
       },
       "fixture": false
     },
@@ -250,7 +328,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
-        "observed_at": "2026-12-18T05:17:19Z"
+        "observed_at": "2026-12-18T11:24:58Z"
       },
       "fixture": false
     },
