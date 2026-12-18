@@ -1,0 +1,261 @@
+[
+  {
+    "offer": {
+      "id": "vast:a100-pcie-80gb:global:spot",
+      "provider": "vast",
+      "sku": "a100-pcie-80gb",
+      "price": 0.7333,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "A100 PCIE",
+        "vram_gb": 80,
+        "sample_size": 21,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-18T05:17:19Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.2248,
+    "delta_pct": 226.2,
+    "reason": "price moved 226.2% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:thinkingmachines-inkling-2-mini-input:global:list",
+      "provider": "openrouter",
+      "sku": "thinkingmachines-inkling-2-mini-input",
+      "price": 0.0248,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "thinkingmachines/inkling-2-mini",
+        "model_name": "Thinking Machines: Inkling 2 Mini",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+        "observed_at": "2026-12-18T05:17:19Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.075,
+    "delta_pct": 66.9,
+    "reason": "price moved 66.9% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:thinkingmachines-inkling-2-mini-output:global:list",
+      "provider": "openrouter",
+      "sku": "thinkingmachines-inkling-2-mini-output",
+      "price": 0.099,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "thinkingmachines/inkling-2-mini",
+        "model_name": "Thinking Machines: Inkling 2 Mini",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+        "observed_at": "2026-12-18T05:17:19Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.3,
+    "delta_pct": 67.0,
+    "reason": "price moved 67.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:thinkingmachines-inkling-2-mini-tee-input:global:list",
+      "provider": "openrouter",
+      "sku": "thinkingmachines-inkling-2-mini-tee-input",
+      "price": 0.06,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "thinkingmachines/inkling-2-mini:tee",
+        "model_name": "Thinking Machines: Inkling 2 Mini (TEE)",
+        "context_length": 262144,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
+        "observed_at": "2026-12-18T05:17:19Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.0241,
+    "delta_pct": 149.0,
+    "reason": "price moved 149.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:thinkingmachines-inkling-2-mini-tee-output:global:list",
+      "provider": "openrouter",
+      "sku": "thinkingmachines-inkling-2-mini-tee-output",
+      "price": 0.24,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "thinkingmachines/inkling-2-mini:tee",
+        "model_name": "Thinking Machines: Inkling 2 Mini (TEE)",
+        "context_length": 262144,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
+        "observed_at": "2026-12-18T05:17:19Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.0965,
+    "delta_pct": 148.7,
+    "reason": "price moved 148.7% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:minimax-minimax-m3.1-flash-input:global:list",
+      "provider": "openrouter",
+      "sku": "minimax-minimax-m3.1-flash-input",
+      "price": 0.15,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "minimax/minimax-m3.1-flash",
+        "model_name": "MiniMax: MiniMax M3.1 Flash",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+        "observed_at": "2026-12-18T05:17:19Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.075,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:minimax-minimax-m3.1-flash-output:global:list",
+      "provider": "openrouter",
+      "sku": "minimax-minimax-m3.1-flash-output",
+      "price": 0.6,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "minimax/minimax-m3.1-flash",
+        "model_name": "MiniMax: MiniMax M3.1 Flash",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
+        "observed_at": "2026-12-18T05:17:19Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.3,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:deepseek-deepseek-flash-latest-tee-input:global:list",
+      "provider": "openrouter",
+      "sku": "deepseek-deepseek-flash-latest-tee-input",
+      "price": 0.6,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~deepseek/deepseek-flash-latest:tee",
+        "model_name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest:tee",
+        "observed_at": "2026-12-18T05:17:19Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.3,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemma-4-26b-a4b-it-input:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemma-4-26b-a4b-it-input",
+      "price": 0.0329,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemma-4-26b-a4b-it",
+        "model_name": "Google: Gemma 4 26B A4B ",
+        "context_length": 262144,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+        "observed_at": "2026-12-18T05:17:19Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.0765,
+    "delta_pct": 57.0,
+    "reason": "price moved 57.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemma-4-26b-a4b-it-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemma-4-26b-a4b-it-output",
+      "price": 0.1206,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemma-4-26b-a4b-it",
+        "model_name": "Google: Gemma 4 26B A4B ",
+        "context_length": 262144,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
+        "observed_at": "2026-12-18T05:17:19Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.2295,
+    "delta_pct": 47.5,
+    "reason": "price moved 47.5% (> 40% limit)"
+  }
+]
