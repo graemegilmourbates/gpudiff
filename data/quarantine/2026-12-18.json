@@ -1,6 +1,31 @@
 [
   {
     "offer": {
+      "id": "vast:a100-pcie-80gb:global:spot",
+      "provider": "vast",
+      "sku": "a100-pcie-80gb",
+      "price": 0.8,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "A100 PCIE",
+        "vram_gb": 80,
+        "sample_size": 13,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-18T21:56:53Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.2248,
+    "delta_pct": 255.9,
+    "reason": "price moved 255.9% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "openrouter:qwen-qwen4-35b-a3b-input:global:list",
       "provider": "openrouter",
       "sku": "qwen-qwen4-35b-a3b-input",
@@ -17,7 +42,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-        "observed_at": "2026-12-18T17:42:21Z"
+        "observed_at": "2026-12-18T21:56:53Z"
       },
       "fixture": false
     },
@@ -43,7 +68,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-        "observed_at": "2026-12-18T17:42:21Z"
+        "observed_at": "2026-12-18T21:56:53Z"
       },
       "fixture": false
     },
@@ -69,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-        "observed_at": "2026-12-18T17:42:21Z"
+        "observed_at": "2026-12-18T21:56:53Z"
       },
       "fixture": false
     },
@@ -95,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-        "observed_at": "2026-12-18T17:42:21Z"
+        "observed_at": "2026-12-18T21:56:53Z"
       },
       "fixture": false
     },
@@ -121,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
-        "observed_at": "2026-12-18T17:42:21Z"
+        "observed_at": "2026-12-18T21:56:53Z"
       },
       "fixture": false
     },
@@ -147,7 +172,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
-        "observed_at": "2026-12-18T17:42:21Z"
+        "observed_at": "2026-12-18T21:56:53Z"
       },
       "fixture": false
     },
@@ -160,7 +185,7 @@
       "id": "openrouter:deepseek-deepseek-flash-latest-tee-input:global:list",
       "provider": "openrouter",
       "sku": "deepseek-deepseek-flash-latest-tee-input",
-      "price": 0.6,
+      "price": 0.55,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
@@ -173,13 +198,13 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest:tee",
-        "observed_at": "2026-12-18T17:42:21Z"
+        "observed_at": "2026-12-18T21:56:53Z"
       },
       "fixture": false
     },
     "previous_price": 0.3,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
+    "delta_pct": 83.3,
+    "reason": "price moved 83.3% (> 40% limit)"
   },
   {
     "offer": {
@@ -199,7 +224,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/meta/muse-glimmer-30b",
-        "observed_at": "2026-12-18T17:42:21Z"
+        "observed_at": "2026-12-18T21:56:53Z"
       },
       "fixture": false
     },
@@ -225,7 +250,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.6-27b",
-        "observed_at": "2026-12-18T17:42:21Z"
+        "observed_at": "2026-12-18T21:56:53Z"
       },
       "fixture": false
     },
@@ -251,7 +276,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
-        "observed_at": "2026-12-18T17:42:21Z"
+        "observed_at": "2026-12-18T21:56:53Z"
       },
       "fixture": false
     },
@@ -277,7 +302,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
-        "observed_at": "2026-12-18T17:42:21Z"
+        "observed_at": "2026-12-18T21:56:53Z"
       },
       "fixture": false
     },
