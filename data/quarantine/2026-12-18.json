@@ -1,31 +1,6 @@
 [
   {
     "offer": {
-      "id": "vast:h200-nvl-141gb:global:spot",
-      "provider": "vast",
-      "sku": "h200-nvl-141gb",
-      "price": 0.72,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "H200 NVL",
-        "vram_gb": 141,
-        "sample_size": 40,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-18T11:24:58Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 1.75,
-    "delta_pct": 58.9,
-    "reason": "price moved 58.9% (> 40% limit)"
-  },
-  {
-    "offer": {
       "id": "openrouter:qwen-qwen4-35b-a3b-input:global:list",
       "provider": "openrouter",
       "sku": "qwen-qwen4-35b-a3b-input",
@@ -42,7 +17,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-        "observed_at": "2026-12-18T11:24:58Z"
+        "observed_at": "2026-12-18T17:42:21Z"
       },
       "fixture": false
     },
@@ -68,7 +43,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-        "observed_at": "2026-12-18T11:24:58Z"
+        "observed_at": "2026-12-18T17:42:21Z"
       },
       "fixture": false
     },
@@ -94,7 +69,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-        "observed_at": "2026-12-18T11:24:58Z"
+        "observed_at": "2026-12-18T17:42:21Z"
       },
       "fixture": false
     },
@@ -120,7 +95,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-        "observed_at": "2026-12-18T11:24:58Z"
+        "observed_at": "2026-12-18T17:42:21Z"
       },
       "fixture": false
     },
@@ -146,7 +121,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
-        "observed_at": "2026-12-18T11:24:58Z"
+        "observed_at": "2026-12-18T17:42:21Z"
       },
       "fixture": false
     },
@@ -172,65 +147,13 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini:tee",
-        "observed_at": "2026-12-18T11:24:58Z"
+        "observed_at": "2026-12-18T17:42:21Z"
       },
       "fixture": false
     },
     "previous_price": 0.0965,
     "delta_pct": 148.7,
     "reason": "price moved 148.7% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:minimax-minimax-m3.1-flash-input:global:list",
-      "provider": "openrouter",
-      "sku": "minimax-minimax-m3.1-flash-input",
-      "price": 0.15,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "minimax/minimax-m3.1-flash",
-        "model_name": "MiniMax: MiniMax M3.1 Flash",
-        "context_length": 1048576,
-        "direction": "input",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-18T11:24:58Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.075,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:minimax-minimax-m3.1-flash-output:global:list",
-      "provider": "openrouter",
-      "sku": "minimax-minimax-m3.1-flash-output",
-      "price": 0.6,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "minimax/minimax-m3.1-flash",
-        "model_name": "MiniMax: MiniMax M3.1 Flash",
-        "context_length": 1048576,
-        "direction": "output",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-18T11:24:58Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.3,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -250,13 +173,39 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest:tee",
-        "observed_at": "2026-12-18T11:24:58Z"
+        "observed_at": "2026-12-18T17:42:21Z"
       },
       "fixture": false
     },
     "previous_price": 0.3,
     "delta_pct": 100.0,
     "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:meta-muse-glimmer-30b-input:global:list",
+      "provider": "openrouter",
+      "sku": "meta-muse-glimmer-30b-input",
+      "price": 0.3,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "meta/muse-glimmer-30b",
+        "model_name": "Meta: Muse Glimmer 30B",
+        "context_length": 131072,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/meta/muse-glimmer-30b",
+        "observed_at": "2026-12-18T17:42:21Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.13,
+    "delta_pct": 130.8,
+    "reason": "price moved 130.8% (> 40% limit)"
   },
   {
     "offer": {
@@ -276,7 +225,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.6-27b",
-        "observed_at": "2026-12-18T11:24:58Z"
+        "observed_at": "2026-12-18T17:42:21Z"
       },
       "fixture": false
     },
@@ -302,7 +251,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
-        "observed_at": "2026-12-18T11:24:58Z"
+        "observed_at": "2026-12-18T17:42:21Z"
       },
       "fixture": false
     },
@@ -328,7 +277,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
-        "observed_at": "2026-12-18T11:24:58Z"
+        "observed_at": "2026-12-18T17:42:21Z"
       },
       "fixture": false
     },
