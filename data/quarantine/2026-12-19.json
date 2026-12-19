@@ -1,105 +1,103 @@
 [
   {
     "offer": {
-      "id": "vast:h200-141gb:global:spot",
+      "id": "vast:h100-sxm-80gb:global:spot",
       "provider": "vast",
-      "sku": "h200-141gb",
-      "price": 2.7434,
+      "sku": "h100-sxm-80gb",
+      "price": 1.6,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "H200",
-        "vram_gb": 141,
-        "sample_size": 18,
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 13,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-19T16:17:03Z"
+        "observed_at": "2026-12-19T17:17:18Z"
       },
       "fixture": false
     },
-    "previous_price": 1.5789,
-    "delta_pct": 73.8,
-    "reason": "price moved 73.8% (> 40% limit)"
+    "previous_price": 0.52,
+    "delta_pct": 207.7,
+    "reason": "price moved 207.7% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "vast:h200-nvl-141gb:global:spot",
+      "id": "vast:h100-nvl-94gb:global:spot",
       "provider": "vast",
-      "sku": "h200-nvl-141gb",
-      "price": 2.2667,
+      "sku": "h100-nvl-94gb",
+      "price": 0.8,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "H200 NVL",
-        "vram_gb": 141,
-        "sample_size": 39,
+        "gpu_model": "H100 NVL",
+        "vram_gb": 94,
+        "sample_size": 7,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-19T16:17:03Z"
+        "observed_at": "2026-12-19T17:17:18Z"
       },
       "fixture": false
     },
-    "previous_price": 1.1,
-    "delta_pct": 106.1,
-    "reason": "price moved 106.1% (> 40% limit)"
+    "previous_price": 2.0667,
+    "delta_pct": 61.3,
+    "reason": "price moved 61.3% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-input:global:list",
-      "provider": "openrouter",
-      "sku": "deepseek-deepseek-v4.1-flash-1214-input",
-      "price": 0.15,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
+      "id": "vast:a100-pcie-40gb:global:spot",
+      "provider": "vast",
+      "sku": "a100-pcie-40gb",
+      "price": 0.5067,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "model_id": "deepseek/deepseek-v4.1-flash-1214",
-        "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-        "context_length": 1048576,
-        "direction": "input",
-        "metric": "openrouter_list"
+        "gpu_model": "A100 PCIE",
+        "vram_gb": 40,
+        "sample_size": 32,
+        "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
-        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-19T16:17:03Z"
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-19T17:17:18Z"
       },
       "fixture": false
     },
-    "previous_price": 0.034,
-    "delta_pct": 341.2,
-    "reason": "price moved 341.2% (> 40% limit)"
+    "previous_price": 0.3493,
+    "delta_pct": 45.1,
+    "reason": "price moved 45.1% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "openrouter:deepseek-deepseek-flash-latest-input:global:list",
-      "provider": "openrouter",
-      "sku": "deepseek-deepseek-flash-latest-input",
-      "price": 0.15,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
+      "id": "vast:rtx-pro-5000-48gb:global:spot",
+      "provider": "vast",
+      "sku": "rtx-pro-5000-48gb",
+      "price": 0.2667,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "model_id": "~deepseek/deepseek-flash-latest",
-        "model_name": "DeepSeek: DeepSeek Flash Latest",
-        "context_length": 1048576,
-        "direction": "input",
-        "metric": "openrouter_list"
+        "gpu_model": "RTX PRO 5000",
+        "vram_gb": 48,
+        "sample_size": 29,
+        "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
-        "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-19T16:17:03Z"
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-19T17:17:18Z"
       },
       "fixture": false
     },
-    "previous_price": 0.034,
-    "delta_pct": 341.2,
-    "reason": "price moved 341.2% (> 40% limit)"
+    "previous_price": 0.4667,
+    "delta_pct": 42.9,
+    "reason": "price moved 42.9% (> 40% limit)"
   },
   {
     "offer": {
@@ -119,7 +117,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b",
-        "observed_at": "2026-12-19T16:17:03Z"
+        "observed_at": "2026-12-19T17:17:18Z"
       },
       "fixture": false
     },
@@ -145,65 +143,13 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b",
-        "observed_at": "2026-12-19T16:17:03Z"
+        "observed_at": "2026-12-19T17:17:18Z"
       },
       "fixture": false
     },
     "previous_price": 1.35,
     "delta_pct": 45.2,
     "reason": "price moved 45.2% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:qwen-qwen3.5-9b-input:global:list",
-      "provider": "openrouter",
-      "sku": "qwen-qwen3.5-9b-input",
-      "price": 0.049,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "qwen/qwen3.5-9b",
-        "model_name": "Qwen: Qwen3.5-9B",
-        "context_length": 262144,
-        "direction": "input",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/qwen/qwen3.5-9b",
-        "observed_at": "2026-12-19T16:17:03Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.085,
-    "delta_pct": 42.4,
-    "reason": "price moved 42.4% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:qwen-qwen3.5-9b-output:global:list",
-      "provider": "openrouter",
-      "sku": "qwen-qwen3.5-9b-output",
-      "price": 0.072,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "qwen/qwen3.5-9b",
-        "model_name": "Qwen: Qwen3.5-9B",
-        "context_length": 262144,
-        "direction": "output",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/qwen/qwen3.5-9b",
-        "observed_at": "2026-12-19T16:17:03Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.125,
-    "delta_pct": 42.4,
-    "reason": "price moved 42.4% (> 40% limit)"
   },
   {
     "offer": {
@@ -223,7 +169,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5",
-        "observed_at": "2026-12-19T16:17:03Z"
+        "observed_at": "2026-12-19T17:17:18Z"
       },
       "fixture": false
     },
@@ -249,7 +195,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-120b",
-        "observed_at": "2026-12-19T16:17:03Z"
+        "observed_at": "2026-12-19T17:17:18Z"
       },
       "fixture": false
     },
@@ -275,7 +221,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-120b",
-        "observed_at": "2026-12-19T16:17:03Z"
+        "observed_at": "2026-12-19T17:17:18Z"
       },
       "fixture": false
     },
