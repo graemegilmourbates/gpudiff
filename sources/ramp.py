@@ -19,8 +19,9 @@ URL = "https://docs.router.com/supported-models"
 UA = "Mozilla/5.0 (compatible; FoundryBot/0.1; +https://gpudiff.com/methodology.html)"
 MIN_MODELS = 10
 
-ROW = re.compile(r"<tr>(.*?)</tr>", re.S)
-CODE = re.compile(r"<code>([^<]+)</code>")
+ROW = re.compile(r"<tr\b[^>]*>(.*?)</tr>", re.S)
+# The model id used to be in <code>; since Dec 2026 it's the text of a link to router.com/models/<id>.
+CODE = re.compile(r"<code>([^<]+)</code>|router\.com/models/([A-Za-z0-9._:/-]+)\"")
 MONEY = re.compile(r"\$([\d.,]+)")
 CREATOR = re.compile(r'data-model-creator="([^"]+)"')
 BIGNUM = re.compile(r">([\d,]{4,})<")
@@ -59,7 +60,8 @@ class RampSource(Source):
             code = CODE.search(row)
             if not code:
                 continue
-            canonical = normalize(code.group(1))
+            model_id = code.group(1) or code.group(2)
+            canonical = normalize(model_id)
             if not canonical or canonical in seen:
                 continue
             prices = MONEY.findall(row)
@@ -83,7 +85,7 @@ class RampSource(Source):
                     "pricing_type": "list",
                     "region": "global",
                     "attrs": {
-                        "model_id": code.group(1),
+                        "model_id": model_id,
                         "canonical": canonical,
                         "direction": direction,
                         "context_length": nums[0] if nums else None,
