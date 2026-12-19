@@ -1,4 +1,7 @@
-"""Retail graphics-card and RAM prices from Newegg's public category listings —
+"""RETIRED 2026-12-19 (not in the refresh registry): Newegg returns HTTP 403 to automated requests since
+2026-10-16, so this source no longer runs. Kept for the history of the data it produced.
+
+Retail graphics-card and RAM prices from Newegg's public category listings —
 no key required.
 
 Newegg's robots.txt permits crawlers (the site-wide Disallow lines apply to
