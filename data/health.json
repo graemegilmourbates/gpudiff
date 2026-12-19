@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "observed_at": "2026-12-19T01:16:07Z",
+  "observed_at": "2026-12-19T02:19:12Z",
   "sources": [
     {
       "source": "vast",
@@ -10,7 +10,7 @@
     {
       "source": "runpod",
       "ok": true,
-      "offers": 44
+      "offers": 39
     },
     {
       "source": "aws",
@@ -27,17 +27,17 @@
     {
       "source": "openrouter",
       "ok": true,
-      "offers": 902
+      "offers": 896
     },
     {
       "source": "routers",
       "ok": true,
-      "offers": 1457
+      "offers": 1451
     },
     {
       "source": "ramp",
-      "ok": false,
-      "error": "RuntimeError: only 0 models parsed from https://docs.router.com/supported-models \u2014 page shape changed"
+      "ok": true,
+      "offers": 150
     },
     {
       "source": "saaspages",
@@ -50,15 +50,10 @@
       "ok": true,
       "offers": 2,
       "carried": true
-    },
-    {
-      "source": "newegg",
-      "ok": false,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "valid": 2495,
+  "valid": 2627,
   "rejected": 0,
-  "quarantined": 8,
-  "healthy": false
+  "quarantined": 9,
+  "healthy": true
 }
