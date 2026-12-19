@@ -65,13 +65,14 @@ python3 -m pipeline.refresh --date 2026-08-14 --fixtures
 python3 -m unittest discover -s tests
 ```
 
-`site/` is generated output (gitignored); CI builds and deploys it fresh.
+`site/` is generated output (gitignored); the server builds and publishes it every hour.
 
 ## Workflows
 
 | Workflow      | Trigger            | What it does                                            |
 | ------------- | ------------------ | ------------------------------------------------------- |
-| `refresh.yml` | hourly cron        | fetch → validate → commit snapshot → build → deploy     |
+| (server)      | hourly timer       | fetch → validate → commit snapshot → build → publish to gpudiff.com (self-hosted since 2026-12-19; was GitHub Pages) |
+| `refresh.yml` | push / PR          | tests + fixture dry run of the pipeline                  |
 | `sentinel.yml`| refresh failure    | opens an issue with the failure; the only unscheduled human touchpoint |
 | `digest.yml`  | weekly cron        | agent drafts changelog digest as a PR; human label gates sending for the first 90 days |
 
