@@ -16,13 +16,39 @@
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-19T02:43:38Z"
+        "observed_at": "2026-12-19T03:17:45Z"
       },
       "fixture": false
     },
     "previous_price": 0.1797,
     "delta_pct": 41.0,
     "reason": "price moved 41.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-input:global:list",
+      "provider": "openrouter",
+      "sku": "deepseek-deepseek-v4.1-flash-1214-input",
+      "price": 0.15,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "deepseek/deepseek-v4.1-flash-1214",
+        "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+        "observed_at": "2026-12-19T03:17:45Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.034,
+    "delta_pct": 341.2,
+    "reason": "price moved 341.2% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +68,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-19T02:43:38Z"
+        "observed_at": "2026-12-19T03:17:45Z"
       },
       "fixture": false
     },
@@ -68,13 +94,39 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-19T02:43:38Z"
+        "observed_at": "2026-12-19T03:17:45Z"
       },
       "fixture": false
     },
     "previous_price": 0.3,
     "delta_pct": 100.0,
     "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:deepseek-deepseek-flash-latest-input:global:list",
+      "provider": "openrouter",
+      "sku": "deepseek-deepseek-flash-latest-input",
+      "price": 0.15,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~deepseek/deepseek-flash-latest",
+        "model_name": "DeepSeek: DeepSeek Flash Latest",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
+        "observed_at": "2026-12-19T03:17:45Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.034,
+    "delta_pct": 341.2,
+    "reason": "price moved 341.2% (> 40% limit)"
   },
   {
     "offer": {
@@ -94,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b",
-        "observed_at": "2026-12-19T02:43:38Z"
+        "observed_at": "2026-12-19T03:17:45Z"
       },
       "fixture": false
     },
@@ -120,7 +172,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b",
-        "observed_at": "2026-12-19T02:43:38Z"
+        "observed_at": "2026-12-19T03:17:45Z"
       },
       "fixture": false
     },
@@ -146,7 +198,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5",
-        "observed_at": "2026-12-19T02:43:38Z"
+        "observed_at": "2026-12-19T03:17:45Z"
       },
       "fixture": false
     },
@@ -172,7 +224,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-120b",
-        "observed_at": "2026-12-19T02:43:38Z"
+        "observed_at": "2026-12-19T03:17:45Z"
       },
       "fixture": false
     },
@@ -198,7 +250,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-120b",
-        "observed_at": "2026-12-19T02:43:38Z"
+        "observed_at": "2026-12-19T03:17:45Z"
       },
       "fixture": false
     },
@@ -224,7 +276,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-27b-it",
-        "observed_at": "2026-12-19T02:43:38Z"
+        "observed_at": "2026-12-19T03:17:45Z"
       },
       "fixture": false
     },
