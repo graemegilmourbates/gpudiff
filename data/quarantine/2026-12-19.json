@@ -1,6 +1,56 @@
 [
   {
     "offer": {
+      "id": "vast:h100-sxm-80gb:global:spot",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 1.6,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 14,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-19T08:17:14Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.52,
+    "delta_pct": 207.7,
+    "reason": "price moved 207.7% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:l4-24gb:global:spot",
+      "provider": "vast",
+      "sku": "l4-24gb",
+      "price": 0.2533,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "L4",
+        "vram_gb": 24,
+        "sample_size": 13,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-19T08:17:14Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.1797,
+    "delta_pct": 41.0,
+    "reason": "price moved 41.0% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "openrouter:minimax-minimax-m3.1-flash-input:global:list",
       "provider": "openrouter",
       "sku": "minimax-minimax-m3.1-flash-input",
@@ -17,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-19T07:17:57Z"
+        "observed_at": "2026-12-19T08:17:14Z"
       },
       "fixture": false
     },
@@ -43,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-19T07:17:57Z"
+        "observed_at": "2026-12-19T08:17:14Z"
       },
       "fixture": false
     },
@@ -69,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b",
-        "observed_at": "2026-12-19T07:17:57Z"
+        "observed_at": "2026-12-19T08:17:14Z"
       },
       "fixture": false
     },
@@ -95,7 +145,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b",
-        "observed_at": "2026-12-19T07:17:57Z"
+        "observed_at": "2026-12-19T08:17:14Z"
       },
       "fixture": false
     },
@@ -121,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5",
-        "observed_at": "2026-12-19T07:17:57Z"
+        "observed_at": "2026-12-19T08:17:14Z"
       },
       "fixture": false
     },
@@ -147,7 +197,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-120b",
-        "observed_at": "2026-12-19T07:17:57Z"
+        "observed_at": "2026-12-19T08:17:14Z"
       },
       "fixture": false
     },
@@ -173,7 +223,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-120b",
-        "observed_at": "2026-12-19T07:17:57Z"
+        "observed_at": "2026-12-19T08:17:14Z"
       },
       "fixture": false
     },
