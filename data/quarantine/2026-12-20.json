@@ -1,6 +1,31 @@
 [
   {
     "offer": {
+      "id": "vast:h100-sxm-80gb:global:on-demand",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 3.3371,
+      "unit": "usd_per_hour",
+      "pricing_type": "on_demand",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 9,
+        "metric": "p25_per_gpu_dph_verified"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-20T13:17:56Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.7339,
+    "delta_pct": 92.5,
+    "reason": "price moved 92.5% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "openrouter:minimax-minimax-m3.1-flash-input:global:list",
       "provider": "openrouter",
       "sku": "minimax-minimax-m3.1-flash-input",
@@ -17,7 +42,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-20T12:17:12Z"
+        "observed_at": "2026-12-20T13:17:56Z"
       },
       "fixture": false
     },
@@ -43,39 +68,13 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-20T12:17:12Z"
+        "observed_at": "2026-12-20T13:17:56Z"
       },
       "fixture": false
     },
     "previous_price": 0.3,
     "delta_pct": 100.0,
     "reason": "price moved 100.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:qwen-qwen3.5-35b-a3b-input:global:list",
-      "provider": "openrouter",
-      "sku": "qwen-qwen3.5-35b-a3b-input",
-      "price": 0.15,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "qwen/qwen3.5-35b-a3b",
-        "model_name": "Qwen: Qwen3.5-35B-A3B",
-        "context_length": 262144,
-        "direction": "input",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
-        "observed_at": "2026-12-20T12:17:12Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.065,
-    "delta_pct": 130.8,
-    "reason": "price moved 130.8% (> 40% limit)"
   },
   {
     "offer": {
@@ -95,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-27b-it",
-        "observed_at": "2026-12-20T12:17:12Z"
+        "observed_at": "2026-12-20T13:17:56Z"
       },
       "fixture": false
     },
