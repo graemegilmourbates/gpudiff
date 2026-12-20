@@ -11,18 +11,43 @@
       "attrs": {
         "gpu_model": "H100 PCIE",
         "vram_gb": 80,
-        "sample_size": 14,
+        "sample_size": 12,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-20T21:17:45Z"
+        "observed_at": "2026-12-20T22:17:03Z"
       },
       "fixture": false
     },
     "previous_price": 1.6,
     "delta_pct": 58.3,
     "reason": "price moved 58.3% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:rtx-pro-5000-48gb:global:spot",
+      "provider": "vast",
+      "sku": "rtx-pro-5000-48gb",
+      "price": 0.4667,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "RTX PRO 5000",
+        "vram_gb": 48,
+        "sample_size": 31,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-20T22:17:03Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.2933,
+    "delta_pct": 59.1,
+    "reason": "price moved 59.1% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-4b-it",
-        "observed_at": "2026-12-20T21:17:45Z"
+        "observed_at": "2026-12-20T22:17:03Z"
       },
       "fixture": false
     },
@@ -68,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-27b-it",
-        "observed_at": "2026-12-20T21:17:45Z"
+        "observed_at": "2026-12-20T22:17:03Z"
       },
       "fixture": false
     },
