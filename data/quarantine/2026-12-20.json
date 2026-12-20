@@ -1,28 +1,28 @@
 [
   {
     "offer": {
-      "id": "vast:h100-nvl-94gb:global:spot",
+      "id": "vast:h100-sxm-80gb:global:on-demand",
       "provider": "vast",
-      "sku": "h100-nvl-94gb",
-      "price": 0.8,
+      "sku": "h100-sxm-80gb",
+      "price": 3.0076,
       "unit": "usd_per_hour",
-      "pricing_type": "spot",
+      "pricing_type": "on_demand",
       "region": "global",
       "attrs": {
-        "gpu_model": "H100 NVL",
-        "vram_gb": 94,
-        "sample_size": 8,
-        "metric": "p25_min_bid_per_gpu"
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 9,
+        "metric": "p25_per_gpu_dph_verified"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-20T01:17:03Z"
+        "observed_at": "2026-12-20T02:17:52Z"
       },
       "fixture": false
     },
-    "previous_price": 2.2667,
-    "delta_pct": 64.7,
-    "reason": "price moved 64.7% (> 40% limit)"
+    "previous_price": 1.7339,
+    "delta_pct": 73.5,
+    "reason": "price moved 73.5% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +42,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-20T01:17:03Z"
+        "observed_at": "2026-12-20T02:17:52Z"
       },
       "fixture": false
     },
@@ -68,7 +68,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-20T01:17:03Z"
+        "observed_at": "2026-12-20T02:17:52Z"
       },
       "fixture": false
     },
@@ -94,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
-        "observed_at": "2026-12-20T01:17:03Z"
+        "observed_at": "2026-12-20T02:17:52Z"
       },
       "fixture": false
     },
@@ -120,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-27b-it",
-        "observed_at": "2026-12-20T01:17:03Z"
+        "observed_at": "2026-12-20T02:17:52Z"
       },
       "fixture": false
     },
