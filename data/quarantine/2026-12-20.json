@@ -1,0 +1,54 @@
+[
+  {
+    "offer": {
+      "id": "openrouter:qwen-qwen3.5-35b-a3b-input:global:list",
+      "provider": "openrouter",
+      "sku": "qwen-qwen3.5-35b-a3b-input",
+      "price": 0.15,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "qwen/qwen3.5-35b-a3b",
+        "model_name": "Qwen: Qwen3.5-35B-A3B",
+        "context_length": 262144,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
+        "observed_at": "2026-12-20T00:17:34Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.065,
+    "delta_pct": 130.8,
+    "reason": "price moved 130.8% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemma-3-27b-it-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemma-3-27b-it-output",
+      "price": 0.45,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemma-3-27b-it",
+        "model_name": "Google: Gemma 3 27B",
+        "context_length": 131072,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemma-3-27b-it",
+        "observed_at": "2026-12-20T00:17:34Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.16,
+    "delta_pct": 181.3,
+    "reason": "price moved 181.3% (> 40% limit)"
+  }
+]
