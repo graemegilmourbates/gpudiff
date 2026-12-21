@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "observed_at": "2026-12-21T07:17:20Z",
+  "observed_at": "2026-12-21T08:17:33Z",
   "sources": [
     {
       "source": "vast",
@@ -10,7 +10,7 @@
     {
       "source": "runpod",
       "ok": true,
-      "offers": 43
+      "offers": 37
     },
     {
       "source": "aws",
@@ -21,7 +21,8 @@
     {
       "source": "azure",
       "ok": true,
-      "offers": 12
+      "offers": 12,
+      "carried": true
     },
     {
       "source": "openrouter",
@@ -52,7 +53,7 @@
       "carried": true
     }
   ],
-  "valid": 2650,
+  "valid": 2644,
   "rejected": 0,
   "quarantined": 11,
   "healthy": true
