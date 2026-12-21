@@ -1,53 +1,28 @@
 [
   {
     "offer": {
-      "id": "vast:h100-nvl-94gb:global:spot",
+      "id": "vast:h200-141gb:global:spot",
       "provider": "vast",
-      "sku": "h100-nvl-94gb",
-      "price": 1.0667,
+      "sku": "h200-141gb",
+      "price": 2.6316,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "H100 NVL",
-        "vram_gb": 94,
-        "sample_size": 5,
+        "gpu_model": "H200",
+        "vram_gb": 141,
+        "sample_size": 12,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-21T14:17:36Z"
+        "observed_at": "2026-12-21T15:17:31Z"
       },
       "fixture": false
     },
-    "previous_price": 2.2667,
-    "delta_pct": 52.9,
-    "reason": "price moved 52.9% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:a100-pcie-40gb:global:spot",
-      "provider": "vast",
-      "sku": "a100-pcie-40gb",
-      "price": 0.5333,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "A100 PCIE",
-        "vram_gb": 40,
-        "sample_size": 29,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-21T14:17:36Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.3347,
-    "delta_pct": 59.3,
-    "reason": "price moved 59.3% (> 40% limit)"
+    "previous_price": 1.5789,
+    "delta_pct": 66.7,
+    "reason": "price moved 66.7% (> 40% limit)"
   },
   {
     "offer": {
@@ -67,65 +42,13 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-        "observed_at": "2026-12-21T14:17:36Z"
+        "observed_at": "2026-12-21T15:17:31Z"
       },
       "fixture": false
     },
     "previous_price": 0.129,
     "delta_pct": 51.9,
     "reason": "price moved 51.9% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:minimax-minimax-m3.1-flash-input:global:list",
-      "provider": "openrouter",
-      "sku": "minimax-minimax-m3.1-flash-input",
-      "price": 0.15,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "minimax/minimax-m3.1-flash",
-        "model_name": "MiniMax: MiniMax M3.1 Flash",
-        "context_length": 1048576,
-        "direction": "input",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-21T14:17:36Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.075,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:minimax-minimax-m3.1-flash-output:global:list",
-      "provider": "openrouter",
-      "sku": "minimax-minimax-m3.1-flash-output",
-      "price": 0.6,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "minimax/minimax-m3.1-flash",
-        "model_name": "MiniMax: MiniMax M3.1 Flash",
-        "context_length": 1048576,
-        "direction": "output",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-21T14:17:36Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.3,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -145,7 +68,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
-        "observed_at": "2026-12-21T14:17:36Z"
+        "observed_at": "2026-12-21T15:17:31Z"
       },
       "fixture": false
     },
@@ -171,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b:tee",
-        "observed_at": "2026-12-21T14:17:36Z"
+        "observed_at": "2026-12-21T15:17:31Z"
       },
       "fixture": false
     },
@@ -197,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
-        "observed_at": "2026-12-21T14:17:36Z"
+        "observed_at": "2026-12-21T15:17:31Z"
       },
       "fixture": false
     },
@@ -223,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
-        "observed_at": "2026-12-21T14:17:36Z"
+        "observed_at": "2026-12-21T15:17:31Z"
       },
       "fixture": false
     },
