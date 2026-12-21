@@ -1,53 +1,78 @@
 [
   {
     "offer": {
-      "id": "vast:a100-pcie-80gb:global:spot",
+      "id": "vast:h100-sxm-80gb:global:spot",
       "provider": "vast",
-      "sku": "a100-pcie-80gb",
-      "price": 0.291,
+      "sku": "h100-sxm-80gb",
+      "price": 0.52,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "A100 PCIE",
+        "gpu_model": "H100 SXM",
         "vram_gb": 80,
-        "sample_size": 26,
+        "sample_size": 11,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-21T16:17:58Z"
+        "observed_at": "2026-12-21T17:17:58Z"
       },
       "fixture": false
     },
-    "previous_price": 0.6667,
-    "delta_pct": 56.4,
-    "reason": "price moved 56.4% (> 40% limit)"
+    "previous_price": 1.6,
+    "delta_pct": 67.5,
+    "reason": "price moved 67.5% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "vast:l40s-48gb:global:spot",
+      "id": "vast:h100-nvl-94gb:global:spot",
       "provider": "vast",
-      "sku": "l40s-48gb",
-      "price": 0.6,
+      "sku": "h100-nvl-94gb",
+      "price": 1.0667,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "L40S",
-        "vram_gb": 48,
-        "sample_size": 13,
+        "gpu_model": "H100 NVL",
+        "vram_gb": 94,
+        "sample_size": 7,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-21T16:17:58Z"
+        "observed_at": "2026-12-21T17:17:58Z"
       },
       "fixture": false
     },
-    "previous_price": 0.4133,
-    "delta_pct": 45.2,
-    "reason": "price moved 45.2% (> 40% limit)"
+    "previous_price": 2.2667,
+    "delta_pct": 52.9,
+    "reason": "price moved 52.9% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:h200-nvl-141gb:global:spot",
+      "provider": "vast",
+      "sku": "h200-nvl-141gb",
+      "price": 0.9333,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H200 NVL",
+        "vram_gb": 141,
+        "sample_size": 36,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-21T17:17:58Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.6667,
+    "delta_pct": 44.0,
+    "reason": "price moved 44.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -67,7 +92,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-        "observed_at": "2026-12-21T16:17:58Z"
+        "observed_at": "2026-12-21T17:17:58Z"
       },
       "fixture": false
     },
@@ -93,7 +118,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
-        "observed_at": "2026-12-21T16:17:58Z"
+        "observed_at": "2026-12-21T17:17:58Z"
       },
       "fixture": false
     },
@@ -119,39 +144,13 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b:tee",
-        "observed_at": "2026-12-21T16:17:58Z"
+        "observed_at": "2026-12-21T17:17:58Z"
       },
       "fixture": false
     },
     "previous_price": 0.075,
     "delta_pct": 46.7,
     "reason": "price moved 46.7% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:moonshotai-kimi-k2.7-code-input:global:list",
-      "provider": "openrouter",
-      "sku": "moonshotai-kimi-k2.7-code-input",
-      "price": 0.8892,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "moonshotai/kimi-k2.7-code",
-        "model_name": "MoonshotAI: Kimi K2.7 Code",
-        "context_length": 262144,
-        "direction": "input",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/moonshotai/kimi-k2.7-code",
-        "observed_at": "2026-12-21T16:17:58Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.63,
-    "delta_pct": 41.1,
-    "reason": "price moved 41.1% (> 40% limit)"
   },
   {
     "offer": {
@@ -171,7 +170,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
-        "observed_at": "2026-12-21T16:17:58Z"
+        "observed_at": "2026-12-21T17:17:58Z"
       },
       "fixture": false
     },
@@ -197,7 +196,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
-        "observed_at": "2026-12-21T16:17:58Z"
+        "observed_at": "2026-12-21T17:17:58Z"
       },
       "fixture": false
     },
