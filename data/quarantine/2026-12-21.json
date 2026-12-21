@@ -1,28 +1,53 @@
 [
   {
     "offer": {
-      "id": "vast:a100-pcie-80gb:global:spot",
+      "id": "vast:a100-sxm4-40gb:global:spot",
       "provider": "vast",
-      "sku": "a100-pcie-80gb",
-      "price": 0.291,
+      "sku": "a100-sxm4-40gb",
+      "price": 0.4667,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "A100 PCIE",
-        "vram_gb": 80,
-        "sample_size": 29,
+        "gpu_model": "A100 SXM4",
+        "vram_gb": 40,
+        "sample_size": 25,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-21T21:17:42Z"
+        "observed_at": "2026-12-21T22:17:58Z"
       },
       "fixture": false
     },
-    "previous_price": 0.6667,
-    "delta_pct": 56.4,
-    "reason": "price moved 56.4% (> 40% limit)"
+    "previous_price": 0.3333,
+    "delta_pct": 40.0,
+    "reason": "price moved 40.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:l40s-48gb:global:spot",
+      "provider": "vast",
+      "sku": "l40s-48gb",
+      "price": 0.6,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "L40S",
+        "vram_gb": 48,
+        "sample_size": 8,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-21T22:17:58Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.4133,
+    "delta_pct": 45.2,
+    "reason": "price moved 45.2% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-        "observed_at": "2026-12-21T21:17:42Z"
+        "observed_at": "2026-12-21T22:17:58Z"
       },
       "fixture": false
     },
@@ -68,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
-        "observed_at": "2026-12-21T21:17:42Z"
+        "observed_at": "2026-12-21T22:17:58Z"
       },
       "fixture": false
     },
@@ -94,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b:tee",
-        "observed_at": "2026-12-21T21:17:42Z"
+        "observed_at": "2026-12-21T22:17:58Z"
       },
       "fixture": false
     },
@@ -120,7 +145,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
-        "observed_at": "2026-12-21T21:17:42Z"
+        "observed_at": "2026-12-21T22:17:58Z"
       },
       "fixture": false
     },
@@ -146,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
-        "observed_at": "2026-12-21T21:17:42Z"
+        "observed_at": "2026-12-21T22:17:58Z"
       },
       "fixture": false
     },
@@ -172,7 +197,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
-        "observed_at": "2026-12-21T21:17:42Z"
+        "observed_at": "2026-12-21T22:17:58Z"
       },
       "fixture": false
     },
@@ -198,7 +223,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
-        "observed_at": "2026-12-21T21:17:42Z"
+        "observed_at": "2026-12-21T22:17:58Z"
       },
       "fixture": false
     },
