@@ -1,28 +1,79 @@
 [
   {
     "offer": {
+      "id": "vast:h100-sxm-80gb:global:spot",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 0.52,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 16,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-21T03:17:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.6,
+    "delta_pct": 67.5,
+    "reason": "price moved 67.5% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "vast:h100-pcie-80gb:global:spot",
       "provider": "vast",
       "sku": "h100-pcie-80gb",
-      "price": 0.6667,
+      "price": 0.833,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
         "gpu_model": "H100 PCIE",
         "vram_gb": 80,
-        "sample_size": 12,
+        "sample_size": 13,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-21T02:17:37Z"
+        "observed_at": "2026-12-21T03:17:38Z"
       },
       "fixture": false
     },
     "previous_price": 1.6,
-    "delta_pct": 58.3,
-    "reason": "price moved 58.3% (> 40% limit)"
+    "delta_pct": 47.9,
+    "reason": "price moved 47.9% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-batch-output:global:list",
+      "provider": "openrouter",
+      "sku": "deepseek-deepseek-v4.1-flash-1214-batch-output",
+      "price": 0.191,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+        "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
+        "observed_at": "2026-12-21T03:17:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.129,
+    "delta_pct": 48.1,
+    "reason": "price moved 48.1% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-21T02:17:37Z"
+        "observed_at": "2026-12-21T03:17:38Z"
       },
       "fixture": false
     },
@@ -68,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-21T02:17:37Z"
+        "observed_at": "2026-12-21T03:17:38Z"
       },
       "fixture": false
     },
@@ -94,7 +145,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-21T02:17:37Z"
+        "observed_at": "2026-12-21T03:17:38Z"
       },
       "fixture": false
     },
@@ -120,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-21T02:17:37Z"
+        "observed_at": "2026-12-21T03:17:38Z"
       },
       "fixture": false
     },
@@ -146,13 +197,39 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
-        "observed_at": "2026-12-21T02:17:37Z"
+        "observed_at": "2026-12-21T03:17:38Z"
       },
       "fixture": false
     },
     "previous_price": 0.05,
     "delta_pct": 160.0,
     "reason": "price moved 160.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:qwen-qwen3.8-27b-tee-input:global:list",
+      "provider": "openrouter",
+      "sku": "qwen-qwen3.8-27b-tee-input",
+      "price": 0.04,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "qwen/qwen3.8-27b:tee",
+        "model_name": "Qwen: Qwen3.8 27B (TEE)",
+        "context_length": 262144,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/qwen/qwen3.8-27b:tee",
+        "observed_at": "2026-12-21T03:17:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.075,
+    "delta_pct": 46.7,
+    "reason": "price moved 46.7% (> 40% limit)"
   },
   {
     "offer": {
@@ -172,7 +249,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-21T02:17:37Z"
+        "observed_at": "2026-12-21T03:17:38Z"
       },
       "fixture": false
     },
@@ -198,7 +275,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-21T02:17:37Z"
+        "observed_at": "2026-12-21T03:17:38Z"
       },
       "fixture": false
     },
@@ -224,7 +301,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
-        "observed_at": "2026-12-21T02:17:37Z"
+        "observed_at": "2026-12-21T03:17:38Z"
       },
       "fixture": false
     },
@@ -250,7 +327,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-235b-a22b-2507",
-        "observed_at": "2026-12-21T02:17:37Z"
+        "observed_at": "2026-12-21T03:17:38Z"
       },
       "fixture": false
     },
