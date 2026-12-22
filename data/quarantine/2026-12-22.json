@@ -4,50 +4,50 @@
       "id": "vast:h100-sxm-80gb:global:spot",
       "provider": "vast",
       "sku": "h100-sxm-80gb",
-      "price": 0.52,
+      "price": 0.6667,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
         "gpu_model": "H100 SXM",
         "vram_gb": 80,
-        "sample_size": 6,
+        "sample_size": 8,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
     "previous_price": 1.6667,
-    "delta_pct": 68.8,
-    "reason": "price moved 68.8% (> 40% limit)"
+    "delta_pct": 60.0,
+    "reason": "price moved 60.0% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "vast:rtx-4090-48gb:global:spot",
+      "id": "vast:h200-141gb:global:spot",
       "provider": "vast",
-      "sku": "rtx-4090-48gb",
-      "price": 0.375,
+      "sku": "h200-141gb",
+      "price": 0.6447,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "RTX 4090",
-        "vram_gb": 48,
-        "sample_size": 28,
+        "gpu_model": "H200",
+        "vram_gb": 141,
+        "sample_size": 11,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
-    "previous_price": 0.25,
-    "delta_pct": 50.0,
-    "reason": "price moved 50.0% (> 40% limit)"
+    "previous_price": 1.1765,
+    "delta_pct": 45.2,
+    "reason": "price moved 45.2% (> 40% limit)"
   },
   {
     "offer": {
@@ -61,12 +61,12 @@
       "attrs": {
         "gpu_model": "RTX PRO 5000",
         "vram_gb": 48,
-        "sample_size": 29,
+        "sample_size": 32,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
@@ -92,7 +92,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
@@ -118,7 +118,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
@@ -144,7 +144,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
@@ -170,7 +170,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
@@ -196,7 +196,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
@@ -222,7 +222,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
@@ -248,7 +248,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
@@ -274,7 +274,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
@@ -300,7 +300,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
@@ -326,7 +326,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
@@ -352,7 +352,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-120b",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
@@ -378,12 +378,38 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-120b",
-        "observed_at": "2026-12-22T01:17:01Z"
+        "observed_at": "2026-12-22T02:17:17Z"
       },
       "fixture": false
     },
     "previous_price": 0.17,
     "delta_pct": 111.8,
     "reason": "price moved 111.8% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemma-3-4b-it-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemma-3-4b-it-output",
+      "price": 0.05,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemma-3-4b-it",
+        "model_name": "Google: Gemma 3 4B",
+        "context_length": 131072,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemma-3-4b-it",
+        "observed_at": "2026-12-22T02:17:17Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.1,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
   }
 ]
