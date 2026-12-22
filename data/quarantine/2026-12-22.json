@@ -1,78 +1,28 @@
 [
   {
     "offer": {
-      "id": "vast:h100-sxm-80gb:global:spot",
-      "provider": "vast",
-      "sku": "h100-sxm-80gb",
-      "price": 0.6667,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "H100 SXM",
-        "vram_gb": 80,
-        "sample_size": 8,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-22T02:17:17Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 1.6667,
-    "delta_pct": 60.0,
-    "reason": "price moved 60.0% (> 40% limit)"
-  },
-  {
-    "offer": {
       "id": "vast:h200-141gb:global:spot",
       "provider": "vast",
       "sku": "h200-141gb",
-      "price": 0.6447,
+      "price": 3.5526,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
         "gpu_model": "H200",
         "vram_gb": 141,
-        "sample_size": 11,
+        "sample_size": 7,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
     "previous_price": 1.1765,
-    "delta_pct": 45.2,
-    "reason": "price moved 45.2% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:rtx-pro-5000-48gb:global:spot",
-      "provider": "vast",
-      "sku": "rtx-pro-5000-48gb",
-      "price": 0.4,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "RTX PRO 5000",
-        "vram_gb": 48,
-        "sample_size": 32,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-22T02:17:17Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.2667,
-    "delta_pct": 50.0,
-    "reason": "price moved 50.0% (> 40% limit)"
+    "delta_pct": 202.0,
+    "reason": "price moved 202.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -92,7 +42,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
@@ -118,7 +68,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
@@ -144,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
@@ -170,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
@@ -196,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
@@ -222,7 +172,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
@@ -248,7 +198,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
@@ -274,7 +224,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
@@ -300,7 +250,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
@@ -326,7 +276,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
@@ -352,7 +302,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-120b",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
@@ -378,7 +328,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-120b",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
@@ -404,7 +354,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-4b-it",
-        "observed_at": "2026-12-22T02:17:17Z"
+        "observed_at": "2026-12-22T03:17:57Z"
       },
       "fixture": false
     },
