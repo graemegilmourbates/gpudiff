@@ -4,100 +4,50 @@
       "id": "vast:h100-sxm-80gb:global:spot",
       "provider": "vast",
       "sku": "h100-sxm-80gb",
-      "price": 0.52,
+      "price": 0.8889,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
         "gpu_model": "H100 SXM",
         "vram_gb": 80,
-        "sample_size": 9,
+        "sample_size": 11,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-22T19:17:50Z"
+        "observed_at": "2026-12-22T20:17:06Z"
       },
       "fixture": false
     },
     "previous_price": 1.6667,
-    "delta_pct": 68.8,
-    "reason": "price moved 68.8% (> 40% limit)"
+    "delta_pct": 46.7,
+    "reason": "price moved 46.7% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "vast:h200-nvl-141gb:global:spot",
+      "id": "vast:h200-141gb:global:spot",
       "provider": "vast",
-      "sku": "h200-nvl-141gb",
-      "price": 2.2667,
+      "sku": "h200-141gb",
+      "price": 2.156,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "H200 NVL",
+        "gpu_model": "H200",
         "vram_gb": 141,
-        "sample_size": 35,
+        "sample_size": 11,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-22T19:17:50Z"
+        "observed_at": "2026-12-22T20:17:06Z"
       },
       "fixture": false
     },
-    "previous_price": 1.2671,
-    "delta_pct": 78.9,
-    "reason": "price moved 78.9% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:a100-pcie-80gb:global:spot",
-      "provider": "vast",
-      "sku": "a100-pcie-80gb",
-      "price": 0.1333,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "A100 PCIE",
-        "vram_gb": 80,
-        "sample_size": 21,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-22T19:17:50Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.5333,
-    "delta_pct": 75.0,
-    "reason": "price moved 75.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:rtx-pro-5000-48gb:global:spot",
-      "provider": "vast",
-      "sku": "rtx-pro-5000-48gb",
-      "price": 0.4,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "RTX PRO 5000",
-        "vram_gb": 48,
-        "sample_size": 28,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-22T19:17:50Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.2667,
-    "delta_pct": 50.0,
-    "reason": "price moved 50.0% (> 40% limit)"
+    "previous_price": 1.1765,
+    "delta_pct": 83.3,
+    "reason": "price moved 83.3% (> 40% limit)"
   },
   {
     "offer": {
@@ -117,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-22T19:17:50Z"
+        "observed_at": "2026-12-22T20:17:06Z"
       },
       "fixture": false
     },
@@ -143,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-22T19:17:50Z"
+        "observed_at": "2026-12-22T20:17:06Z"
       },
       "fixture": false
     },
@@ -169,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
-        "observed_at": "2026-12-22T19:17:50Z"
+        "observed_at": "2026-12-22T20:17:06Z"
       },
       "fixture": false
     },
@@ -195,7 +145,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~z-ai/glm-flash-latest",
-        "observed_at": "2026-12-22T19:17:50Z"
+        "observed_at": "2026-12-22T20:17:06Z"
       },
       "fixture": false
     },
@@ -221,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
-        "observed_at": "2026-12-22T19:17:50Z"
+        "observed_at": "2026-12-22T20:17:06Z"
       },
       "fixture": false
     },
@@ -247,7 +197,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5.3-flash",
-        "observed_at": "2026-12-22T19:17:50Z"
+        "observed_at": "2026-12-22T20:17:06Z"
       },
       "fixture": false
     },
@@ -273,7 +223,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-120b",
-        "observed_at": "2026-12-22T19:17:50Z"
+        "observed_at": "2026-12-22T20:17:06Z"
       },
       "fixture": false
     },
@@ -299,7 +249,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-120b",
-        "observed_at": "2026-12-22T19:17:50Z"
+        "observed_at": "2026-12-22T20:17:06Z"
       },
       "fixture": false
     },
@@ -325,38 +275,12 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-4b-it",
-        "observed_at": "2026-12-22T19:17:50Z"
+        "observed_at": "2026-12-22T20:17:06Z"
       },
       "fixture": false
     },
     "previous_price": 0.1,
     "delta_pct": 50.0,
     "reason": "price moved 50.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:google-gemma-3-27b-it-output:global:list",
-      "provider": "openrouter",
-      "sku": "google-gemma-3-27b-it-output",
-      "price": 0.45,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "google/gemma-3-27b-it",
-        "model_name": "Google: Gemma 3 27B",
-        "context_length": 131072,
-        "direction": "output",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/google/gemma-3-27b-it",
-        "observed_at": "2026-12-22T19:17:50Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.16,
-    "delta_pct": 181.3,
-    "reason": "price moved 181.3% (> 40% limit)"
   }
 ]
