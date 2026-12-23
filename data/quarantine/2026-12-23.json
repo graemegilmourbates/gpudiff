@@ -1,31 +1,6 @@
 [
   {
     "offer": {
-      "id": "vast:a100-pcie-80gb:global:spot",
-      "provider": "vast",
-      "sku": "a100-pcie-80gb",
-      "price": 0.235,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "A100 PCIE",
-        "vram_gb": 80,
-        "sample_size": 20,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-23T10:17:07Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.6667,
-    "delta_pct": 64.8,
-    "reason": "price moved 64.8% (> 40% limit)"
-  },
-  {
-    "offer": {
       "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-output:global:list",
       "provider": "openrouter",
       "sku": "deepseek-deepseek-v4.1-flash-1214-output",
@@ -42,13 +17,39 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-23T10:17:07Z"
+        "observed_at": "2026-12-23T11:17:52Z"
       },
       "fixture": false
     },
     "previous_price": 0.6,
     "delta_pct": 78.3,
     "reason": "price moved 78.3% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-batch-output:global:list",
+      "provider": "openrouter",
+      "sku": "deepseek-deepseek-v4.1-flash-1214-batch-output",
+      "price": 0.102,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "deepseek/deepseek-v4.1-flash-1214:batch",
+        "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
+        "observed_at": "2026-12-23T11:17:52Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.174,
+    "delta_pct": 41.4,
+    "reason": "price moved 41.4% (> 40% limit)"
   },
   {
     "offer": {
@@ -68,7 +69,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-        "observed_at": "2026-12-23T10:17:07Z"
+        "observed_at": "2026-12-23T11:17:52Z"
       },
       "fixture": false
     },
@@ -94,7 +95,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-        "observed_at": "2026-12-23T10:17:07Z"
+        "observed_at": "2026-12-23T11:17:52Z"
       },
       "fixture": false
     },
@@ -120,7 +121,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-23T10:17:07Z"
+        "observed_at": "2026-12-23T11:17:52Z"
       },
       "fixture": false
     },
@@ -146,7 +147,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-23T10:17:07Z"
+        "observed_at": "2026-12-23T11:17:52Z"
       },
       "fixture": false
     },
@@ -172,7 +173,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-23T10:17:07Z"
+        "observed_at": "2026-12-23T11:17:52Z"
       },
       "fixture": false
     },
@@ -198,7 +199,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
-        "observed_at": "2026-12-23T10:17:07Z"
+        "observed_at": "2026-12-23T11:17:52Z"
       },
       "fixture": false
     },
