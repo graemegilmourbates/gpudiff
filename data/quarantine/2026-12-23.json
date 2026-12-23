@@ -1,36 +1,60 @@
 [
   {
     "offer": {
-      "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-output:global:list",
-      "provider": "openrouter",
-      "sku": "deepseek-deepseek-v4.1-flash-1214-output",
-      "price": 0.13,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
+      "id": "vast:h100-sxm-80gb:global:spot",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 0.52,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "model_id": "deepseek/deepseek-v4.1-flash-1214",
-        "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-        "context_length": 1048576,
-        "direction": "output",
-        "metric": "openrouter_list"
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 11,
+        "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
-        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-23T12:17:54Z"
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-23T13:17:23Z"
       },
       "fixture": false
     },
-    "previous_price": 0.6,
-    "delta_pct": 78.3,
-    "reason": "price moved 78.3% (> 40% limit)"
+    "previous_price": 1.6667,
+    "delta_pct": 68.8,
+    "reason": "price moved 68.8% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:a100-pcie-80gb:global:spot",
+      "provider": "vast",
+      "sku": "a100-pcie-80gb",
+      "price": 0.1333,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "A100 PCIE",
+        "vram_gb": 80,
+        "sample_size": 20,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-23T13:17:23Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.6667,
+    "delta_pct": 80.0,
+    "reason": "price moved 80.0% (> 40% limit)"
   },
   {
     "offer": {
       "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-batch-input:global:list",
       "provider": "openrouter",
       "sku": "deepseek-deepseek-v4.1-flash-1214-batch-input",
-      "price": 0.026,
+      "price": 0.024,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
@@ -43,20 +67,20 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-        "observed_at": "2026-12-23T12:17:54Z"
+        "observed_at": "2026-12-23T13:17:23Z"
       },
       "fixture": false
     },
     "previous_price": 0.045,
-    "delta_pct": 42.2,
-    "reason": "price moved 42.2% (> 40% limit)"
+    "delta_pct": 46.7,
+    "reason": "price moved 46.7% (> 40% limit)"
   },
   {
     "offer": {
       "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-batch-output:global:list",
       "provider": "openrouter",
       "sku": "deepseek-deepseek-v4.1-flash-1214-batch-output",
-      "price": 0.098,
+      "price": 0.093,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
@@ -69,13 +93,13 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-        "observed_at": "2026-12-23T12:17:54Z"
+        "observed_at": "2026-12-23T13:17:23Z"
       },
       "fixture": false
     },
     "previous_price": 0.174,
-    "delta_pct": 43.7,
-    "reason": "price moved 43.7% (> 40% limit)"
+    "delta_pct": 46.6,
+    "reason": "price moved 46.6% (> 40% limit)"
   },
   {
     "offer": {
@@ -95,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-        "observed_at": "2026-12-23T12:17:54Z"
+        "observed_at": "2026-12-23T13:17:23Z"
       },
       "fixture": false
     },
@@ -121,7 +145,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-        "observed_at": "2026-12-23T12:17:54Z"
+        "observed_at": "2026-12-23T13:17:23Z"
       },
       "fixture": false
     },
@@ -147,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-23T12:17:54Z"
+        "observed_at": "2026-12-23T13:17:23Z"
       },
       "fixture": false
     },
@@ -173,39 +197,13 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-23T12:17:54Z"
+        "observed_at": "2026-12-23T13:17:23Z"
       },
       "fixture": false
     },
     "previous_price": 0.3,
     "delta_pct": 100.0,
     "reason": "price moved 100.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:deepseek-deepseek-flash-latest-output:global:list",
-      "provider": "openrouter",
-      "sku": "deepseek-deepseek-flash-latest-output",
-      "price": 0.13,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "~deepseek/deepseek-flash-latest",
-        "model_name": "DeepSeek: DeepSeek Flash Latest",
-        "context_length": 1048576,
-        "direction": "output",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-23T12:17:54Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.6,
-    "delta_pct": 78.3,
-    "reason": "price moved 78.3% (> 40% limit)"
   },
   {
     "offer": {
@@ -225,7 +223,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
-        "observed_at": "2026-12-23T12:17:54Z"
+        "observed_at": "2026-12-23T13:17:23Z"
       },
       "fixture": false
     },
