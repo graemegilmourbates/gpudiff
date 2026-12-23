@@ -1,6 +1,31 @@
 [
   {
     "offer": {
+      "id": "vast:h100-sxm-80gb:global:spot",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 0.85,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 12,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-23T08:17:33Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.6667,
+    "delta_pct": 49.0,
+    "reason": "price moved 49.0% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-output:global:list",
       "provider": "openrouter",
       "sku": "deepseek-deepseek-v4.1-flash-1214-output",
@@ -17,39 +42,13 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-23T07:17:25Z"
+        "observed_at": "2026-12-23T08:17:33Z"
       },
       "fixture": false
     },
     "previous_price": 0.6,
     "delta_pct": 78.3,
     "reason": "price moved 78.3% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:moonshotai-kimi-pro-latest-input:global:list",
-      "provider": "openrouter",
-      "sku": "moonshotai-kimi-pro-latest-input",
-      "price": 1.41,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "~moonshotai/kimi-pro-latest",
-        "model_name": "MoonshotAI: Kimi Pro Latest",
-        "context_length": 1048576,
-        "direction": "input",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
-        "observed_at": "2026-12-23T07:17:25Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.2298,
-    "delta_pct": 513.6,
-    "reason": "price moved 513.6% (> 40% limit)"
   },
   {
     "offer": {
@@ -69,7 +68,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-        "observed_at": "2026-12-23T07:17:25Z"
+        "observed_at": "2026-12-23T08:17:33Z"
       },
       "fixture": false
     },
@@ -95,39 +94,13 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
-        "observed_at": "2026-12-23T07:17:25Z"
+        "observed_at": "2026-12-23T08:17:33Z"
       },
       "fixture": false
     },
     "previous_price": 0.099,
     "delta_pct": 142.4,
     "reason": "price moved 142.4% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:moonshotai-kimi-k3.1-pro-input:global:list",
-      "provider": "openrouter",
-      "sku": "moonshotai-kimi-k3.1-pro-input",
-      "price": 1.41,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "moonshotai/kimi-k3.1-pro",
-        "model_name": "MoonshotAI: Kimi K3.1 Pro",
-        "context_length": 1048576,
-        "direction": "input",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
-        "observed_at": "2026-12-23T07:17:25Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.2298,
-    "delta_pct": 513.6,
-    "reason": "price moved 513.6% (> 40% limit)"
   },
   {
     "offer": {
@@ -147,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-23T07:17:25Z"
+        "observed_at": "2026-12-23T08:17:33Z"
       },
       "fixture": false
     },
@@ -173,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-23T07:17:25Z"
+        "observed_at": "2026-12-23T08:17:33Z"
       },
       "fixture": false
     },
@@ -199,7 +172,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-23T07:17:25Z"
+        "observed_at": "2026-12-23T08:17:33Z"
       },
       "fixture": false
     },
@@ -225,7 +198,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-23T07:17:25Z"
+        "observed_at": "2026-12-23T08:17:33Z"
       },
       "fixture": false
     },
@@ -251,7 +224,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-23T07:17:25Z"
+        "observed_at": "2026-12-23T08:17:33Z"
       },
       "fixture": false
     },
@@ -277,7 +250,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-23T07:17:25Z"
+        "observed_at": "2026-12-23T08:17:33Z"
       },
       "fixture": false
     },
@@ -303,7 +276,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-23T07:17:25Z"
+        "observed_at": "2026-12-23T08:17:33Z"
       },
       "fixture": false
     },
@@ -329,7 +302,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
-        "observed_at": "2026-12-23T07:17:25Z"
+        "observed_at": "2026-12-23T08:17:33Z"
       },
       "fixture": false
     },
