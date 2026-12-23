@@ -1,6 +1,135 @@
 [
   {
     "offer": {
+      "id": "vast:h100-sxm-80gb:global:spot",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 0.52,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 10,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-23T05:17:21Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.6667,
+    "delta_pct": 68.8,
+    "reason": "price moved 68.8% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:moonshotai-kimi-pro-latest-input:global:list",
+      "provider": "openrouter",
+      "sku": "moonshotai-kimi-pro-latest-input",
+      "price": 1.41,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~moonshotai/kimi-pro-latest",
+        "model_name": "MoonshotAI: Kimi Pro Latest",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest",
+        "observed_at": "2026-12-23T05:17:21Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.2298,
+    "delta_pct": 513.6,
+    "reason": "price moved 513.6% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:thinkingmachines-inkling-2-mini-input:global:list",
+      "provider": "openrouter",
+      "sku": "thinkingmachines-inkling-2-mini-input",
+      "price": 0.06,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "thinkingmachines/inkling-2-mini",
+        "model_name": "Thinking Machines: Inkling 2 Mini",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+        "observed_at": "2026-12-23T05:17:21Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.0248,
+    "delta_pct": 141.9,
+    "reason": "price moved 141.9% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:thinkingmachines-inkling-2-mini-output:global:list",
+      "provider": "openrouter",
+      "sku": "thinkingmachines-inkling-2-mini-output",
+      "price": 0.24,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "thinkingmachines/inkling-2-mini",
+        "model_name": "Thinking Machines: Inkling 2 Mini",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/thinkingmachines/inkling-2-mini",
+        "observed_at": "2026-12-23T05:17:21Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.099,
+    "delta_pct": 142.4,
+    "reason": "price moved 142.4% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:moonshotai-kimi-k3.1-pro-input:global:list",
+      "provider": "openrouter",
+      "sku": "moonshotai-kimi-k3.1-pro-input",
+      "price": 1.41,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "moonshotai/kimi-k3.1-pro",
+        "model_name": "MoonshotAI: Kimi K3.1 Pro",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro",
+        "observed_at": "2026-12-23T05:17:21Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.2298,
+    "delta_pct": 513.6,
+    "reason": "price moved 513.6% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "openrouter:minimax-minimax-m3.1-flash-input:global:list",
       "provider": "openrouter",
       "sku": "minimax-minimax-m3.1-flash-input",
@@ -17,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-23T04:17:54Z"
+        "observed_at": "2026-12-23T05:17:21Z"
       },
       "fixture": false
     },
@@ -43,7 +172,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-23T04:17:54Z"
+        "observed_at": "2026-12-23T05:17:21Z"
       },
       "fixture": false
     },
@@ -69,7 +198,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.5-35b-a3b",
-        "observed_at": "2026-12-23T04:17:54Z"
+        "observed_at": "2026-12-23T05:17:21Z"
       },
       "fixture": false
     },
