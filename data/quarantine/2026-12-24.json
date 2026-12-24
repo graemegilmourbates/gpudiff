@@ -11,12 +11,12 @@
       "attrs": {
         "gpu_model": "A100 SXM4",
         "vram_gb": 80,
-        "sample_size": 18,
+        "sample_size": 20,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-24T17:17:57Z"
+        "observed_at": "2026-12-24T18:17:12Z"
       },
       "fixture": false
     },
@@ -41,13 +41,38 @@
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-24T17:17:57Z"
+        "observed_at": "2026-12-24T18:17:12Z"
       },
       "fixture": false
     },
     "previous_price": 0.2,
     "delta_pct": 40.0,
     "reason": "price moved 40.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:rtx-pro-5000-72gb:global:on-demand",
+      "provider": "vast",
+      "sku": "rtx-pro-5000-72gb",
+      "price": 0.9313,
+      "unit": "usd_per_hour",
+      "pricing_type": "on_demand",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "RTX PRO 5000",
+        "vram_gb": 72,
+        "sample_size": 5,
+        "metric": "p25_per_gpu_dph_verified"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-24T18:17:12Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.617,
+    "delta_pct": 50.9,
+    "reason": "price moved 50.9% (> 40% limit)"
   },
   {
     "offer": {
@@ -67,7 +92,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/tencent/hy4-flash",
-        "observed_at": "2026-12-24T17:17:57Z"
+        "observed_at": "2026-12-24T18:17:12Z"
       },
       "fixture": false
     },
@@ -93,7 +118,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/tencent/hy4-flash",
-        "observed_at": "2026-12-24T17:17:57Z"
+        "observed_at": "2026-12-24T18:17:12Z"
       },
       "fixture": false
     },
@@ -119,7 +144,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
-        "observed_at": "2026-12-24T17:17:57Z"
+        "observed_at": "2026-12-24T18:17:12Z"
       },
       "fixture": false
     },
@@ -145,7 +170,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
-        "observed_at": "2026-12-24T17:17:57Z"
+        "observed_at": "2026-12-24T18:17:12Z"
       },
       "fixture": false
     },
@@ -172,7 +197,7 @@
       },
       "provenance": {
         "url": "https://deepinfra.com/models",
-        "observed_at": "2026-12-24T17:17:57Z"
+        "observed_at": "2026-12-24T18:17:12Z"
       },
       "fixture": false
     },
@@ -199,7 +224,7 @@
       },
       "provenance": {
         "url": "https://deepinfra.com/models",
-        "observed_at": "2026-12-24T17:17:57Z"
+        "observed_at": "2026-12-24T18:17:12Z"
       },
       "fixture": false
     },
