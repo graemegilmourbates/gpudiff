@@ -1,0 +1,107 @@
+[
+  {
+    "offer": {
+      "id": "vast:a100-pcie-80gb:global:spot",
+      "provider": "vast",
+      "sku": "a100-pcie-80gb",
+      "price": 0.134,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "A100 PCIE",
+        "vram_gb": 80,
+        "sample_size": 21,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-24T00:18:05Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.5333,
+    "delta_pct": 74.9,
+    "reason": "price moved 74.9% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:nvidia-nemotron-3-ultra-550b-a55b-output:global:list",
+      "provider": "openrouter",
+      "sku": "nvidia-nemotron-3-ultra-550b-a55b-output",
+      "price": 2.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "nvidia/nemotron-3-ultra-550b-a55b",
+        "model_name": "NVIDIA: Nemotron 3 Ultra",
+        "context_length": 262144,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b",
+        "observed_at": "2026-12-24T00:18:05Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.2,
+    "delta_pct": 66.7,
+    "reason": "price moved 66.7% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "deepinfra:deepseek-v4-flash-vision-exp-input:global:list",
+      "provider": "deepinfra",
+      "sku": "deepseek-v4-flash-vision-exp-input",
+      "price": 0.2156,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+        "canonical": "deepseek-v4-flash-vision-exp",
+        "direction": "input",
+        "context_length": 1048576,
+        "routes_collapsed": 1,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://deepinfra.com/models",
+        "observed_at": "2026-12-24T00:18:05Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.44,
+    "delta_pct": 51.0,
+    "reason": "price moved 51.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "deepinfra:deepseek-v4-flash-vision-exp-output:global:list",
+      "provider": "deepinfra",
+      "sku": "deepseek-v4-flash-vision-exp-output",
+      "price": 0.6468,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+        "canonical": "deepseek-v4-flash-vision-exp",
+        "direction": "output",
+        "context_length": 1048576,
+        "routes_collapsed": 1,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://deepinfra.com/models",
+        "observed_at": "2026-12-24T00:18:05Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.32,
+    "delta_pct": 51.0,
+    "reason": "price moved 51.0% (> 40% limit)"
+  }
+]
