@@ -138217,6 +138217,16 @@
   {
     "date": "2026-12-24",
     "kind": "added",
+    "id": "runpod:l40-48gb:secure-cloud:on-demand",
+    "provider": "runpod",
+    "sku": "l40-48gb",
+    "price": 0.82,
+    "unit": "usd_per_hour",
+    "summary": "runpod listed l40-48gb at 0.82 usd_per_hour"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "added",
     "id": "runpod:l40s-48gb:secure-cloud:on-demand",
     "provider": "runpod",
     "sku": "l40s-48gb",
@@ -138237,36 +138247,6 @@
   {
     "date": "2026-12-24",
     "kind": "added",
-    "id": "runpod:rtx-3080-10gb:community-cloud:on-demand",
-    "provider": "runpod",
-    "sku": "rtx-3080-10gb",
-    "price": 0.17,
-    "unit": "usd_per_hour",
-    "summary": "runpod listed rtx-3080-10gb at 0.17 usd_per_hour"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "added",
-    "id": "runpod:rtx-3090-24gb:community-cloud:on-demand",
-    "provider": "runpod",
-    "sku": "rtx-3090-24gb",
-    "price": 0.22,
-    "unit": "usd_per_hour",
-    "summary": "runpod listed rtx-3090-24gb at 0.22 usd_per_hour"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "added",
-    "id": "runpod:rtx-5000-ada-32gb:community-cloud:on-demand",
-    "provider": "runpod",
-    "sku": "rtx-5000-ada-32gb",
-    "price": 0.49,
-    "unit": "usd_per_hour",
-    "summary": "runpod listed rtx-5000-ada-32gb at 0.49 usd_per_hour"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "added",
     "id": "runpod:rtx-5080-16gb:community-cloud:on-demand",
     "provider": "runpod",
     "sku": "rtx-5080-16gb",
@@ -138277,12 +138257,22 @@
   {
     "date": "2026-12-24",
     "kind": "added",
-    "id": "runpod:rtx-a4500-20gb:community-cloud:on-demand",
+    "id": "runpod:rtx-6000-ada-48gb:secure-cloud:on-demand",
     "provider": "runpod",
-    "sku": "rtx-a4500-20gb",
-    "price": 0.19,
+    "sku": "rtx-6000-ada-48gb",
+    "price": 1.09,
     "unit": "usd_per_hour",
-    "summary": "runpod listed rtx-a4500-20gb at 0.19 usd_per_hour"
+    "summary": "runpod listed rtx-6000-ada-48gb at 1.09 usd_per_hour"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "added",
+    "id": "runpod:rtx-a6000-48gb:secure-cloud:on-demand",
+    "provider": "runpod",
+    "sku": "rtx-a6000-48gb",
+    "price": 0.69,
+    "unit": "usd_per_hour",
+    "summary": "runpod listed rtx-a6000-48gb at 0.69 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138297,22 +138287,12 @@
   {
     "date": "2026-12-24",
     "kind": "added",
-    "id": "vast:h100-nvl-94gb:global:on-demand",
-    "provider": "vast",
-    "sku": "h100-nvl-94gb",
-    "price": 2.8844,
+    "id": "runpod:rtx-pro-4500-se-32gb:secure-cloud:on-demand",
+    "provider": "runpod",
+    "sku": "rtx-pro-4500-se-32gb",
+    "price": 0.72,
     "unit": "usd_per_hour",
-    "summary": "vast listed h100-nvl-94gb at 2.8844 usd_per_hour"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "added",
-    "id": "vast:h100-nvl-94gb:global:spot",
-    "provider": "vast",
-    "sku": "h100-nvl-94gb",
-    "price": 1.9333,
-    "unit": "usd_per_hour",
-    "summary": "vast listed h100-nvl-94gb at 1.9333 usd_per_hour"
+    "summary": "runpod listed rtx-pro-4500-se-32gb at 0.72 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138320,9 +138300,9 @@
     "id": "vast:h100-sxm-80gb:global:on-demand",
     "provider": "vast",
     "sku": "h100-sxm-80gb",
-    "price": 3.3024,
+    "price": 2.6667,
     "unit": "usd_per_hour",
-    "summary": "vast listed h100-sxm-80gb at 3.3024 usd_per_hour"
+    "summary": "vast listed h100-sxm-80gb at 2.6667 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138330,9 +138310,9 @@
     "id": "vast:h100-sxm-80gb:global:spot",
     "provider": "vast",
     "sku": "h100-sxm-80gb",
-    "price": 0.52,
+    "price": 0.44,
     "unit": "usd_per_hour",
-    "summary": "vast listed h100-sxm-80gb at 0.52 usd_per_hour"
+    "summary": "vast listed h100-sxm-80gb at 0.44 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138417,50 +138397,10 @@
   {
     "date": "2026-12-24",
     "kind": "removed",
-    "id": "runpod:a40-48gb:secure-cloud:on-demand",
+    "id": "runpod:mi350x-294gb:secure-cloud:on-demand",
     "provider": "runpod",
-    "sku": "a40-48gb",
-    "summary": "runpod delisted a40-48gb"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "removed",
-    "id": "runpod:rtx-2000-ada-16gb:secure-cloud:on-demand",
-    "provider": "runpod",
-    "sku": "rtx-2000-ada-16gb",
-    "summary": "runpod delisted rtx-2000-ada-16gb"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "removed",
-    "id": "runpod:rtx-3090-24gb:secure-cloud:on-demand",
-    "provider": "runpod",
-    "sku": "rtx-3090-24gb",
-    "summary": "runpod delisted rtx-3090-24gb"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "removed",
-    "id": "vast:a100-pcie-80gb:global:spot",
-    "provider": "vast",
-    "sku": "a100-pcie-80gb",
-    "summary": "vast delisted a100-pcie-80gb"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "removed",
-    "id": "vast:h200-141gb:global:spot",
-    "provider": "vast",
-    "sku": "h200-141gb",
-    "summary": "vast delisted h200-141gb"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "removed",
-    "id": "vast:h200-nvl-141gb:global:spot",
-    "provider": "vast",
-    "sku": "h200-nvl-141gb",
-    "summary": "vast delisted h200-nvl-141gb"
+    "sku": "mi350x-294gb",
+    "summary": "runpod delisted mi350x-294gb"
   },
   {
     "date": "2026-12-24",
@@ -138572,35 +138512,24 @@
   {
     "date": "2026-12-24",
     "kind": "price_change",
-    "id": "vast:a100-pcie-40gb:global:on-demand",
-    "provider": "vast",
-    "sku": "a100-pcie-40gb",
-    "old_price": 0.6407,
-    "new_price": 0.637,
-    "pct": -0.6,
-    "summary": "vast cut a100-pcie-40gb 0.6%: 0.6407 \u2192 0.637 usd_per_hour"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "price_change",
     "id": "vast:a100-pcie-40gb:global:spot",
     "provider": "vast",
     "sku": "a100-pcie-40gb",
     "old_price": 0.464,
-    "new_price": 0.4,
-    "pct": -13.8,
-    "summary": "vast cut a100-pcie-40gb 13.8%: 0.464 \u2192 0.4 usd_per_hour"
+    "new_price": 0.52,
+    "pct": 12.1,
+    "summary": "vast raised a100-pcie-40gb 12.1%: 0.464 \u2192 0.52 usd_per_hour"
   },
   {
     "date": "2026-12-24",
     "kind": "price_change",
-    "id": "vast:a100-pcie-80gb:global:on-demand",
+    "id": "vast:a100-pcie-80gb:global:spot",
     "provider": "vast",
     "sku": "a100-pcie-80gb",
-    "old_price": 0.8672,
-    "new_price": 0.8678,
-    "pct": 0.1,
-    "summary": "vast raised a100-pcie-80gb 0.1%: 0.8672 \u2192 0.8678 usd_per_hour"
+    "old_price": 0.5333,
+    "new_price": 0.4,
+    "pct": -25.0,
+    "summary": "vast cut a100-pcie-80gb 25.0%: 0.5333 \u2192 0.4 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138609,9 +138538,9 @@
     "provider": "vast",
     "sku": "a100-sxm4-40gb",
     "old_price": 0.657,
-    "new_price": 0.4735,
-    "pct": -27.9,
-    "summary": "vast cut a100-sxm4-40gb 27.9%: 0.657 \u2192 0.4735 usd_per_hour"
+    "new_price": 0.5111,
+    "pct": -22.2,
+    "summary": "vast cut a100-sxm4-40gb 22.2%: 0.657 \u2192 0.5111 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138631,9 +138560,9 @@
     "provider": "vast",
     "sku": "a100-sxm4-80gb",
     "old_price": 0.9444,
-    "new_price": 0.9881,
-    "pct": 4.6,
-    "summary": "vast raised a100-sxm4-80gb 4.6%: 0.9444 \u2192 0.9881 usd_per_hour"
+    "new_price": 0.9482,
+    "pct": 0.4,
+    "summary": "vast raised a100-sxm4-80gb 0.4%: 0.9444 \u2192 0.9482 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138653,9 +138582,20 @@
     "provider": "vast",
     "sku": "b200-180gb",
     "old_price": 7.5026,
-    "new_price": 7.5052,
-    "pct": 0.0,
-    "summary": "vast raised b200-180gb 0.0%: 7.5026 \u2192 7.5052 usd_per_hour"
+    "new_price": 7.3867,
+    "pct": -1.5,
+    "summary": "vast cut b200-180gb 1.5%: 7.5026 \u2192 7.3867 usd_per_hour"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "price_change",
+    "id": "vast:b200-180gb:global:spot",
+    "provider": "vast",
+    "sku": "b200-180gb",
+    "old_price": 6.25,
+    "new_price": 6.875,
+    "pct": 10.0,
+    "summary": "vast raised b200-180gb 10.0%: 6.25 \u2192 6.875 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138664,9 +138604,9 @@
     "provider": "vast",
     "sku": "h100-pcie-80gb",
     "old_price": 2.5344,
-    "new_price": 2.6678,
-    "pct": 5.3,
-    "summary": "vast raised h100-pcie-80gb 5.3%: 2.5344 \u2192 2.6678 usd_per_hour"
+    "new_price": 2.5356,
+    "pct": 0.0,
+    "summary": "vast raised h100-pcie-80gb 0.0%: 2.5344 \u2192 2.5356 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138675,9 +138615,9 @@
     "provider": "vast",
     "sku": "h100-pcie-80gb",
     "old_price": 1.3333,
-    "new_price": 1.6667,
-    "pct": 25.0,
-    "summary": "vast raised h100-pcie-80gb 25.0%: 1.3333 \u2192 1.6667 usd_per_hour"
+    "new_price": 1.6,
+    "pct": 20.0,
+    "summary": "vast raised h100-pcie-80gb 20.0%: 1.3333 \u2192 1.6 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138686,9 +138626,9 @@
     "provider": "vast",
     "sku": "h200-141gb",
     "old_price": 4.0793,
-    "new_price": 4.0796,
+    "new_price": 4.0802,
     "pct": 0.0,
-    "summary": "vast raised h200-141gb 0.0%: 4.0793 \u2192 4.0796 usd_per_hour"
+    "summary": "vast raised h200-141gb 0.0%: 4.0793 \u2192 4.0802 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138697,9 +138637,20 @@
     "provider": "vast",
     "sku": "h200-nvl-141gb",
     "old_price": 3.4719,
-    "new_price": 3.6009,
-    "pct": 3.7,
-    "summary": "vast raised h200-nvl-141gb 3.7%: 3.4719 \u2192 3.6009 usd_per_hour"
+    "new_price": 3.5356,
+    "pct": 1.8,
+    "summary": "vast raised h200-nvl-141gb 1.8%: 3.4719 \u2192 3.5356 usd_per_hour"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "price_change",
+    "id": "vast:h200-nvl-141gb:global:spot",
+    "provider": "vast",
+    "sku": "h200-nvl-141gb",
+    "old_price": 1.6667,
+    "new_price": 1.4667,
+    "pct": -12.0,
+    "summary": "vast cut h200-nvl-141gb 12.0%: 1.6667 \u2192 1.4667 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138719,9 +138670,9 @@
     "provider": "vast",
     "sku": "l40s-48gb",
     "old_price": 0.6015,
-    "new_price": 0.7337,
-    "pct": 22.0,
-    "summary": "vast raised l40s-48gb 22.0%: 0.6015 \u2192 0.7337 usd_per_hour"
+    "new_price": 0.603,
+    "pct": 0.2,
+    "summary": "vast raised l40s-48gb 0.2%: 0.6015 \u2192 0.603 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138730,9 +138681,9 @@
     "provider": "vast",
     "sku": "l40s-48gb",
     "old_price": 0.5333,
-    "new_price": 0.6,
-    "pct": 12.5,
-    "summary": "vast raised l40s-48gb 12.5%: 0.5333 \u2192 0.6 usd_per_hour"
+    "new_price": 0.4,
+    "pct": -25.0,
+    "summary": "vast cut l40s-48gb 25.0%: 0.5333 \u2192 0.4 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138741,20 +138692,9 @@
     "provider": "vast",
     "sku": "rtx-3090-24gb",
     "old_price": 0.1878,
-    "new_price": 0.1869,
-    "pct": -0.5,
-    "summary": "vast cut rtx-3090-24gb 0.5%: 0.1878 \u2192 0.1869 usd_per_hour"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "price_change",
-    "id": "vast:rtx-3090-24gb:global:spot",
-    "provider": "vast",
-    "sku": "rtx-3090-24gb",
-    "old_price": 0.1333,
-    "new_price": 0.1467,
-    "pct": 10.1,
-    "summary": "vast raised rtx-3090-24gb 10.1%: 0.1333 \u2192 0.1467 usd_per_hour"
+    "new_price": 0.1696,
+    "pct": -9.7,
+    "summary": "vast cut rtx-3090-24gb 9.7%: 0.1878 \u2192 0.1696 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138770,24 +138710,13 @@
   {
     "date": "2026-12-24",
     "kind": "price_change",
-    "id": "vast:rtx-4090-24gb:global:spot",
-    "provider": "vast",
-    "sku": "rtx-4090-24gb",
-    "old_price": 0.2667,
-    "new_price": 0.2933,
-    "pct": 10.0,
-    "summary": "vast raised rtx-4090-24gb 10.0%: 0.2667 \u2192 0.2933 usd_per_hour"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "price_change",
     "id": "vast:rtx-4090-48gb:global:on-demand",
     "provider": "vast",
     "sku": "rtx-4090-48gb",
     "old_price": 0.4544,
-    "new_price": 0.4444,
-    "pct": -2.2,
-    "summary": "vast cut rtx-4090-48gb 2.2%: 0.4544 \u2192 0.4444 usd_per_hour"
+    "new_price": 0.4311,
+    "pct": -5.1,
+    "summary": "vast cut rtx-4090-48gb 5.1%: 0.4544 \u2192 0.4311 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138807,20 +138736,9 @@
     "provider": "vast",
     "sku": "rtx-5090-32gb",
     "old_price": 0.4822,
-    "new_price": 0.537,
-    "pct": 11.4,
-    "summary": "vast raised rtx-5090-32gb 11.4%: 0.4822 \u2192 0.537 usd_per_hour"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "price_change",
-    "id": "vast:rtx-5090-32gb:global:spot",
-    "provider": "vast",
-    "sku": "rtx-5090-32gb",
-    "old_price": 0.456,
-    "new_price": 0.44,
-    "pct": -3.5,
-    "summary": "vast cut rtx-5090-32gb 3.5%: 0.456 \u2192 0.44 usd_per_hour"
+    "new_price": 0.5344,
+    "pct": 10.8,
+    "summary": "vast raised rtx-5090-32gb 10.8%: 0.4822 \u2192 0.5344 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138829,9 +138747,9 @@
     "provider": "vast",
     "sku": "rtx-a6000-48gb",
     "old_price": 0.4044,
-    "new_price": 0.4424,
-    "pct": 9.4,
-    "summary": "vast raised rtx-a6000-48gb 9.4%: 0.4044 \u2192 0.4424 usd_per_hour"
+    "new_price": 0.4421,
+    "pct": 9.3,
+    "summary": "vast raised rtx-a6000-48gb 9.3%: 0.4044 \u2192 0.4421 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138840,9 +138758,9 @@
     "provider": "vast",
     "sku": "rtx-pro-5000-48gb",
     "old_price": 0.6352,
-    "new_price": 0.6678,
-    "pct": 5.1,
-    "summary": "vast raised rtx-pro-5000-48gb 5.1%: 0.6352 \u2192 0.6678 usd_per_hour"
+    "new_price": 0.6556,
+    "pct": 3.2,
+    "summary": "vast raised rtx-pro-5000-48gb 3.2%: 0.6352 \u2192 0.6556 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138851,9 +138769,20 @@
     "provider": "vast",
     "sku": "rtx-pro-5000-48gb",
     "old_price": 0.3644,
-    "new_price": 0.4667,
-    "pct": 28.1,
-    "summary": "vast raised rtx-pro-5000-48gb 28.1%: 0.3644 \u2192 0.4667 usd_per_hour"
+    "new_price": 0.4,
+    "pct": 9.8,
+    "summary": "vast raised rtx-pro-5000-48gb 9.8%: 0.3644 \u2192 0.4 usd_per_hour"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "price_change",
+    "id": "vast:rtx-pro-5000-72gb:global:on-demand",
+    "provider": "vast",
+    "sku": "rtx-pro-5000-72gb",
+    "old_price": 0.617,
+    "new_price": 0.6207,
+    "pct": 0.6,
+    "summary": "vast raised rtx-pro-5000-72gb 0.6%: 0.617 \u2192 0.6207 usd_per_hour"
   },
   {
     "date": "2026-12-24",
@@ -138869,23 +138798,23 @@
   {
     "date": "2026-12-24",
     "kind": "price_change",
-    "id": "vast:rtx-pro-6000-s-96gb:global:on-demand",
-    "provider": "vast",
-    "sku": "rtx-pro-6000-s-96gb",
-    "old_price": 1.4689,
-    "new_price": 1.4678,
-    "pct": -0.1,
-    "summary": "vast cut rtx-pro-6000-s-96gb 0.1%: 1.4689 \u2192 1.4678 usd_per_hour"
-  },
-  {
-    "date": "2026-12-24",
-    "kind": "price_change",
     "id": "vast:rtx-pro-6000-ws-96gb:global:on-demand",
     "provider": "vast",
     "sku": "rtx-pro-6000-ws-96gb",
     "old_price": 1.4386,
-    "new_price": 1.4415,
-    "pct": 0.2,
-    "summary": "vast raised rtx-pro-6000-ws-96gb 0.2%: 1.4386 \u2192 1.4415 usd_per_hour"
+    "new_price": 1.3407,
+    "pct": -6.8,
+    "summary": "vast cut rtx-pro-6000-ws-96gb 6.8%: 1.4386 \u2192 1.3407 usd_per_hour"
+  },
+  {
+    "date": "2026-12-24",
+    "kind": "price_change",
+    "id": "vast:rtx-pro-6000-ws-96gb:global:spot",
+    "provider": "vast",
+    "sku": "rtx-pro-6000-ws-96gb",
+    "old_price": 0.9333,
+    "new_price": 0.8,
+    "pct": -14.3,
+    "summary": "vast cut rtx-pro-6000-ws-96gb 14.3%: 0.9333 \u2192 0.8 usd_per_hour"
   }
 ]
