@@ -1,28 +1,53 @@
 [
   {
     "offer": {
+      "id": "vast:h100-sxm-80gb:global:spot",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 0.52,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 8,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-25T13:18:00Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.0,
+    "delta_pct": 48.0,
+    "reason": "price moved 48.0% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "vast:h200-141gb:global:spot",
       "provider": "vast",
       "sku": "h200-141gb",
-      "price": 2.9434,
+      "price": 3.1579,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
         "gpu_model": "H200",
         "vram_gb": 141,
-        "sample_size": 14,
+        "sample_size": 7,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-25T12:17:28Z"
+        "observed_at": "2026-12-25T13:18:00Z"
       },
       "fixture": false
     },
     "previous_price": 1.5789,
-    "delta_pct": 86.4,
-    "reason": "price moved 86.4% (> 40% limit)"
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-25T12:17:28Z"
+        "observed_at": "2026-12-25T13:18:00Z"
       },
       "fixture": false
     },
@@ -68,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-25T12:17:28Z"
+        "observed_at": "2026-12-25T13:18:00Z"
       },
       "fixture": false
     },
@@ -94,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-25T12:17:28Z"
+        "observed_at": "2026-12-25T13:18:00Z"
       },
       "fixture": false
     },
@@ -120,7 +145,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-25T12:17:28Z"
+        "observed_at": "2026-12-25T13:18:00Z"
       },
       "fixture": false
     },
@@ -146,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-25T12:17:28Z"
+        "observed_at": "2026-12-25T13:18:00Z"
       },
       "fixture": false
     },
@@ -172,7 +197,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-25T12:17:28Z"
+        "observed_at": "2026-12-25T13:18:00Z"
       },
       "fixture": false
     },
@@ -198,7 +223,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-25T12:17:28Z"
+        "observed_at": "2026-12-25T13:18:00Z"
       },
       "fixture": false
     },
@@ -224,7 +249,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-25T12:17:28Z"
+        "observed_at": "2026-12-25T13:18:00Z"
       },
       "fixture": false
     },
@@ -250,7 +275,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-25T12:17:28Z"
+        "observed_at": "2026-12-25T13:18:00Z"
       },
       "fixture": false
     },
@@ -276,7 +301,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-25T12:17:28Z"
+        "observed_at": "2026-12-25T13:18:00Z"
       },
       "fixture": false
     },
