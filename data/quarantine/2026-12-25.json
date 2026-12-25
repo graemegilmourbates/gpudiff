@@ -1,53 +1,28 @@
 [
   {
     "offer": {
-      "id": "vast:a100-pcie-80gb:global:spot",
+      "id": "vast:h100-sxm-80gb:global:spot",
       "provider": "vast",
-      "sku": "a100-pcie-80gb",
-      "price": 0.2,
+      "sku": "h100-sxm-80gb",
+      "price": 2.5123,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "A100 PCIE",
+        "gpu_model": "H100 SXM",
         "vram_gb": 80,
-        "sample_size": 26,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-25T02:17:48Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.6667,
-    "delta_pct": 70.0,
-    "reason": "price moved 70.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:l4-24gb:global:spot",
-      "provider": "vast",
-      "sku": "l4-24gb",
-      "price": 0.28,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "L4",
-        "vram_gb": 24,
         "sample_size": 10,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-25T02:17:48Z"
+        "observed_at": "2026-12-25T03:17:06Z"
       },
       "fixture": false
     },
-    "previous_price": 0.2,
-    "delta_pct": 40.0,
-    "reason": "price moved 40.0% (> 40% limit)"
+    "previous_price": 1.0,
+    "delta_pct": 151.2,
+    "reason": "price moved 151.2% (> 40% limit)"
   },
   {
     "offer": {
@@ -61,12 +36,12 @@
       "attrs": {
         "gpu_model": "RTX PRO 5000",
         "vram_gb": 48,
-        "sample_size": 34,
+        "sample_size": 29,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-25T02:17:48Z"
+        "observed_at": "2026-12-25T03:17:06Z"
       },
       "fixture": false
     },
@@ -92,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-25T02:17:48Z"
+        "observed_at": "2026-12-25T03:17:06Z"
       },
       "fixture": false
     },
@@ -118,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-25T02:17:48Z"
+        "observed_at": "2026-12-25T03:17:06Z"
       },
       "fixture": false
     },
@@ -144,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-25T02:17:48Z"
+        "observed_at": "2026-12-25T03:17:06Z"
       },
       "fixture": false
     },
@@ -170,7 +145,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-25T02:17:48Z"
+        "observed_at": "2026-12-25T03:17:06Z"
       },
       "fixture": false
     },
@@ -196,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-pro-latest",
-        "observed_at": "2026-12-25T02:17:48Z"
+        "observed_at": "2026-12-25T03:17:06Z"
       },
       "fixture": false
     },
@@ -222,7 +197,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-25T02:17:48Z"
+        "observed_at": "2026-12-25T03:17:06Z"
       },
       "fixture": false
     },
@@ -248,7 +223,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-25T02:17:48Z"
+        "observed_at": "2026-12-25T03:17:06Z"
       },
       "fixture": false
     },
@@ -274,7 +249,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813",
-        "observed_at": "2026-12-25T02:17:48Z"
+        "observed_at": "2026-12-25T03:17:06Z"
       },
       "fixture": false
     },
