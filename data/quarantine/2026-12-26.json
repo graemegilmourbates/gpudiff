@@ -1,6 +1,31 @@
 [
   {
     "offer": {
+      "id": "vast:h200-141gb:global:spot",
+      "provider": "vast",
+      "sku": "h200-141gb",
+      "price": 0.6447,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H200",
+        "vram_gb": 141,
+        "sample_size": 8,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-26T16:17:36Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.3158,
+    "delta_pct": 51.0,
+    "reason": "price moved 51.0% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "vast:a100-sxm4-40gb:global:spot",
       "provider": "vast",
       "sku": "a100-sxm4-40gb",
@@ -11,17 +36,171 @@
       "attrs": {
         "gpu_model": "A100 SXM4",
         "vram_gb": 40,
-        "sample_size": 15,
+        "sample_size": 14,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-26T15:17:37Z"
+        "observed_at": "2026-12-26T16:17:36Z"
       },
       "fixture": false
     },
     "previous_price": 0.3333,
     "delta_pct": 40.0,
     "reason": "price moved 40.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:a100-pcie-80gb:global:spot",
+      "provider": "vast",
+      "sku": "a100-pcie-80gb",
+      "price": 0.187,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "A100 PCIE",
+        "vram_gb": 80,
+        "sample_size": 30,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-26T16:17:36Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.6667,
+    "delta_pct": 72.0,
+    "reason": "price moved 72.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:rtx-pro-5000-72gb:global:on-demand",
+      "provider": "vast",
+      "sku": "rtx-pro-5000-72gb",
+      "price": 0.9313,
+      "unit": "usd_per_hour",
+      "pricing_type": "on_demand",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "RTX PRO 5000",
+        "vram_gb": 72,
+        "sample_size": 5,
+        "metric": "p25_per_gpu_dph_verified"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-26T16:17:36Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.617,
+    "delta_pct": 50.9,
+    "reason": "price moved 50.9% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:moonshotai-kimi-pro-latest-tee-input:global:list",
+      "provider": "openrouter",
+      "sku": "moonshotai-kimi-pro-latest-tee-input",
+      "price": 2.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~moonshotai/kimi-pro-latest:tee",
+        "model_name": "MoonshotAI: Kimi Pro Latest (TEE)",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest:tee",
+        "observed_at": "2026-12-26T16:17:36Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 4.0,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:moonshotai-kimi-pro-latest-tee-output:global:list",
+      "provider": "openrouter",
+      "sku": "moonshotai-kimi-pro-latest-tee-output",
+      "price": 10.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "~moonshotai/kimi-pro-latest:tee",
+        "model_name": "MoonshotAI: Kimi Pro Latest (TEE)",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/~moonshotai/kimi-pro-latest:tee",
+        "observed_at": "2026-12-26T16:17:36Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 20.0,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:moonshotai-kimi-k3.1-pro-tee-input:global:list",
+      "provider": "openrouter",
+      "sku": "moonshotai-kimi-k3.1-pro-tee-input",
+      "price": 2.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "moonshotai/kimi-k3.1-pro:tee",
+        "model_name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee",
+        "observed_at": "2026-12-26T16:17:36Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 4.0,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:moonshotai-kimi-k3.1-pro-tee-output:global:list",
+      "provider": "openrouter",
+      "sku": "moonshotai-kimi-k3.1-pro-tee-output",
+      "price": 10.0,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "moonshotai/kimi-k3.1-pro:tee",
+        "model_name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee",
+        "observed_at": "2026-12-26T16:17:36Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 20.0,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
   }
 ]
