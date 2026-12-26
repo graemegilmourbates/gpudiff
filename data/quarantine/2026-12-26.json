@@ -1,28 +1,53 @@
 [
   {
     "offer": {
-      "id": "vast:h100-nvl-94gb:global:spot",
+      "id": "vast:h200-141gb:global:spot",
       "provider": "vast",
-      "sku": "h100-nvl-94gb",
-      "price": 1.108,
+      "sku": "h200-141gb",
+      "price": 0.6447,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "H100 NVL",
-        "vram_gb": 94,
+        "gpu_model": "H200",
+        "vram_gb": 141,
         "sample_size": 5,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-26T07:18:00Z"
+        "observed_at": "2026-12-26T08:18:02Z"
       },
       "fixture": false
     },
-    "previous_price": 2.0,
-    "delta_pct": 44.6,
-    "reason": "price moved 44.6% (> 40% limit)"
+    "previous_price": 1.3158,
+    "delta_pct": 51.0,
+    "reason": "price moved 51.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:a100-pcie-80gb:global:spot",
+      "provider": "vast",
+      "sku": "a100-pcie-80gb",
+      "price": 0.2511,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "A100 PCIE",
+        "vram_gb": 80,
+        "sample_size": 31,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-26T08:18:02Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.6667,
+    "delta_pct": 62.3,
+    "reason": "price moved 62.3% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-26T07:18:00Z"
+        "observed_at": "2026-12-26T08:18:02Z"
       },
       "fixture": false
     },
@@ -68,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-26T07:18:00Z"
+        "observed_at": "2026-12-26T08:18:02Z"
       },
       "fixture": false
     },
