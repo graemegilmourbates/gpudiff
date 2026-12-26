@@ -11,12 +11,12 @@
       "attrs": {
         "gpu_model": "H200",
         "vram_gb": 141,
-        "sample_size": 5,
+        "sample_size": 12,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-26T08:18:02Z"
+        "observed_at": "2026-12-26T09:17:20Z"
       },
       "fixture": false
     },
@@ -29,25 +29,50 @@
       "id": "vast:a100-pcie-80gb:global:spot",
       "provider": "vast",
       "sku": "a100-pcie-80gb",
-      "price": 0.2511,
+      "price": 0.2148,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
         "gpu_model": "A100 PCIE",
         "vram_gb": 80,
-        "sample_size": 31,
+        "sample_size": 30,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-26T08:18:02Z"
+        "observed_at": "2026-12-26T09:17:20Z"
       },
       "fixture": false
     },
     "previous_price": 0.6667,
-    "delta_pct": 62.3,
-    "reason": "price moved 62.3% (> 40% limit)"
+    "delta_pct": 67.8,
+    "reason": "price moved 67.8% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:l4-24gb:global:spot",
+      "provider": "vast",
+      "sku": "l4-24gb",
+      "price": 0.28,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "L4",
+        "vram_gb": 24,
+        "sample_size": 9,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-26T09:17:20Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.2,
+    "delta_pct": 40.0,
+    "reason": "price moved 40.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -67,7 +92,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-26T08:18:02Z"
+        "observed_at": "2026-12-26T09:17:20Z"
       },
       "fixture": false
     },
@@ -93,7 +118,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-26T08:18:02Z"
+        "observed_at": "2026-12-26T09:17:20Z"
       },
       "fixture": false
     },
