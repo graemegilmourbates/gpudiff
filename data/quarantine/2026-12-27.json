@@ -1,6 +1,31 @@
 [
   {
     "offer": {
+      "id": "vast:h100-sxm-80gb:global:spot",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 0.52,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 9,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-27T18:17:18Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.6667,
+    "delta_pct": 68.8,
+    "reason": "price moved 68.8% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "openrouter:tencent-hy4.1-flash-tee-input:global:list",
       "provider": "openrouter",
       "sku": "tencent-hy4.1-flash-tee-input",
@@ -17,7 +42,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/tencent/hy4.1-flash:tee",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -43,7 +68,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/tencent/hy4.1-flash:tee",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -69,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -95,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -121,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -147,7 +172,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -173,7 +198,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/amazon/ergo-1.0:tee",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -199,7 +224,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/amazon/ergo-1.0:tee",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -225,7 +250,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -251,7 +276,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -277,7 +302,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5.1",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -303,7 +328,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5.1",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -329,7 +354,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5.1:tee",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -355,7 +380,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5.1:tee",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -381,7 +406,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -407,7 +432,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
@@ -433,7 +458,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-27b-it",
-        "observed_at": "2026-12-27T17:17:54Z"
+        "observed_at": "2026-12-27T18:17:18Z"
       },
       "fixture": false
     },
