@@ -4,75 +4,129 @@
       "id": "vast:h100-sxm-80gb:global:spot",
       "provider": "vast",
       "sku": "h100-sxm-80gb",
-      "price": 0.44,
+      "price": 0.52,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
         "gpu_model": "H100 SXM",
         "vram_gb": 80,
-        "sample_size": 11,
+        "sample_size": 10,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-27T04:17:08Z"
+        "observed_at": "2026-12-27T05:17:12Z"
       },
       "fixture": false
     },
     "previous_price": 1.6667,
-    "delta_pct": 73.6,
-    "reason": "price moved 73.6% (> 40% limit)"
+    "delta_pct": 68.8,
+    "reason": "price moved 68.8% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "vast:h200-141gb:global:spot",
-      "provider": "vast",
-      "sku": "h200-141gb",
-      "price": 2.7632,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
+      "id": "openrouter:tencent-hy4.1-flash-tee-input:global:list",
+      "provider": "openrouter",
+      "sku": "tencent-hy4.1-flash-tee-input",
+      "price": 0.6,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
       "region": "global",
       "attrs": {
-        "gpu_model": "H200",
-        "vram_gb": 141,
-        "sample_size": 15,
-        "metric": "p25_min_bid_per_gpu"
+        "model_id": "tencent/hy4.1-flash:tee",
+        "model_name": "Tencent: Hy4.1 flash (TEE)",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
       },
       "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-27T04:17:08Z"
+        "url": "https://openrouter.ai/tencent/hy4.1-flash:tee",
+        "observed_at": "2026-12-27T05:17:12Z"
       },
       "fixture": false
     },
-    "previous_price": 1.3158,
-    "delta_pct": 110.0,
-    "reason": "price moved 110.0% (> 40% limit)"
+    "previous_price": 0.15,
+    "delta_pct": 300.0,
+    "reason": "price moved 300.0% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "vast:h200-nvl-141gb:global:spot",
-      "provider": "vast",
-      "sku": "h200-nvl-141gb",
-      "price": 1.3333,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
+      "id": "openrouter:tencent-hy4.1-flash-tee-output:global:list",
+      "provider": "openrouter",
+      "sku": "tencent-hy4.1-flash-tee-output",
+      "price": 2.4,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
       "region": "global",
       "attrs": {
-        "gpu_model": "H200 NVL",
-        "vram_gb": 141,
-        "sample_size": 46,
-        "metric": "p25_min_bid_per_gpu"
+        "model_id": "tencent/hy4.1-flash:tee",
+        "model_name": "Tencent: Hy4.1 flash (TEE)",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
       },
       "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-27T04:17:08Z"
+        "url": "https://openrouter.ai/tencent/hy4.1-flash:tee",
+        "observed_at": "2026-12-27T05:17:12Z"
       },
       "fixture": false
     },
-    "previous_price": 2.3333,
-    "delta_pct": 42.9,
-    "reason": "price moved 42.9% (> 40% limit)"
+    "previous_price": 0.6,
+    "delta_pct": 300.0,
+    "reason": "price moved 300.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:amazon-ergo-1.0-tee-input:global:list",
+      "provider": "openrouter",
+      "sku": "amazon-ergo-1.0-tee-input",
+      "price": 1.6,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "amazon/ergo-1.0:tee",
+        "model_name": "Amazon Ergo (TEE)",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/amazon/ergo-1.0:tee",
+        "observed_at": "2026-12-27T05:17:12Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.85,
+    "delta_pct": 88.2,
+    "reason": "price moved 88.2% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:amazon-ergo-1.0-tee-output:global:list",
+      "provider": "openrouter",
+      "sku": "amazon-ergo-1.0-tee-output",
+      "price": 5.05,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "amazon/ergo-1.0:tee",
+        "model_name": "Amazon Ergo (TEE)",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/amazon/ergo-1.0:tee",
+        "observed_at": "2026-12-27T05:17:12Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 2.65,
+    "delta_pct": 90.6,
+    "reason": "price moved 90.6% (> 40% limit)"
   },
   {
     "offer": {
@@ -92,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-27T04:17:08Z"
+        "observed_at": "2026-12-27T05:17:12Z"
       },
       "fixture": false
     },
@@ -118,13 +172,117 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-27T04:17:08Z"
+        "observed_at": "2026-12-27T05:17:12Z"
       },
       "fixture": false
     },
     "previous_price": 0.3,
     "delta_pct": 100.0,
     "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:z-ai-glm-5.1-input:global:list",
+      "provider": "openrouter",
+      "sku": "z-ai-glm-5.1-input",
+      "price": 1.95,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "z-ai/glm-5.1",
+        "model_name": "Z.ai: GLM 5.1",
+        "context_length": 204800,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/z-ai/glm-5.1",
+        "observed_at": "2026-12-27T05:17:12Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.966,
+    "delta_pct": 101.9,
+    "reason": "price moved 101.9% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:z-ai-glm-5.1-output:global:list",
+      "provider": "openrouter",
+      "sku": "z-ai-glm-5.1-output",
+      "price": 6.2,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "z-ai/glm-5.1",
+        "model_name": "Z.ai: GLM 5.1",
+        "context_length": 204800,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/z-ai/glm-5.1",
+        "observed_at": "2026-12-27T05:17:12Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 3.036,
+    "delta_pct": 104.2,
+    "reason": "price moved 104.2% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:z-ai-glm-5.1-tee-input:global:list",
+      "provider": "openrouter",
+      "sku": "z-ai-glm-5.1-tee-input",
+      "price": 1.95,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "z-ai/glm-5.1:tee",
+        "model_name": "Z.ai: GLM 5.1 (TEE)",
+        "context_length": 202752,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/z-ai/glm-5.1:tee",
+        "observed_at": "2026-12-27T05:17:12Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.25,
+    "delta_pct": 56.0,
+    "reason": "price moved 56.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:z-ai-glm-5.1-tee-output:global:list",
+      "provider": "openrouter",
+      "sku": "z-ai-glm-5.1-tee-output",
+      "price": 6.2,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "z-ai/glm-5.1:tee",
+        "model_name": "Z.ai: GLM 5.1 (TEE)",
+        "context_length": 202752,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/z-ai/glm-5.1:tee",
+        "observed_at": "2026-12-27T05:17:12Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 4.0,
+    "delta_pct": 55.0,
+    "reason": "price moved 55.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -144,7 +302,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-27T04:17:08Z"
+        "observed_at": "2026-12-27T05:17:12Z"
       },
       "fixture": false
     },
@@ -170,7 +328,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-27T04:17:08Z"
+        "observed_at": "2026-12-27T05:17:12Z"
       },
       "fixture": false
     },
@@ -196,7 +354,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-27b-it",
-        "observed_at": "2026-12-27T04:17:08Z"
+        "observed_at": "2026-12-27T05:17:12Z"
       },
       "fixture": false
     },
