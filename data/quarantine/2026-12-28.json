@@ -1,6 +1,31 @@
 [
   {
     "offer": {
+      "id": "vast:h200-141gb:global:spot",
+      "provider": "vast",
+      "sku": "h200-141gb",
+      "price": 2.7434,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H200",
+        "vram_gb": 141,
+        "sample_size": 13,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-28T15:17:16Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.3158,
+    "delta_pct": 108.5,
+    "reason": "price moved 108.5% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "vast:a100-pcie-80gb:global:spot",
       "provider": "vast",
       "sku": "a100-pcie-80gb",
@@ -11,70 +36,18 @@
       "attrs": {
         "gpu_model": "A100 PCIE",
         "vram_gb": 80,
-        "sample_size": 27,
+        "sample_size": 30,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-28T14:17:12Z"
+        "observed_at": "2026-12-28T15:17:16Z"
       },
       "fixture": false
     },
     "previous_price": 0.153,
     "delta_pct": 266.0,
     "reason": "price moved 266.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:minimax-minimax-m3.1-flash-input:global:list",
-      "provider": "openrouter",
-      "sku": "minimax-minimax-m3.1-flash-input",
-      "price": 0.15,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "minimax/minimax-m3.1-flash",
-        "model_name": "MiniMax: MiniMax M3.1 Flash",
-        "context_length": 1048576,
-        "direction": "input",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-28T14:17:12Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.075,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:minimax-minimax-m3.1-flash-output:global:list",
-      "provider": "openrouter",
-      "sku": "minimax-minimax-m3.1-flash-output",
-      "price": 0.6,
-      "unit": "usd_per_mtok",
-      "pricing_type": "list",
-      "region": "global",
-      "attrs": {
-        "model_id": "minimax/minimax-m3.1-flash",
-        "model_name": "MiniMax: MiniMax M3.1 Flash",
-        "context_length": 1048576,
-        "direction": "output",
-        "metric": "openrouter_list"
-      },
-      "provenance": {
-        "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-28T14:17:12Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.3,
-    "delta_pct": 100.0,
-    "reason": "price moved 100.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -94,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
-        "observed_at": "2026-12-28T14:17:12Z"
+        "observed_at": "2026-12-28T15:17:16Z"
       },
       "fixture": false
     },
@@ -120,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
-        "observed_at": "2026-12-28T14:17:12Z"
+        "observed_at": "2026-12-28T15:17:16Z"
       },
       "fixture": false
     },
@@ -146,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b",
-        "observed_at": "2026-12-28T14:17:12Z"
+        "observed_at": "2026-12-28T15:17:16Z"
       },
       "fixture": false
     },
@@ -172,7 +145,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-        "observed_at": "2026-12-28T14:17:12Z"
+        "observed_at": "2026-12-28T15:17:16Z"
       },
       "fixture": false
     },
@@ -198,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-        "observed_at": "2026-12-28T14:17:12Z"
+        "observed_at": "2026-12-28T15:17:16Z"
       },
       "fixture": false
     },
@@ -224,7 +197,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
-        "observed_at": "2026-12-28T14:17:12Z"
+        "observed_at": "2026-12-28T15:17:16Z"
       },
       "fixture": false
     },
@@ -250,7 +223,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
-        "observed_at": "2026-12-28T14:17:12Z"
+        "observed_at": "2026-12-28T15:17:16Z"
       },
       "fixture": false
     },
