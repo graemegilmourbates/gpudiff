@@ -1,28 +1,53 @@
 [
   {
     "offer": {
-      "id": "vast:a100-pcie-80gb:global:spot",
+      "id": "vast:h200-141gb:global:spot",
       "provider": "vast",
-      "sku": "a100-pcie-80gb",
-      "price": 0.56,
+      "sku": "h200-141gb",
+      "price": 2.7434,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "A100 PCIE",
-        "vram_gb": 80,
-        "sample_size": 26,
+        "gpu_model": "H200",
+        "vram_gb": 141,
+        "sample_size": 11,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-28T17:17:21Z"
+        "observed_at": "2026-12-28T18:17:04Z"
       },
       "fixture": false
     },
-    "previous_price": 0.153,
-    "delta_pct": 266.0,
-    "reason": "price moved 266.0% (> 40% limit)"
+    "previous_price": 1.3158,
+    "delta_pct": 108.5,
+    "reason": "price moved 108.5% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:l40s-48gb:global:spot",
+      "provider": "vast",
+      "sku": "l40s-48gb",
+      "price": 0.5733,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "L40S",
+        "vram_gb": 48,
+        "sample_size": 11,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-28T18:17:04Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.4,
+    "delta_pct": 43.3,
+    "reason": "price moved 43.3% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
-        "observed_at": "2026-12-28T17:17:21Z"
+        "observed_at": "2026-12-28T18:17:04Z"
       },
       "fixture": false
     },
@@ -68,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
-        "observed_at": "2026-12-28T17:17:21Z"
+        "observed_at": "2026-12-28T18:17:04Z"
       },
       "fixture": false
     },
@@ -94,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b",
-        "observed_at": "2026-12-28T17:17:21Z"
+        "observed_at": "2026-12-28T18:17:04Z"
       },
       "fixture": false
     },
@@ -120,7 +145,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-        "observed_at": "2026-12-28T17:17:21Z"
+        "observed_at": "2026-12-28T18:17:04Z"
       },
       "fixture": false
     },
@@ -146,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-        "observed_at": "2026-12-28T17:17:21Z"
+        "observed_at": "2026-12-28T18:17:04Z"
       },
       "fixture": false
     },
@@ -172,7 +197,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
-        "observed_at": "2026-12-28T17:17:21Z"
+        "observed_at": "2026-12-28T18:17:04Z"
       },
       "fixture": false
     },
@@ -198,7 +223,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
-        "observed_at": "2026-12-28T17:17:21Z"
+        "observed_at": "2026-12-28T18:17:04Z"
       },
       "fixture": false
     },
@@ -224,7 +249,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
-        "observed_at": "2026-12-28T17:17:21Z"
+        "observed_at": "2026-12-28T18:17:04Z"
       },
       "fixture": false
     },
@@ -250,7 +275,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
-        "observed_at": "2026-12-28T17:17:21Z"
+        "observed_at": "2026-12-28T18:17:04Z"
       },
       "fixture": false
     },
