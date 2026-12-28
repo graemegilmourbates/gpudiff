@@ -1,53 +1,80 @@
 [
   {
     "offer": {
-      "id": "vast:h200-141gb:global:spot",
-      "provider": "vast",
-      "sku": "h200-141gb",
-      "price": 3.0263,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "H200",
-        "vram_gb": 141,
-        "sample_size": 8,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-28T03:17:10Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 1.3158,
-    "delta_pct": 130.0,
-    "reason": "price moved 130.0% (> 40% limit)"
-  },
-  {
-    "offer": {
       "id": "vast:a100-pcie-80gb:global:spot",
       "provider": "vast",
       "sku": "a100-pcie-80gb",
-      "price": 0.6,
+      "price": 0.5573,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
         "gpu_model": "A100 PCIE",
         "vram_gb": 80,
-        "sample_size": 29,
+        "sample_size": 25,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-28T03:17:10Z"
+        "observed_at": "2026-12-28T04:17:17Z"
       },
       "fixture": false
     },
     "previous_price": 0.153,
-    "delta_pct": 292.2,
-    "reason": "price moved 292.2% (> 40% limit)"
+    "delta_pct": 264.2,
+    "reason": "price moved 264.2% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:qwen-qwen4-35b-a3b-input:global:list",
+      "provider": "openrouter",
+      "sku": "qwen-qwen4-35b-a3b-input",
+      "price": 0.06,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "qwen/qwen4-35b-a3b",
+        "model_name": "Qwen: Qwen4 35B A3B",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+        "observed_at": "2026-12-28T04:17:17Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.02,
+    "delta_pct": 200.0,
+    "reason": "price moved 200.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:qwen-qwen4-35b-a3b-output:global:list",
+      "provider": "openrouter",
+      "sku": "qwen-qwen4-35b-a3b-output",
+      "price": 0.36,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "qwen/qwen4-35b-a3b",
+        "model_name": "Qwen: Qwen4 35B A3B",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+        "observed_at": "2026-12-28T04:17:17Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.15,
+    "delta_pct": 140.0,
+    "reason": "price moved 140.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -67,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-28T03:17:10Z"
+        "observed_at": "2026-12-28T04:17:17Z"
       },
       "fixture": false
     },
@@ -93,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-28T03:17:10Z"
+        "observed_at": "2026-12-28T04:17:17Z"
       },
       "fixture": false
     },
@@ -119,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b",
-        "observed_at": "2026-12-28T03:17:10Z"
+        "observed_at": "2026-12-28T04:17:17Z"
       },
       "fixture": false
     },
@@ -145,7 +172,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-        "observed_at": "2026-12-28T03:17:10Z"
+        "observed_at": "2026-12-28T04:17:17Z"
       },
       "fixture": false
     },
@@ -171,7 +198,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-        "observed_at": "2026-12-28T03:17:10Z"
+        "observed_at": "2026-12-28T04:17:17Z"
       },
       "fixture": false
     },
