@@ -1,56 +1,6 @@
 [
   {
     "offer": {
-      "id": "vast:h100-nvl-94gb:global:spot",
-      "provider": "vast",
-      "sku": "h100-nvl-94gb",
-      "price": 1.108,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "H100 NVL",
-        "vram_gb": 94,
-        "sample_size": 6,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-28T16:17:09Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.2667,
-    "delta_pct": 315.4,
-    "reason": "price moved 315.4% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:h200-141gb:global:spot",
-      "provider": "vast",
-      "sku": "h200-141gb",
-      "price": 2.7434,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "H200",
-        "vram_gb": 141,
-        "sample_size": 9,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-28T16:17:09Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 1.3158,
-    "delta_pct": 108.5,
-    "reason": "price moved 108.5% (> 40% limit)"
-  },
-  {
-    "offer": {
       "id": "vast:a100-pcie-80gb:global:spot",
       "provider": "vast",
       "sku": "a100-pcie-80gb",
@@ -61,43 +11,18 @@
       "attrs": {
         "gpu_model": "A100 PCIE",
         "vram_gb": 80,
-        "sample_size": 29,
+        "sample_size": 26,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-28T16:17:09Z"
+        "observed_at": "2026-12-28T17:17:21Z"
       },
       "fixture": false
     },
     "previous_price": 0.153,
     "delta_pct": 266.0,
     "reason": "price moved 266.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:l40s-48gb:global:spot",
-      "provider": "vast",
-      "sku": "l40s-48gb",
-      "price": 0.5733,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "L40S",
-        "vram_gb": 48,
-        "sample_size": 9,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-28T16:17:09Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.4,
-    "delta_pct": 43.3,
-    "reason": "price moved 43.3% (> 40% limit)"
   },
   {
     "offer": {
@@ -117,7 +42,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
-        "observed_at": "2026-12-28T16:17:09Z"
+        "observed_at": "2026-12-28T17:17:21Z"
       },
       "fixture": false
     },
@@ -143,7 +68,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/inclusionai/ling-3.1-flash",
-        "observed_at": "2026-12-28T16:17:09Z"
+        "observed_at": "2026-12-28T17:17:21Z"
       },
       "fixture": false
     },
@@ -169,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b",
-        "observed_at": "2026-12-28T16:17:09Z"
+        "observed_at": "2026-12-28T17:17:21Z"
       },
       "fixture": false
     },
@@ -195,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-        "observed_at": "2026-12-28T16:17:09Z"
+        "observed_at": "2026-12-28T17:17:21Z"
       },
       "fixture": false
     },
@@ -221,13 +146,65 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-        "observed_at": "2026-12-28T16:17:09Z"
+        "observed_at": "2026-12-28T17:17:21Z"
       },
       "fixture": false
     },
     "previous_price": 0.1,
     "delta_pct": 60.0,
     "reason": "price moved 60.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:qwen-qwen3-coder-30b-a3b-instruct-input:global:list",
+      "provider": "openrouter",
+      "sku": "qwen-qwen3-coder-30b-a3b-instruct-input",
+      "price": 0.07,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
+        "model_name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+        "context_length": 262144,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
+        "observed_at": "2026-12-28T17:17:21Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.15,
+    "delta_pct": 53.3,
+    "reason": "price moved 53.3% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:qwen-qwen3-coder-30b-a3b-instruct-output:global:list",
+      "provider": "openrouter",
+      "sku": "qwen-qwen3-coder-30b-a3b-instruct-output",
+      "price": 0.28,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "qwen/qwen3-coder-30b-a3b-instruct",
+        "model_name": "Qwen: Qwen3 Coder 30B A3B Instruct",
+        "context_length": 262144,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
+        "observed_at": "2026-12-28T17:17:21Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.6,
+    "delta_pct": 53.3,
+    "reason": "price moved 53.3% (> 40% limit)"
   },
   {
     "offer": {
@@ -247,7 +224,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
-        "observed_at": "2026-12-28T16:17:09Z"
+        "observed_at": "2026-12-28T17:17:21Z"
       },
       "fixture": false
     },
@@ -273,7 +250,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
-        "observed_at": "2026-12-28T16:17:09Z"
+        "observed_at": "2026-12-28T17:17:21Z"
       },
       "fixture": false
     },
