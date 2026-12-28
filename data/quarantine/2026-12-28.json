@@ -11,18 +11,43 @@
       "attrs": {
         "gpu_model": "A100 PCIE",
         "vram_gb": 80,
-        "sample_size": 25,
+        "sample_size": 31,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-28T04:17:17Z"
+        "observed_at": "2026-12-28T05:17:50Z"
       },
       "fixture": false
     },
     "previous_price": 0.153,
     "delta_pct": 264.2,
     "reason": "price moved 264.2% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:l40s-48gb:global:spot",
+      "provider": "vast",
+      "sku": "l40s-48gb",
+      "price": 0.6,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "L40S",
+        "vram_gb": 48,
+        "sample_size": 13,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-28T05:17:50Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.4,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-        "observed_at": "2026-12-28T04:17:17Z"
+        "observed_at": "2026-12-28T05:17:50Z"
       },
       "fixture": false
     },
@@ -68,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-        "observed_at": "2026-12-28T04:17:17Z"
+        "observed_at": "2026-12-28T05:17:50Z"
       },
       "fixture": false
     },
@@ -94,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-28T04:17:17Z"
+        "observed_at": "2026-12-28T05:17:50Z"
       },
       "fixture": false
     },
@@ -120,7 +145,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-28T04:17:17Z"
+        "observed_at": "2026-12-28T05:17:50Z"
       },
       "fixture": false
     },
@@ -146,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3.8-27b",
-        "observed_at": "2026-12-28T04:17:17Z"
+        "observed_at": "2026-12-28T05:17:50Z"
       },
       "fixture": false
     },
@@ -172,7 +197,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-        "observed_at": "2026-12-28T04:17:17Z"
+        "observed_at": "2026-12-28T05:17:50Z"
       },
       "fixture": false
     },
@@ -198,12 +223,64 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning",
-        "observed_at": "2026-12-28T04:17:17Z"
+        "observed_at": "2026-12-28T05:17:50Z"
       },
       "fixture": false
     },
     "previous_price": 0.1,
     "delta_pct": 60.0,
     "reason": "price moved 60.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:cognitivecomputations-dolphin-mistral-24b-venice-edition-input:global:list",
+      "provider": "openrouter",
+      "sku": "cognitivecomputations-dolphin-mistral-24b-venice-edition-input",
+      "price": 0.2,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+        "model_name": "Venice: Uncensored",
+        "context_length": 128000,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
+        "observed_at": "2026-12-28T05:17:50Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.1,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:cognitivecomputations-dolphin-mistral-24b-venice-edition-output:global:list",
+      "provider": "openrouter",
+      "sku": "cognitivecomputations-dolphin-mistral-24b-venice-edition-output",
+      "price": 0.9,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
+        "model_name": "Venice: Uncensored",
+        "context_length": 128000,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/cognitivecomputations/dolphin-mistral-24b-venice-edition",
+        "observed_at": "2026-12-28T05:17:50Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.45,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
   }
 ]
