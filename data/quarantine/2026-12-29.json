@@ -1,56 +1,6 @@
 [
   {
     "offer": {
-      "id": "vast:h200-141gb:global:spot",
-      "provider": "vast",
-      "sku": "h200-141gb",
-      "price": 2.9434,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "H200",
-        "vram_gb": 141,
-        "sample_size": 7,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-29T16:17:21Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 1.5789,
-    "delta_pct": 86.4,
-    "reason": "price moved 86.4% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:l4-24gb:global:spot",
-      "provider": "vast",
-      "sku": "l4-24gb",
-      "price": 0.44,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "L4",
-        "vram_gb": 24,
-        "sample_size": 6,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-29T16:17:21Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.2,
-    "delta_pct": 120.0,
-    "reason": "price moved 120.0% (> 40% limit)"
-  },
-  {
-    "offer": {
       "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-output:global:list",
       "provider": "openrouter",
       "sku": "deepseek-deepseek-v4.1-flash-1214-output",
@@ -67,7 +17,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-29T16:17:21Z"
+        "observed_at": "2026-12-29T17:17:02Z"
       },
       "fixture": false
     },
@@ -93,7 +43,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-        "observed_at": "2026-12-29T16:17:21Z"
+        "observed_at": "2026-12-29T17:17:02Z"
       },
       "fixture": false
     },
@@ -119,7 +69,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-small",
-        "observed_at": "2026-12-29T16:17:21Z"
+        "observed_at": "2026-12-29T17:17:02Z"
       },
       "fixture": false
     },
@@ -145,7 +95,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-29T16:17:21Z"
+        "observed_at": "2026-12-29T17:17:02Z"
       },
       "fixture": false
     },
@@ -171,7 +121,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-29T16:17:21Z"
+        "observed_at": "2026-12-29T17:17:02Z"
       },
       "fixture": false
     },
@@ -197,7 +147,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-29T16:17:21Z"
+        "observed_at": "2026-12-29T17:17:02Z"
       },
       "fixture": false
     },
