@@ -1,6 +1,31 @@
 [
   {
     "offer": {
+      "id": "vast:l4-24gb:global:spot",
+      "provider": "vast",
+      "sku": "l4-24gb",
+      "price": 0.32,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "L4",
+        "vram_gb": 24,
+        "sample_size": 9,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-29T07:17:06Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.2,
+    "delta_pct": 60.0,
+    "reason": "price moved 60.0% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-output:global:list",
       "provider": "openrouter",
       "sku": "deepseek-deepseek-v4.1-flash-1214-output",
@@ -17,7 +42,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-29T06:17:02Z"
+        "observed_at": "2026-12-29T07:17:06Z"
       },
       "fixture": false
     },
@@ -43,7 +68,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-        "observed_at": "2026-12-29T06:17:02Z"
+        "observed_at": "2026-12-29T07:17:06Z"
       },
       "fixture": false
     },
@@ -69,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-29T06:17:02Z"
+        "observed_at": "2026-12-29T07:17:06Z"
       },
       "fixture": false
     },
@@ -95,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-29T06:17:02Z"
+        "observed_at": "2026-12-29T07:17:06Z"
       },
       "fixture": false
     },
@@ -121,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-29T06:17:02Z"
+        "observed_at": "2026-12-29T07:17:06Z"
       },
       "fixture": false
     },
@@ -134,7 +159,7 @@
       "id": "openrouter:google-gemma-4-31b-it-input:global:list",
       "provider": "openrouter",
       "sku": "google-gemma-4-31b-it-input",
-      "price": 0.09,
+      "price": 0.063,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
@@ -147,20 +172,20 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-29T06:17:02Z"
+        "observed_at": "2026-12-29T07:17:06Z"
       },
       "fixture": false
     },
     "previous_price": 0.2,
-    "delta_pct": 55.0,
-    "reason": "price moved 55.0% (> 40% limit)"
+    "delta_pct": 68.5,
+    "reason": "price moved 68.5% (> 40% limit)"
   },
   {
     "offer": {
       "id": "openrouter:google-gemma-4-31b-it-output:global:list",
       "provider": "openrouter",
       "sku": "google-gemma-4-31b-it-output",
-      "price": 0.15,
+      "price": 0.106,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
@@ -173,12 +198,12 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-29T06:17:02Z"
+        "observed_at": "2026-12-29T07:17:06Z"
       },
       "fixture": false
     },
     "previous_price": 0.4,
-    "delta_pct": 62.5,
-    "reason": "price moved 62.5% (> 40% limit)"
+    "delta_pct": 73.5,
+    "reason": "price moved 73.5% (> 40% limit)"
   }
 ]
