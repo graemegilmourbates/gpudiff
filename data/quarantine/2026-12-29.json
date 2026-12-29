@@ -1,6 +1,31 @@
 [
   {
     "offer": {
+      "id": "vast:h200-nvl-141gb:global:spot",
+      "provider": "vast",
+      "sku": "h200-nvl-141gb",
+      "price": 2.2667,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H200 NVL",
+        "vram_gb": 141,
+        "sample_size": 45,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-29T19:17:06Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.4667,
+    "delta_pct": 54.5,
+    "reason": "price moved 54.5% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "openrouter:deepseek-deepseek-v4.1-flash-1214-output:global:list",
       "provider": "openrouter",
       "sku": "deepseek-deepseek-v4.1-flash-1214-output",
@@ -17,7 +42,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-29T18:17:22Z"
+        "observed_at": "2026-12-29T19:17:06Z"
       },
       "fixture": false
     },
@@ -43,7 +68,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214:batch",
-        "observed_at": "2026-12-29T18:17:22Z"
+        "observed_at": "2026-12-29T19:17:06Z"
       },
       "fixture": false
     },
@@ -69,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/thinkingmachines/inkling-2-small",
-        "observed_at": "2026-12-29T18:17:22Z"
+        "observed_at": "2026-12-29T19:17:06Z"
       },
       "fixture": false
     },
@@ -95,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-29T18:17:22Z"
+        "observed_at": "2026-12-29T19:17:06Z"
       },
       "fixture": false
     },
@@ -121,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-29T18:17:22Z"
+        "observed_at": "2026-12-29T19:17:06Z"
       },
       "fixture": false
     },
@@ -147,7 +172,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-29T18:17:22Z"
+        "observed_at": "2026-12-29T19:17:06Z"
       },
       "fixture": false
     },
