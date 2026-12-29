@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "observed_at": "2026-12-29T05:17:51Z",
+  "observed_at": "2026-12-29T06:17:02Z",
   "sources": [
     {
       "source": "vast",
@@ -10,19 +10,17 @@
     {
       "source": "runpod",
       "ok": true,
-      "offers": 32
+      "offers": 30
     },
     {
       "source": "aws",
       "ok": true,
-      "offers": 9,
-      "carried": true
+      "offers": 9
     },
     {
       "source": "azure",
-      "ok": true,
-      "offers": 12,
-      "carried": true
+      "ok": false,
+      "error": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "source": "openrouter",
@@ -37,24 +35,21 @@
     {
       "source": "ramp",
       "ok": true,
-      "offers": 150,
-      "carried": true
+      "offers": 150
     },
     {
       "source": "saaspages",
       "ok": true,
-      "offers": 44,
-      "carried": true
+      "offers": 44
     },
     {
       "source": "bls",
       "ok": true,
-      "offers": 2,
-      "carried": true
+      "offers": 2
     }
   ],
-  "valid": 2654,
+  "valid": 2639,
   "rejected": 0,
-  "quarantined": 6,
-  "healthy": true
+  "quarantined": 7,
+  "healthy": false
 }
