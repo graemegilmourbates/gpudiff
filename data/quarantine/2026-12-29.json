@@ -1,28 +1,28 @@
 [
   {
     "offer": {
-      "id": "vast:h100-sxm-80gb:global:spot",
+      "id": "vast:h200-141gb:global:spot",
       "provider": "vast",
-      "sku": "h100-sxm-80gb",
-      "price": 1.4667,
+      "sku": "h200-141gb",
+      "price": 2.7434,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "H100 SXM",
-        "vram_gb": 80,
-        "sample_size": 13,
+        "gpu_model": "H200",
+        "vram_gb": 141,
+        "sample_size": 14,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-29T02:17:21Z"
+        "observed_at": "2026-12-29T03:17:51Z"
       },
       "fixture": false
     },
-    "previous_price": 0.52,
-    "delta_pct": 182.1,
-    "reason": "price moved 182.1% (> 40% limit)"
+    "previous_price": 1.5789,
+    "delta_pct": 73.8,
+    "reason": "price moved 73.8% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +42,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-29T02:17:21Z"
+        "observed_at": "2026-12-29T03:17:51Z"
       },
       "fixture": false
     },
@@ -68,7 +68,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-29T02:17:21Z"
+        "observed_at": "2026-12-29T03:17:51Z"
       },
       "fixture": false
     },
@@ -94,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-29T02:17:21Z"
+        "observed_at": "2026-12-29T03:17:51Z"
       },
       "fixture": false
     },
@@ -120,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-31b-it",
-        "observed_at": "2026-12-29T02:17:21Z"
+        "observed_at": "2026-12-29T03:17:51Z"
       },
       "fixture": false
     },
