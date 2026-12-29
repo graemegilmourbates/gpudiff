@@ -1,0 +1,79 @@
+[
+  {
+    "offer": {
+      "id": "vast:h200-141gb:global:spot",
+      "provider": "vast",
+      "sku": "h200-141gb",
+      "price": 2.7421,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H200",
+        "vram_gb": 141,
+        "sample_size": 10,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-29T00:17:36Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.5789,
+    "delta_pct": 73.7,
+    "reason": "price moved 73.7% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemma-4-31b-it-input:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemma-4-31b-it-input",
+      "price": 0.08,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemma-4-31b-it",
+        "model_name": "Google: Gemma 4 31B",
+        "context_length": 262144,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemma-4-31b-it",
+        "observed_at": "2026-12-29T00:17:36Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.2,
+    "delta_pct": 60.0,
+    "reason": "price moved 60.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemma-4-31b-it-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemma-4-31b-it-output",
+      "price": 0.133,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemma-4-31b-it",
+        "model_name": "Google: Gemma 4 31B",
+        "context_length": 262144,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemma-4-31b-it",
+        "observed_at": "2026-12-29T00:17:36Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.4,
+    "delta_pct": 66.8,
+    "reason": "price moved 66.8% (> 40% limit)"
+  }
+]
