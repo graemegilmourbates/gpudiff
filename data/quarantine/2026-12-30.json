@@ -1,0 +1,157 @@
+[
+  {
+    "offer": {
+      "id": "vast:a100-pcie-80gb:global:spot",
+      "provider": "vast",
+      "sku": "a100-pcie-80gb",
+      "price": 0.5333,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "A100 PCIE",
+        "vram_gb": 80,
+        "sample_size": 26,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-30T00:17:39Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.378,
+    "delta_pct": 41.1,
+    "reason": "price moved 41.1% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:qwen-qwen4-35b-a3b-input:global:list",
+      "provider": "openrouter",
+      "sku": "qwen-qwen4-35b-a3b-input",
+      "price": 0.06,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "qwen/qwen4-35b-a3b",
+        "model_name": "Qwen: Qwen4 35B A3B",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+        "observed_at": "2026-12-30T00:17:39Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.02,
+    "delta_pct": 200.0,
+    "reason": "price moved 200.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:qwen-qwen4-35b-a3b-output:global:list",
+      "provider": "openrouter",
+      "sku": "qwen-qwen4-35b-a3b-output",
+      "price": 0.36,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "qwen/qwen4-35b-a3b",
+        "model_name": "Qwen: Qwen4 35B A3B",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+        "observed_at": "2026-12-30T00:17:39Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.15,
+    "delta_pct": 140.0,
+    "reason": "price moved 140.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:tencent-hy4-flash-input:global:list",
+      "provider": "openrouter",
+      "sku": "tencent-hy4-flash-input",
+      "price": 0.05,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "tencent/hy4-flash",
+        "model_name": "Tencent: Hy4 flash",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/tencent/hy4-flash",
+        "observed_at": "2026-12-30T00:17:39Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.035,
+    "delta_pct": 42.9,
+    "reason": "price moved 42.9% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:tencent-hy4-flash-output:global:list",
+      "provider": "openrouter",
+      "sku": "tencent-hy4-flash-output",
+      "price": 0.2,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "tencent/hy4-flash",
+        "model_name": "Tencent: Hy4 flash",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/tencent/hy4-flash",
+        "observed_at": "2026-12-30T00:17:39Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.1405,
+    "delta_pct": 42.3,
+    "reason": "price moved 42.3% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:z-ai-glm-5.3-input:global:list",
+      "provider": "openrouter",
+      "sku": "z-ai-glm-5.3-input",
+      "price": 0.0774,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "z-ai/glm-5.3",
+        "model_name": "Z.ai: GLM 5.3",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/z-ai/glm-5.3",
+        "observed_at": "2026-12-30T00:17:39Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.45,
+    "delta_pct": 82.8,
+    "reason": "price moved 82.8% (> 40% limit)"
+  }
+]
