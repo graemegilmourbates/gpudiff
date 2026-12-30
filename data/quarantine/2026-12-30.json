@@ -1,28 +1,53 @@
 [
   {
     "offer": {
+      "id": "vast:a100-pcie-80gb:global:spot",
+      "provider": "vast",
+      "sku": "a100-pcie-80gb",
+      "price": 0.136,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "A100 PCIE",
+        "vram_gb": 80,
+        "sample_size": 27,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-30T16:17:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.378,
+    "delta_pct": 64.0,
+    "reason": "price moved 64.0% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "vast:rtx-pro-5000-48gb:global:spot",
       "provider": "vast",
       "sku": "rtx-pro-5000-48gb",
-      "price": 0.4267,
+      "price": 0.4667,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
         "gpu_model": "RTX PRO 5000",
         "vram_gb": 48,
-        "sample_size": 13,
+        "sample_size": 21,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-30T15:18:01Z"
+        "observed_at": "2026-12-30T16:17:38Z"
       },
       "fixture": false
     },
     "previous_price": 0.2533,
-    "delta_pct": 68.5,
-    "reason": "price moved 68.5% (> 40% limit)"
+    "delta_pct": 84.2,
+    "reason": "price moved 84.2% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2026-12-30T15:18:01Z"
+        "observed_at": "2026-12-30T16:17:38Z"
       },
       "fixture": false
     },
@@ -68,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-        "observed_at": "2026-12-30T15:18:01Z"
+        "observed_at": "2026-12-30T16:17:38Z"
       },
       "fixture": false
     },
@@ -94,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
-        "observed_at": "2026-12-30T15:18:01Z"
+        "observed_at": "2026-12-30T16:17:38Z"
       },
       "fixture": false
     },
@@ -120,7 +145,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/tencent/hy4-flash",
-        "observed_at": "2026-12-30T15:18:01Z"
+        "observed_at": "2026-12-30T16:17:38Z"
       },
       "fixture": false
     },
@@ -146,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/tencent/hy4-flash",
-        "observed_at": "2026-12-30T15:18:01Z"
+        "observed_at": "2026-12-30T16:17:38Z"
       },
       "fixture": false
     },
@@ -172,7 +197,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2026-12-30T15:18:01Z"
+        "observed_at": "2026-12-30T16:17:38Z"
       },
       "fixture": false
     },
@@ -198,12 +223,66 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/z-ai/glm-5.3",
-        "observed_at": "2026-12-30T15:18:01Z"
+        "observed_at": "2026-12-30T16:17:38Z"
       },
       "fixture": false
     },
     "previous_price": 0.45,
     "delta_pct": 82.8,
     "reason": "price moved 82.8% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "novita:hy4-input:global:list",
+      "provider": "novita",
+      "sku": "hy4-input",
+      "price": 0.834,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "tencent/hy4",
+        "canonical": "hy4",
+        "direction": "input",
+        "context_length": 1000000,
+        "routes_collapsed": 1,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://novita.ai/models",
+        "observed_at": "2026-12-30T16:17:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.417,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "novita:hy4-output:global:list",
+      "provider": "novita",
+      "sku": "hy4-output",
+      "price": 2.501,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "tencent/hy4",
+        "canonical": "hy4",
+        "direction": "output",
+        "context_length": 1000000,
+        "routes_collapsed": 1,
+        "metric": "router_list"
+      },
+      "provenance": {
+        "url": "https://novita.ai/models",
+        "observed_at": "2026-12-30T16:17:38Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.2505,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
   }
 ]
