@@ -11,18 +11,68 @@
       "attrs": {
         "gpu_model": "H200",
         "vram_gb": 141,
-        "sample_size": 19,
+        "sample_size": 20,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-31T04:17:36Z"
+        "observed_at": "2026-12-31T05:17:51Z"
       },
       "fixture": false
     },
     "previous_price": 2.7421,
     "delta_pct": 52.0,
     "reason": "price moved 52.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:h200-nvl-141gb:global:spot",
+      "provider": "vast",
+      "sku": "h200-nvl-141gb",
+      "price": 2.2667,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H200 NVL",
+        "vram_gb": 141,
+        "sample_size": 46,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-31T05:17:51Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.55,
+    "delta_pct": 46.2,
+    "reason": "price moved 46.2% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:l40s-48gb:global:spot",
+      "provider": "vast",
+      "sku": "l40s-48gb",
+      "price": 0.5733,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "L40S",
+        "vram_gb": 48,
+        "sample_size": 13,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-31T05:17:51Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.4,
+    "delta_pct": 43.3,
+    "reason": "price moved 43.3% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +92,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-31T04:17:36Z"
+        "observed_at": "2026-12-31T05:17:51Z"
       },
       "fixture": false
     },
@@ -68,7 +118,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-31T04:17:36Z"
+        "observed_at": "2026-12-31T05:17:51Z"
       },
       "fixture": false
     },
@@ -94,7 +144,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
-        "observed_at": "2026-12-31T04:17:36Z"
+        "observed_at": "2026-12-31T05:17:51Z"
       },
       "fixture": false
     },
@@ -120,7 +170,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
-        "observed_at": "2026-12-31T04:17:36Z"
+        "observed_at": "2026-12-31T05:17:51Z"
       },
       "fixture": false
     },
@@ -146,7 +196,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
-        "observed_at": "2026-12-31T04:17:36Z"
+        "observed_at": "2026-12-31T05:17:51Z"
       },
       "fixture": false
     },
@@ -172,7 +222,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-4b-it",
-        "observed_at": "2026-12-31T04:17:36Z"
+        "observed_at": "2026-12-31T05:17:51Z"
       },
       "fixture": false
     },
