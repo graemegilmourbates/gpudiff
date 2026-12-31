@@ -1,31 +1,6 @@
 [
   {
     "offer": {
-      "id": "vast:h100-sxm-80gb:global:spot",
-      "provider": "vast",
-      "sku": "h100-sxm-80gb",
-      "price": 0.52,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "H100 SXM",
-        "vram_gb": 80,
-        "sample_size": 9,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-31T13:17:57Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 1.92,
-    "delta_pct": 72.9,
-    "reason": "price moved 72.9% (> 40% limit)"
-  },
-  {
-    "offer": {
       "id": "vast:h200-141gb:global:spot",
       "provider": "vast",
       "sku": "h200-141gb",
@@ -36,12 +11,12 @@
       "attrs": {
         "gpu_model": "H200",
         "vram_gb": 141,
-        "sample_size": 17,
+        "sample_size": 14,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-31T13:17:57Z"
+        "observed_at": "2026-12-31T14:17:36Z"
       },
       "fixture": false
     },
@@ -61,43 +36,18 @@
       "attrs": {
         "gpu_model": "H200 NVL",
         "vram_gb": 141,
-        "sample_size": 48,
+        "sample_size": 50,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-31T13:17:57Z"
+        "observed_at": "2026-12-31T14:17:36Z"
       },
       "fixture": false
     },
     "previous_price": 1.55,
     "delta_pct": 57.9,
     "reason": "price moved 57.9% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:l40s-48gb:global:spot",
-      "provider": "vast",
-      "sku": "l40s-48gb",
-      "price": 0.6,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "L40S",
-        "vram_gb": 48,
-        "sample_size": 13,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-31T13:17:57Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.4,
-    "delta_pct": 50.0,
-    "reason": "price moved 50.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -117,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-31T13:17:57Z"
+        "observed_at": "2026-12-31T14:17:36Z"
       },
       "fixture": false
     },
@@ -143,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2026-12-31T13:17:57Z"
+        "observed_at": "2026-12-31T14:17:36Z"
       },
       "fixture": false
     },
@@ -169,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
-        "observed_at": "2026-12-31T13:17:57Z"
+        "observed_at": "2026-12-31T14:17:36Z"
       },
       "fixture": false
     },
@@ -195,7 +145,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
-        "observed_at": "2026-12-31T13:17:57Z"
+        "observed_at": "2026-12-31T14:17:36Z"
       },
       "fixture": false
     },
@@ -221,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
-        "observed_at": "2026-12-31T13:17:57Z"
+        "observed_at": "2026-12-31T14:17:36Z"
       },
       "fixture": false
     },
@@ -247,7 +197,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
-        "observed_at": "2026-12-31T13:17:57Z"
+        "observed_at": "2026-12-31T14:17:36Z"
       },
       "fixture": false
     },
@@ -273,7 +223,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-4b-it",
-        "observed_at": "2026-12-31T13:17:57Z"
+        "observed_at": "2026-12-31T14:17:36Z"
       },
       "fixture": false
     },
