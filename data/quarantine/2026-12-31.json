@@ -1,6 +1,56 @@
 [
   {
     "offer": {
+      "id": "vast:h100-sxm-80gb:global:on-demand",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 3.4027,
+      "unit": "usd_per_hour",
+      "pricing_type": "on_demand",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 5,
+        "metric": "p25_per_gpu_dph_verified"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-31T17:17:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 2.1622,
+    "delta_pct": 57.4,
+    "reason": "price moved 57.4% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:h100-sxm-80gb:global:spot",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 0.52,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 5,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-31T17:17:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.92,
+    "delta_pct": 72.9,
+    "reason": "price moved 72.9% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "vast:h200-141gb:global:spot",
       "provider": "vast",
       "sku": "h200-141gb",
@@ -16,13 +66,38 @@
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2026-12-31T16:17:52Z"
+        "observed_at": "2026-12-31T17:17:31Z"
       },
       "fixture": false
     },
     "previous_price": 2.7421,
     "delta_pct": 52.0,
     "reason": "price moved 52.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:l40s-48gb:global:spot",
+      "provider": "vast",
+      "sku": "l40s-48gb",
+      "price": 0.6,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "L40S",
+        "vram_gb": 48,
+        "sample_size": 8,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2026-12-31T17:17:31Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.4,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -42,7 +117,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
-        "observed_at": "2026-12-31T16:17:52Z"
+        "observed_at": "2026-12-31T17:17:31Z"
       },
       "fixture": false
     },
@@ -68,7 +143,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/reflection/beam-1.0-501b-a23b",
-        "observed_at": "2026-12-31T16:17:52Z"
+        "observed_at": "2026-12-31T17:17:31Z"
       },
       "fixture": false
     },
@@ -94,7 +169,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
-        "observed_at": "2026-12-31T16:17:52Z"
+        "observed_at": "2026-12-31T17:17:31Z"
       },
       "fixture": false
     },
@@ -120,7 +195,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4-pro",
-        "observed_at": "2026-12-31T16:17:52Z"
+        "observed_at": "2026-12-31T17:17:31Z"
       },
       "fixture": false
     },
