@@ -1,6 +1,31 @@
 [
   {
     "offer": {
+      "id": "vast:h100-sxm-80gb:global:on-demand",
+      "provider": "vast",
+      "sku": "h100-sxm-80gb",
+      "price": 3.3847,
+      "unit": "usd_per_hour",
+      "pricing_type": "on_demand",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "H100 SXM",
+        "vram_gb": 80,
+        "sample_size": 5,
+        "metric": "p25_per_gpu_dph_verified"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2027-01-01T17:17:11Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 2.1622,
+    "delta_pct": 56.5,
+    "reason": "price moved 56.5% (> 40% limit)"
+  },
+  {
+    "offer": {
       "id": "vast:h100-sxm-80gb:global:spot",
       "provider": "vast",
       "sku": "h100-sxm-80gb",
@@ -11,12 +36,12 @@
       "attrs": {
         "gpu_model": "H100 SXM",
         "vram_gb": 80,
-        "sample_size": 6,
+        "sample_size": 5,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -36,12 +61,12 @@
       "attrs": {
         "gpu_model": "H100 PCIE",
         "vram_gb": 80,
-        "sample_size": 6,
+        "sample_size": 8,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -51,130 +76,107 @@
   },
   {
     "offer": {
-      "id": "vast:a100-sxm4-40gb:global:spot",
-      "provider": "vast",
-      "sku": "a100-sxm4-40gb",
-      "price": 0.4,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "A100 SXM4",
-        "vram_gb": 40,
-        "sample_size": 23,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-01T16:17:55Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.28,
-    "delta_pct": 42.9,
-    "reason": "price moved 42.9% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:a100-pcie-80gb:global:spot",
-      "provider": "vast",
-      "sku": "a100-pcie-80gb",
-      "price": 0.1333,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "A100 PCIE",
-        "vram_gb": 80,
-        "sample_size": 27,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-01T16:17:55Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.56,
-    "delta_pct": 76.2,
-    "reason": "price moved 76.2% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:l4-24gb:global:spot",
-      "provider": "vast",
-      "sku": "l4-24gb",
-      "price": 0.2933,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "L4",
-        "vram_gb": 24,
-        "sample_size": 6,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-01T16:17:55Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.2,
-    "delta_pct": 46.6,
-    "reason": "price moved 46.6% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "openrouter:deepseek-deepseek-v4.1-flash-input:global:list",
+      "id": "openrouter:mistralai-mistral-5-flash-input:global:list",
       "provider": "openrouter",
-      "sku": "deepseek-deepseek-v4.1-flash-input",
-      "price": 0.13,
+      "sku": "mistralai-mistral-5-flash-input",
+      "price": 0.168,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
       "attrs": {
-        "model_id": "deepseek/deepseek-v4.1-flash",
-        "model_name": "DeepSeek: DeepSeek V4.1 Flash",
+        "model_id": "mistralai/mistral-5-flash",
+        "model_name": "Mistral: Mistral 5 Flash",
         "context_length": 1048576,
         "direction": "input",
         "metric": "openrouter_list"
       },
       "provenance": {
-        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "url": "https://openrouter.ai/mistralai/mistral-5-flash",
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
-    "previous_price": 0.05,
-    "delta_pct": 160.0,
-    "reason": "price moved 160.0% (> 40% limit)"
+    "previous_price": 0.084,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "openrouter:deepseek-deepseek-v4.1-flash-output:global:list",
+      "id": "openrouter:mistralai-mistral-5-flash-output:global:list",
       "provider": "openrouter",
-      "sku": "deepseek-deepseek-v4.1-flash-output",
-      "price": 0.59,
+      "sku": "mistralai-mistral-5-flash-output",
+      "price": 0.48,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
       "attrs": {
-        "model_id": "deepseek/deepseek-v4.1-flash",
-        "model_name": "DeepSeek: DeepSeek V4.1 Flash",
+        "model_id": "mistralai/mistral-5-flash",
+        "model_name": "Mistral: Mistral 5 Flash",
         "context_length": 1048576,
         "direction": "output",
         "metric": "openrouter_list"
       },
       "provenance": {
-        "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "url": "https://openrouter.ai/mistralai/mistral-5-flash",
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
     "previous_price": 0.24,
-    "delta_pct": 145.8,
-    "reason": "price moved 145.8% (> 40% limit)"
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:mistralai-mistral-5-nano-input:global:list",
+      "provider": "openrouter",
+      "sku": "mistralai-mistral-5-nano-input",
+      "price": 0.084,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "mistralai/mistral-5-nano",
+        "model_name": "Mistral: Mistral 5 Nano",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/mistralai/mistral-5-nano",
+        "observed_at": "2027-01-01T17:17:11Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.042,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:mistralai-mistral-5-nano-output:global:list",
+      "provider": "openrouter",
+      "sku": "mistralai-mistral-5-nano-output",
+      "price": 0.24,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "mistralai/mistral-5-nano",
+        "model_name": "Mistral: Mistral 5 Nano",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/mistralai/mistral-5-nano",
+        "observed_at": "2027-01-01T17:17:11Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.12,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -194,7 +196,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemini-3.8-flash",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -220,7 +222,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemini-3.8-flash",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -246,7 +248,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemini-3.8-flash:batch",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -272,7 +274,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemini-3.8-flash:batch",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -298,7 +300,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemini-3.7-flash",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -324,7 +326,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemini-3.7-flash",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -350,7 +352,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemini-3.7-flash:batch",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -376,7 +378,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemini-3.7-flash:batch",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -402,7 +404,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemini-3.6-flash",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -428,7 +430,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemini-3.6-flash",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -454,7 +456,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemini-3.6-flash:batch",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -480,7 +482,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemini-3.6-flash:batch",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -506,7 +508,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-safeguard-20b",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -532,7 +534,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-safeguard-20b",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -558,7 +560,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-4b-it",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -585,7 +587,7 @@
       },
       "provenance": {
         "url": "https://deepinfra.com/models",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
@@ -612,7 +614,7 @@
       },
       "provenance": {
         "url": "https://deepinfra.com/models",
-        "observed_at": "2027-01-01T16:17:55Z"
+        "observed_at": "2027-01-01T17:17:11Z"
       },
       "fixture": false
     },
