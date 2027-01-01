@@ -4,75 +4,50 @@
       "id": "vast:h100-nvl-94gb:global:spot",
       "provider": "vast",
       "sku": "h100-nvl-94gb",
-      "price": 0.2667,
+      "price": 0.48,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
         "gpu_model": "H100 NVL",
         "vram_gb": 94,
-        "sample_size": 8,
+        "sample_size": 7,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
     "previous_price": 1.55,
-    "delta_pct": 82.8,
-    "reason": "price moved 82.8% (> 40% limit)"
+    "delta_pct": 69.0,
+    "reason": "price moved 69.0% (> 40% limit)"
   },
   {
     "offer": {
-      "id": "vast:h200-nvl-141gb:global:spot",
+      "id": "vast:l4-24gb:global:spot",
       "provider": "vast",
-      "sku": "h200-nvl-141gb",
-      "price": 0.83,
+      "sku": "l4-24gb",
+      "price": 0.2933,
       "unit": "usd_per_hour",
       "pricing_type": "spot",
       "region": "global",
       "attrs": {
-        "gpu_model": "H200 NVL",
-        "vram_gb": 141,
-        "sample_size": 59,
+        "gpu_model": "L4",
+        "vram_gb": 24,
+        "sample_size": 5,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
-    "previous_price": 2.0,
-    "delta_pct": 58.5,
-    "reason": "price moved 58.5% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:a100-sxm4-40gb:global:spot",
-      "provider": "vast",
-      "sku": "a100-sxm4-40gb",
-      "price": 0.4,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "A100 SXM4",
-        "vram_gb": 40,
-        "sample_size": 25,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-01T07:17:25Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.28,
-    "delta_pct": 42.9,
-    "reason": "price moved 42.9% (> 40% limit)"
+    "previous_price": 0.2,
+    "delta_pct": 46.6,
+    "reason": "price moved 46.6% (> 40% limit)"
   },
   {
     "offer": {
@@ -92,7 +67,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -118,7 +93,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -144,7 +119,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -170,7 +145,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -196,7 +171,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -222,7 +197,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/~deepseek/deepseek-flash-latest",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -248,7 +223,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -274,7 +249,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -284,29 +259,315 @@
   },
   {
     "offer": {
-      "id": "openrouter:google-gemma-4-26b-a4b-it-output:global:list",
+      "id": "openrouter:google-gemini-3.8-flash-input:global:list",
       "provider": "openrouter",
-      "sku": "google-gemma-4-26b-a4b-it-output",
-      "price": 0.1206,
+      "sku": "google-gemini-3.8-flash-input",
+      "price": 1.65,
       "unit": "usd_per_mtok",
       "pricing_type": "list",
       "region": "global",
       "attrs": {
-        "model_id": "google/gemma-4-26b-a4b-it",
-        "model_name": "Google: Gemma 4 26B A4B ",
-        "context_length": 262144,
+        "model_id": "google/gemini-3.8-flash",
+        "model_name": "Google: Gemini 3.8 Flash",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-3.8-flash",
+        "observed_at": "2027-01-01T08:17:15Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.825,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-3.8-flash-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-3.8-flash-output",
+      "price": 8.25,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-3.8-flash",
+        "model_name": "Google: Gemini 3.8 Flash",
+        "context_length": 1048576,
         "direction": "output",
         "metric": "openrouter_list"
       },
       "provenance": {
-        "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "url": "https://openrouter.ai/google/gemini-3.8-flash",
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
-    "previous_price": 0.221,
-    "delta_pct": 45.4,
-    "reason": "price moved 45.4% (> 40% limit)"
+    "previous_price": 4.125,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-3.8-flash-batch-input:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-3.8-flash-batch-input",
+      "price": 0.75,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-3.8-flash:batch",
+        "model_name": "Google: Gemini 3.8 Flash (batch)",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-3.8-flash:batch",
+        "observed_at": "2027-01-01T08:17:15Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.375,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-3.8-flash-batch-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-3.8-flash-batch-output",
+      "price": 3.75,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-3.8-flash:batch",
+        "model_name": "Google: Gemini 3.8 Flash (batch)",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-3.8-flash:batch",
+        "observed_at": "2027-01-01T08:17:15Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.875,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-3.7-flash-input:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-3.7-flash-input",
+      "price": 1.5,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-3.7-flash",
+        "model_name": "Google: Gemini 3.7 Flash",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-3.7-flash",
+        "observed_at": "2027-01-01T08:17:15Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.75,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-3.7-flash-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-3.7-flash-output",
+      "price": 7.5,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-3.7-flash",
+        "model_name": "Google: Gemini 3.7 Flash",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-3.7-flash",
+        "observed_at": "2027-01-01T08:17:15Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 3.75,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-3.7-flash-batch-input:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-3.7-flash-batch-input",
+      "price": 0.75,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-3.7-flash:batch",
+        "model_name": "Google: Gemini 3.7 Flash (batch)",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-3.7-flash:batch",
+        "observed_at": "2027-01-01T08:17:15Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.375,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-3.7-flash-batch-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-3.7-flash-batch-output",
+      "price": 3.75,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-3.7-flash:batch",
+        "model_name": "Google: Gemini 3.7 Flash (batch)",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-3.7-flash:batch",
+        "observed_at": "2027-01-01T08:17:15Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.875,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-3.6-flash-input:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-3.6-flash-input",
+      "price": 1.5,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-3.6-flash",
+        "model_name": "Google: Gemini 3.6 Flash",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-3.6-flash",
+        "observed_at": "2027-01-01T08:17:15Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.75,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-3.6-flash-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-3.6-flash-output",
+      "price": 7.5,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-3.6-flash",
+        "model_name": "Google: Gemini 3.6 Flash",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-3.6-flash",
+        "observed_at": "2027-01-01T08:17:15Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 3.75,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-3.6-flash-batch-input:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-3.6-flash-batch-input",
+      "price": 0.75,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-3.6-flash:batch",
+        "model_name": "Google: Gemini 3.6 Flash (batch)",
+        "context_length": 1048576,
+        "direction": "input",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-3.6-flash:batch",
+        "observed_at": "2027-01-01T08:17:15Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.375,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "openrouter:google-gemini-3.6-flash-batch-output:global:list",
+      "provider": "openrouter",
+      "sku": "google-gemini-3.6-flash-batch-output",
+      "price": 3.75,
+      "unit": "usd_per_mtok",
+      "pricing_type": "list",
+      "region": "global",
+      "attrs": {
+        "model_id": "google/gemini-3.6-flash:batch",
+        "model_name": "Google: Gemini 3.6 Flash (batch)",
+        "context_length": 1048576,
+        "direction": "output",
+        "metric": "openrouter_list"
+      },
+      "provenance": {
+        "url": "https://openrouter.ai/google/gemini-3.6-flash:batch",
+        "observed_at": "2027-01-01T08:17:15Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 1.875,
+    "delta_pct": 100.0,
+    "reason": "price moved 100.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -326,7 +587,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-safeguard-20b",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -352,7 +613,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/openai/gpt-oss-safeguard-20b",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -378,7 +639,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-3-4b-it",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -404,7 +665,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -430,7 +691,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -457,7 +718,7 @@
       },
       "provenance": {
         "url": "https://deepinfra.com/models",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
@@ -484,7 +745,7 @@
       },
       "provenance": {
         "url": "https://deepinfra.com/models",
-        "observed_at": "2027-01-01T07:17:25Z"
+        "observed_at": "2027-01-01T08:17:15Z"
       },
       "fixture": false
     },
