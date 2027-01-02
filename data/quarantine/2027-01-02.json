@@ -11,12 +11,12 @@
       "attrs": {
         "gpu_model": "H100 PCIE",
         "vram_gb": 80,
-        "sample_size": 6,
+        "sample_size": 8,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-02T02:17:41Z"
+        "observed_at": "2027-01-02T03:17:25Z"
       },
       "fixture": false
     },
@@ -36,18 +36,43 @@
       "attrs": {
         "gpu_model": "H200",
         "vram_gb": 141,
-        "sample_size": 17,
+        "sample_size": 20,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-02T02:17:41Z"
+        "observed_at": "2027-01-02T03:17:25Z"
       },
       "fixture": false
     },
     "previous_price": 1.3158,
     "delta_pct": 100.0,
     "reason": "price moved 100.0% (> 40% limit)"
+  },
+  {
+    "offer": {
+      "id": "vast:a100-sxm4-40gb:global:spot",
+      "provider": "vast",
+      "sku": "a100-sxm4-40gb",
+      "price": 0.4,
+      "unit": "usd_per_hour",
+      "pricing_type": "spot",
+      "region": "global",
+      "attrs": {
+        "gpu_model": "A100 SXM4",
+        "vram_gb": 40,
+        "sample_size": 26,
+        "metric": "p25_min_bid_per_gpu"
+      },
+      "provenance": {
+        "url": "https://vast.ai/pricing",
+        "observed_at": "2027-01-02T03:17:25Z"
+      },
+      "fixture": false
+    },
+    "previous_price": 0.2667,
+    "delta_pct": 50.0,
+    "reason": "price moved 50.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -66,7 +91,7 @@
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-02T02:17:41Z"
+        "observed_at": "2027-01-02T03:17:25Z"
       },
       "fixture": false
     },
@@ -92,7 +117,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2027-01-02T02:17:41Z"
+        "observed_at": "2027-01-02T03:17:25Z"
       },
       "fixture": false
     },
@@ -118,7 +143,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2027-01-02T02:17:41Z"
+        "observed_at": "2027-01-02T03:17:25Z"
       },
       "fixture": false
     },
@@ -144,7 +169,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
-        "observed_at": "2027-01-02T02:17:41Z"
+        "observed_at": "2027-01-02T03:17:25Z"
       },
       "fixture": false
     },
@@ -170,7 +195,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
-        "observed_at": "2027-01-02T02:17:41Z"
+        "observed_at": "2027-01-02T03:17:25Z"
       },
       "fixture": false
     },
@@ -196,7 +221,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
-        "observed_at": "2027-01-02T02:17:41Z"
+        "observed_at": "2027-01-02T03:17:25Z"
       },
       "fixture": false
     },
@@ -222,7 +247,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
-        "observed_at": "2027-01-02T02:17:41Z"
+        "observed_at": "2027-01-02T03:17:25Z"
       },
       "fixture": false
     },
@@ -248,7 +273,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
-        "observed_at": "2027-01-02T02:17:41Z"
+        "observed_at": "2027-01-02T03:17:25Z"
       },
       "fixture": false
     },
