@@ -11,93 +11,18 @@
       "attrs": {
         "gpu_model": "H100 PCIE",
         "vram_gb": 80,
-        "sample_size": 7,
+        "sample_size": 6,
         "metric": "p25_min_bid_per_gpu"
       },
       "provenance": {
         "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-02T06:17:27Z"
+        "observed_at": "2027-01-02T07:17:41Z"
       },
       "fixture": false
     },
     "previous_price": 1.6,
     "delta_pct": 58.3,
     "reason": "price moved 58.3% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:a100-sxm4-40gb:global:spot",
-      "provider": "vast",
-      "sku": "a100-sxm4-40gb",
-      "price": 0.4,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "A100 SXM4",
-        "vram_gb": 40,
-        "sample_size": 27,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-02T06:17:27Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.2667,
-    "delta_pct": 50.0,
-    "reason": "price moved 50.0% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:a100-sxm4-80gb:global:spot",
-      "provider": "vast",
-      "sku": "a100-sxm4-80gb",
-      "price": 0.4667,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "A100 SXM4",
-        "vram_gb": 80,
-        "sample_size": 37,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-02T06:17:27Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.8,
-    "delta_pct": 41.7,
-    "reason": "price moved 41.7% (> 40% limit)"
-  },
-  {
-    "offer": {
-      "id": "vast:rtx-4090-48gb:global:spot",
-      "provider": "vast",
-      "sku": "rtx-4090-48gb",
-      "price": 0.4,
-      "unit": "usd_per_hour",
-      "pricing_type": "spot",
-      "region": "global",
-      "attrs": {
-        "gpu_model": "RTX 4090",
-        "vram_gb": 48,
-        "sample_size": 24,
-        "metric": "p25_min_bid_per_gpu"
-      },
-      "provenance": {
-        "url": "https://vast.ai/pricing",
-        "observed_at": "2027-01-02T06:17:27Z"
-      },
-      "fixture": false
-    },
-    "previous_price": 0.2667,
-    "delta_pct": 50.0,
-    "reason": "price moved 50.0% (> 40% limit)"
   },
   {
     "offer": {
@@ -117,7 +42,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2027-01-02T06:17:27Z"
+        "observed_at": "2027-01-02T07:17:41Z"
       },
       "fixture": false
     },
@@ -143,7 +68,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/minimax/minimax-m3.1-flash",
-        "observed_at": "2027-01-02T06:17:27Z"
+        "observed_at": "2027-01-02T07:17:41Z"
       },
       "fixture": false
     },
@@ -169,7 +94,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/google/gemma-4-26b-a4b-it",
-        "observed_at": "2027-01-02T06:17:27Z"
+        "observed_at": "2027-01-02T07:17:41Z"
       },
       "fixture": false
     },
@@ -195,7 +120,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
-        "observed_at": "2027-01-02T06:17:27Z"
+        "observed_at": "2027-01-02T07:17:41Z"
       },
       "fixture": false
     },
@@ -221,7 +146,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/qwen/qwen3-coder-30b-a3b-instruct",
-        "observed_at": "2027-01-02T06:17:27Z"
+        "observed_at": "2027-01-02T07:17:41Z"
       },
       "fixture": false
     },
@@ -247,7 +172,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
-        "observed_at": "2027-01-02T06:17:27Z"
+        "observed_at": "2027-01-02T07:17:41Z"
       },
       "fixture": false
     },
@@ -273,7 +198,7 @@
       },
       "provenance": {
         "url": "https://openrouter.ai/meta-llama/llama-3.1-8b-instruct",
-        "observed_at": "2027-01-02T06:17:27Z"
+        "observed_at": "2027-01-02T07:17:41Z"
       },
       "fixture": false
     },
